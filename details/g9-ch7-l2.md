@@ -1,47 +1,34 @@
 # Operations with Radicals
 
-Radicals can be added, subtracted, multiplied and divided. The rules look like the rules for variables, once the radicals are simplified.
+Once radicals can be simplified, they can be added, subtracted, multiplied and divided. The rules closely resemble the rules for variables, and this is a good way to think about them. A radical such as sqrt(3) behaves like a letter that stands for a fixed number. Some of the work consists of combining like terms, and some of it uses the distributive property and FOIL, which you already know.
 
-## Adding and subtracting
-Only **like radicals** can be combined. Like radicals have the same number under the root, just as like terms have the same variable part. Add or subtract the coefficients and keep the radical.
+## Key ideas
 
-**Example 1.** Simplify 3 sqrt(5) + 4 sqrt(5).
-1. The radicals are alike.
-2. Add the coefficients: 3 + 4 = 7.
-3. Result: 7 sqrt(5).
+Only like radicals can be added or subtracted. Like radicals have the same number under the root, just as like terms have the same variable part. To combine them, add or subtract the coefficients and keep the radical, so 3 sqrt(5) + 4 sqrt(5) = 7 sqrt(5). The reason is the same as for 3x + 4x = 7x. Radicals that look different may become alike after simplifying, so always simplify first. In sqrt(12) + sqrt(27), the radicals simplify to 2 sqrt(3) and 3 sqrt(3), and the sum is 5 sqrt(3). By contrast, sqrt(2) + sqrt(3) cannot be combined, and the sum stays as it is. It is not sqrt(5).
 
-**Example 2.** Simplify sqrt(12) + sqrt(27).
-1. Simplify each: sqrt(12) = 2 sqrt(3) and sqrt(27) = 3 sqrt(3).
-2. Now they are like radicals: 2 sqrt(3) + 3 sqrt(3).
-3. Result: 5 sqrt(3).
+To multiply radicals, multiply the coefficients and multiply the numbers under the roots: a sqrt(b) x c sqrt(d) = ac sqrt(bd). Afterward, simplify the result. To multiply a sum or a difference, use the distributive property or FOIL, treating each radical like a term. To divide, divide the coefficients and divide the radicands, and then simplify. For instance, 12 sqrt(30) / (4 sqrt(6)) = 3 sqrt(5), since 12 / 4 = 3 and sqrt(30 / 6) = sqrt(5).
 
-Always simplify first. Terms such as sqrt(2) + sqrt(3) cannot be combined, so the sum stays as written.
+A special case is a pair of conjugates, which are two binomials that differ only in the sign between the terms, such as 3 + sqrt(2) and 3 - sqrt(2). Their product is the difference of squares: (a + b)(a - b) = a^2 - b^2. Since squaring a square root removes the radical, the product of conjugates is always a rational number. This gives a way to rationalize a denominator that contains a sum. To remove the radical from 1 / (1 + sqrt(2)), multiply the top and bottom by the conjugate 1 - sqrt(2). The new denominator is 1 - 2 = -1, so the fraction becomes (1 - sqrt(2)) / (-1) = sqrt(2) - 1.
 
-## Multiplying
-Multiply the coefficients and multiply the numbers under the roots: a sqrt(b) * c sqrt(d) = ac sqrt(bd).
+Squaring a binomial with a radical follows the square of a sum pattern. For (3 + sqrt(2))^2, the result is 9 + 6 sqrt(2) + 2 = 11 + 6 sqrt(2), and the middle term must not be left out.
 
-**Example 3.** Simplify 2 sqrt(6) * 3 sqrt(2).
-1. Coefficients: 2 * 3 = 6.
-2. Radicands: sqrt(6 * 2) = sqrt(12) = 2 sqrt(3).
-3. Result: 6 * 2 sqrt(3) = 12 sqrt(3).
+## Worked examples
 
-To multiply a sum, use the distributive property or FOIL.
+**Example 1: Simplify sqrt(12) + sqrt(27).**
+1. Simplify each radical: sqrt(12) = sqrt(4 x 3) = 2 sqrt(3), and sqrt(27) = sqrt(9 x 3) = 3 sqrt(3).
+2. Now the radicals are alike: 2 sqrt(3) + 3 sqrt(3).
+3. Add the coefficients: the result is 5 sqrt(3).
 
-**Example 4.** Expand (3 + sqrt(2))(3 - sqrt(2)).
-1. 9 - 3 sqrt(2) + 3 sqrt(2) - 2.
-2. The middle terms cancel.
-3. Result: 7.
+**Example 2: Simplify 2 sqrt(6) x 3 sqrt(2).**
+1. Multiply the coefficients: 2 x 3 = 6.
+2. Multiply the radicands: sqrt(6 x 2) = sqrt(12) = 2 sqrt(3).
+3. Combine: 6 x 2 sqrt(3) = 12 sqrt(3).
 
-This is the pattern (a + b)(a - b) = a^2 - b^2. The expressions 3 + sqrt(2) and 3 - sqrt(2) are called conjugates.
-
-## Dividing
-Divide coefficients and divide radicands, then simplify. For example, 12 sqrt(30) / (4 sqrt(6)) = 3 sqrt(5).
-
-## Rationalizing with a conjugate
-To remove a radical from a denominator such as 1 + sqrt(2), multiply top and bottom by its conjugate 1 - sqrt(2). The new denominator is 1 - 2 = -1, so 1 / (1 + sqrt(2)) = (1 - sqrt(2)) / (-1) = sqrt(2) - 1.
+**Example 3: Expand (3 + sqrt(2))(3 - sqrt(2)).**
+1. Use FOIL: 9 - 3 sqrt(2) + 3 sqrt(2) - 2.
+2. The middle terms cancel, since they are opposites.
+3. The result is 9 - 2 = 7, which is a rational number, as expected for conjugates.
 
 ## Common mistakes
-- Adding radicands: sqrt(2) + sqrt(3) is not sqrt(5).
-- Adding 3 sqrt(2) + 4 sqrt(3) to get 7 sqrt(5).
-- Forgetting to simplify radicals before trying to combine them.
-- Squaring a binomial wrongly: (3 + sqrt(2))^2 = 9 + 6 sqrt(2) + 2 = 11 + 6 sqrt(2), not 9 + 2.
+
+A common error is to add the radicands, writing sqrt(2) + sqrt(3) = sqrt(5). A check with decimals shows the problem, since 1.41 + 1.73 = 3.14, while sqrt(5) is about 2.24. Another is to combine unlike radicals, such as 3 sqrt(2) + 4 sqrt(3) = 7 sqrt(5). Students also forget to simplify before combining, and so they miss that two radicals are alike. Finally, when squaring a binomial, the middle term cannot be left out, so (3 + sqrt(2))^2 is 11 + 6 sqrt(2), and not 9 + 2.

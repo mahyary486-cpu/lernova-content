@@ -1,46 +1,36 @@
 # Simplifying Radicals
 
-A radical expression such as sqrt(18) asks for the number that, multiplied by itself, gives 18. Many radicals are not whole numbers, but they can often be written in a neater form called simplest radical form.
+A radical expression such as the square root of 18 asks for a number that, multiplied by itself, gives 18. Most radicals are not whole numbers, but they can usually be rewritten in a neater and more useful form. The simplest form of a radical is not just a matter of style. It lets us compare radicals, add them, and give exact answers in geometry and algebra, where a decimal approximation would lose accuracy.
 
 ## Key ideas
-- sqrt(a) means the nonnegative square root of a. For example, sqrt(49) = 7.
-- A perfect square is the square of a whole number: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144.
-- **Product rule:** sqrt(a * b) = sqrt(a) * sqrt(b) for a, b >= 0.
-- **Quotient rule:** sqrt(a / b) = sqrt(a) / sqrt(b) for a >= 0, b > 0.
-- A radical is in simplest form when the number under the root has no perfect square factor other than 1, there is no fraction under the root, and no radical is left in a denominator.
 
-## Simplifying a square root
-Find the largest perfect square factor of the number under the root, then take its root.
+The symbol sqrt(a) means the nonnegative square root of a, so sqrt(49) = 7. The numbers 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121 and 144 are perfect squares, because they are squares of whole numbers. Two rules allow us to take radicals apart. The product rule says that sqrt(a x b) = sqrt(a) x sqrt(b) for a and b that are not negative. The quotient rule says that sqrt(a / b) = sqrt(a) / sqrt(b), for a not negative and b positive. They hold because both sides, when squared, give the same number.
 
-**Example 1.** Simplify sqrt(72).
-1. Factor 72 = 36 * 2, where 36 is the largest perfect square factor.
-2. sqrt(72) = sqrt(36) * sqrt(2).
-3. sqrt(72) = 6 sqrt(2).
+A radical is in simplest form when three conditions are met. The number under the root has no perfect square factor other than 1, there is no fraction under the root, and there is no radical in a denominator. To simplify a square root, find the largest perfect square that divides the number under the root, split the radical with the product rule, and take the root of the perfect square. For sqrt(72), notice that 72 = 36 x 2, and 36 is the largest perfect square factor. So sqrt(72) = sqrt(36) x sqrt(2) = 6 sqrt(2). If you choose a smaller square, such as 4, you get 2 sqrt(18), which is still not simplest, because 18 has the factor 9. It is safer to look for the largest square, or to repeat the process.
 
-**Example 2.** Simplify sqrt(50x^3), with x >= 0.
-1. Write 50x^3 = 25 * x^2 * 2x.
-2. sqrt(50x^3) = sqrt(25) * sqrt(x^2) * sqrt(2x).
-3. Result: 5x sqrt(2x).
+With variables, each pair of identical factors comes out of the root as one factor. For sqrt(50x^3) with x not negative, write 50x^3 = 25 x x^2 x 2x, and the pairs give 5 and x, leaving 2x under the root, so the result is 5x sqrt(2x).
 
-For variables, each pair of identical factors comes out of the root as one factor.
+We also avoid leaving a radical in the denominator. To remove it, multiply the top and the bottom by that radical, which is allowed since the multiplier equals 1. This is called rationalizing the denominator.
 
-## Rationalizing the denominator
-We do not leave a radical in the denominator. Multiply the top and bottom by the radical.
+The square root of a whole number that is not a perfect square is irrational, which means that its decimal never ends and never repeats. So sqrt(2) is irrational, but sqrt(81) = 9 is rational.
 
-**Example 3.** Simplify 6 / sqrt(3).
-1. Multiply by sqrt(3)/sqrt(3), which equals 1.
-2. 6 sqrt(3) / (sqrt(3) * sqrt(3)) = 6 sqrt(3) / 3.
-3. Divide: 2 sqrt(3).
+## Worked examples
 
-**Example 4.** Simplify sqrt(5/16).
-1. Use the quotient rule: sqrt(5) / sqrt(16).
-2. sqrt(16) = 4, so the answer is sqrt(5) / 4.
+**Example 1: Simplify sqrt(72).**
+1. Factor the number with its largest perfect square: 72 = 36 x 2.
+2. Split the root with the product rule: sqrt(72) = sqrt(36) x sqrt(2).
+3. Take the root of 36: the result is 6 sqrt(2).
 
-## Rational and irrational numbers
-The square root of a whole number that is not a perfect square is irrational: its decimal never ends and never repeats. So sqrt(2) is irrational, but sqrt(81) = 9 is rational.
+**Example 2: Simplify sqrt(50x^3), with x not negative.**
+1. Separate the perfect squares: 50x^3 = 25 x x^2 x 2x.
+2. Apply the product rule: sqrt(25) x sqrt(x^2) x sqrt(2x).
+3. Take the roots: 5 x x x sqrt(2x), which is 5x sqrt(2x).
+
+**Example 3: Simplify 6 / sqrt(3), and then sqrt(5/16).**
+1. Multiply the top and bottom of the first fraction by sqrt(3): 6 sqrt(3) / (sqrt(3) x sqrt(3)) = 6 sqrt(3) / 3, which simplifies to 2 sqrt(3).
+2. For the second, use the quotient rule: sqrt(5) / sqrt(16).
+3. Since sqrt(16) = 4, the result is sqrt(5) / 4.
 
 ## Common mistakes
-- Stopping too early: sqrt(72) = 2 sqrt(18) is true but not simplest, because 18 still has the factor 9.
-- Writing sqrt(a + b) = sqrt(a) + sqrt(b). The product rule works for multiplication only.
-- Pulling out a whole factor instead of its root: sqrt(36 * 2) is 6 sqrt(2), not 36 sqrt(2).
-- Forgetting to simplify the answer after rationalizing.
+
+Students often stop too early. The equation sqrt(72) = 2 sqrt(18) is true, but it is not simplest, because 18 still has the factor 9. Another mistake is to write sqrt(a + b) = sqrt(a) + sqrt(b). The product rule works for multiplication only, and for example sqrt(9 + 16) = 5, while 3 + 4 = 7. Students also pull out the whole factor instead of its root, writing sqrt(36 x 2) as 36 sqrt(2) instead of 6 sqrt(2). Finally, after rationalizing, remember to simplify the answer, for example by dividing 6 sqrt(3) / 3 down to 2 sqrt(3).

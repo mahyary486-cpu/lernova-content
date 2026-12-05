@@ -1,42 +1,35 @@
 # Zero and Negative Exponents
 
-## Zero exponent
-For any nonzero a: **a^0 = 1**.
+What could an exponent of zero mean? It cannot mean zero factors multiplied, since that sounds meaningless. And what could a negative exponent mean? We cannot multiply a number by itself minus three times. The answer is that these exponents are defined in the only way that keeps the laws of exponents working, and once you see why, the definitions look natural rather than strange.
 
-Why? Using the quotient rule, a^3 / a^3 = a^(3-3) = a^0. But any nonzero number divided by itself is 1. So a^0 = 1. The expression 0^0 is left undefined in this course.
+## Key ideas
 
-## Negative exponents
-For nonzero a and a whole number n: **a^(-n) = 1 / a^n**.
+For any nonzero number a, the zero exponent gives a^0 = 1. To see why, use the quotient rule on a^3 / a^3. Subtracting the exponents gives a^(3-3) = a^0. But any nonzero number divided by itself is 1, so a^0 must equal 1. If the zero exponent had any other value, the quotient rule would contradict ordinary division. The expression 0^0 is left undefined in this course.
 
-A negative exponent does not make the number negative. It means "take the reciprocal." So 2^(-3) = 1/2^3 = 1/8.
+For a nonzero number a and a whole number n, the negative exponent is defined by a^(-n) = 1 / a^n. A negative exponent does not make a number negative. It tells you to take the reciprocal. So 2^(-3) = 1 / 2^3 = 1/8, which is a small positive number. The same quotient rule explains this definition. Dividing a^2 by a^5 gives a^(-3) by the exponent law, and writing out the factors, a^2 / a^5 leaves 1 / a^3 after cancellation.
 
-Useful fact: a factor can move between numerator and denominator if you change the sign of its exponent. For example, 1 / x^(-4) = x^4.
+A useful consequence is that a factor can move between the numerator and the denominator if you change the sign of its exponent. Thus 1 / x^(-4) = x^4, and x^(-2) = 1 / x^2. For a fraction raised to a negative power, flip the fraction and make the exponent positive: (a/b)^(-n) = (b/a)^n, so (2/3)^(-2) = (3/2)^2 = 9/4. When a coefficient appears together with a variable, only the factor with the negative exponent moves. In 3x^(-2), the exponent belongs to x alone, so the expression is 3 / x^2.
 
-For fractions: (a/b)^(-n) = (b/a)^n. So (2/3)^(-2) = (3/2)^2 = 9/4.
-
-All the laws from the previous lesson still work with negative and zero exponents.
-
-## Simplified form
-A fully simplified expression has no zero or negative exponents, and each base appears once.
+All the laws from the previous lesson still hold with zero and negative exponents. A fully simplified expression has no zero or negative exponents, and each base appears only once. To simplify, combine the powers of each base with the laws, and then move any negative exponents to the other side of the fraction bar.
 
 ## Worked examples
-**Example 1.** Evaluate 5^(-2) + 4^0.
-1. 5^(-2) = 1/25.
-2. 4^0 = 1.
-3. Sum: 1/25 + 1 = 26/25.
 
-**Example 2.** Simplify (3x^(-2) y^4) / (6 x^3 y^(-1)) using positive exponents.
-1. Coefficients: 3/6 = 1/2.
-2. x: x^(-2) / x^3 = x^(-5) = 1/x^5.
-3. y: y^4 / y^(-1) = y^5.
-4. Result: y^5 / (2x^5).
+**Example 1: Evaluate 5^(-2) + 4^0.**
+1. A negative exponent means a reciprocal: 5^(-2) = 1 / 5^2 = 1/25.
+2. Any nonzero number to the zero power is 1, so 4^0 = 1.
+3. Add: 1/25 + 1 = 1/25 + 25/25 = 26/25.
 
-**Example 3.** Evaluate (2/5)^(-2).
-1. Flip the fraction and make the exponent positive: (5/2)^2.
-2. Square: 25/4.
+**Example 2: Simplify (3x^(-2) y^4) / (6x^3 y^(-1)) using only positive exponents.**
+1. Simplify the coefficients: 3 / 6 = 1/2.
+2. For x, subtract the exponents: x^(-2) / x^3 = x^(-5), which equals 1 / x^5.
+3. For y, subtract: y^4 / y^(-1) = y^(4 - (-1)) = y^5.
+4. Combine the parts: y^5 / (2x^5).
+
+**Example 3: Evaluate (2/5)^(-2).**
+1. A negative exponent on a fraction flips the fraction and makes the exponent positive: (5/2)^2.
+2. Square the top and the bottom: 25/4.
+3. This is 6.25 as a decimal, which is larger than 1, as we expect when the fraction is less than 1 and the exponent is negative.
 
 ## Common mistakes
-- Thinking a^0 = 0. It equals 1.
-- Thinking 2^(-3) = -8 or -6. The correct value is 1/8.
-- Moving a coefficient with the variable: in 3x^(-2), only x moves, giving 3/x^2, not 1/(3x^2).
-- Forgetting that (-3)^0 = 1 but -3^0 = -1, because the negative sign is not part of the base.
+
+A common mistake is to think that a^0 = 0, but the correct value is 1. Another is to think that 2^(-3) = -8, or -6. A negative exponent produces a reciprocal, and the answer 1/8 is positive. Students also move the coefficient together with the variable, so that 3x^(-2) becomes 1 / (3x^2) when it is 3 / x^2. Finally, watch the base when there is a negative sign. We have (-3)^0 = 1, but -3^0 = -1, because the exponent applies only to the 3, and the minus sign is not part of the base.
