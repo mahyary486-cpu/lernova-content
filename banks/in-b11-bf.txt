@@ -1,0 +1,51 @@
+#EEEEEEEEEEEEEEEEEMMMMMMMMMMMMMMMMMMMHHHHHHHHHHHHHH
+Blood is a|fluid connective tissue|epithelial tissue|muscular tissue|nervous tissue|0|Plasma and formed elements.
+Plasma forms about|10%|55% of blood|90%|5%|1|The rest is formed elements.
+Red blood cells contain|a nucleus|DNA|haemoglobin|chlorophyll|2|Mature mammalian RBCs lack a nucleus.
+RBCs are produced in the|liver|kidney|spleen|red bone marrow|3|In adults.
+White blood cells are called|leucocytes|erythrocytes|thrombocytes|platelets|0|Defence cells.
+Platelets help in|oxygen transport|blood clotting|immunity|digestion|1|Also called thrombocytes.
+The most abundant white blood cells are|monocytes|basophils|neutrophils|eosinophils|2|Phagocytic cells.
+The ABO blood groups were discovered by|Mendel|Darwin|Hooke|Karl Landsteiner|3|In 1900.
+The universal donor blood group is|O|AB|A|B|0|No A or B antigens.
+The universal recipient blood group is|O|AB|A|B|1|No anti-A or anti-B antibodies.
+The Rh factor was first discovered in|the dog|the rat|the Rhesus monkey|the rabbit|2|Hence the name.
+The human heart has|two chambers|three chambers|five chambers|four chambers|3|Two atria and two ventricles.
+The heart is covered by a double membrane called the|pericardium|pleura|peritoneum|meninges|0|With pericardial fluid.
+The valve between the right atrium and the right ventricle is the|bicuspid valve|tricuspid valve|semilunar valve|none|1|Three flaps.
+The valve between the left atrium and the left ventricle is the|tricuspid valve|semilunar valve|bicuspid (mitral) valve|none|2|Two flaps.
+The pacemaker of the heart is the|AV node|Purkinje fibre|bundle of His|sinoatrial (SA) node|3|In the right atrium.
+The normal heart rate is about|72 beats per minute|30 beats per minute|150 beats per minute|10 beats per minute|0|At rest.
+The number of red blood cells per mm³ of blood is about|5000|5 million|500|50 million|1|Higher in men.
+The number of white blood cells per mm³ of blood is about|5 million|100|6000 to 8000|1 million|2|Fewer than RBCs.
+The number of platelets per mm³ of blood is about|5 million|8000|100|1.5 to 3.5 lakh|3|Small fragments.
+The lifespan of a red blood cell is about|120 days|20 days|1 day|1 year|0|Destroyed in the spleen.
+The antigen present on the RBCs of blood group A is|antigen B|antigen A|antigen O|both A and B|1|On the surface.
+Blood group O has|antigen A|antigen B|no A or B antigens on the RBCs|both A and B|2|But both antibodies in plasma.
+Blood group AB has|no antigens|only A|only B|both antigens A and B|3|And no antibodies.
+The plasma of blood group A contains|anti-B antibodies|anti-A antibodies|no antibodies|both antibodies|0|Against the antigen B.
+Erythroblastosis foetalis occurs when|an Rh-positive mother carries an Rh-negative foetus|an Rh-negative mother carries an Rh-positive foetus|both are Rh-positive|both are Rh-negative|1|The mother forms antibodies.
+In blood clotting, fibrinogen is converted to|thrombin|platelets|fibrin|haemoglobin|2|By thrombin.
+Blood clotting requires the ions|Na⁺|K⁺|Cl⁻|Ca²⁺|3|Calcium.
+Lymph is|a colourless fluid with lymphocytes, carrying nutrients and hormones|red blood|urine|plasma only|0|Formed from tissue fluid.
+A function of lymph is|oxygen transport|returning tissue fluid to the blood and absorbing fats|clotting|digesting food|1|Lacteals absorb fats.
+The cardiac cycle is|the rate of heartbeat|the blood pressure|the sequence of events in one heartbeat|the pulse|2|Systole and diastole.
+The cardiac cycle lasts about|1 second|0.1 seconds|8 seconds|0.8 seconds|3|At 72 beats per minute.
+Systole is|the contraction of the heart chambers|relaxation|valve closing only|blood clotting|0|Pumps the blood out.
+Diastole is|contraction|the relaxation of the heart chambers|valve opening only|blood clotting|1|The chambers fill with blood.
+The stroke volume is about|5000 mL|1 mL|70 mL|700 mL|2|Blood pumped by each ventricle per beat.
+The cardiac output is|stroke volume + heart rate|heart rate / stroke volume|stroke volume only|stroke volume × heart rate|3|Per minute.
+The cardiac output of an average adult is about|5 litres per minute|50 litres per minute|0.5 litre per minute|500 litres per minute|0|70 mL × 72.
+The first heart sound 'lub' is due to|closure of the semilunar valves|the closure of the tricuspid and bicuspid valves|blood flow in veins|contraction of atria|1|At the start of ventricular systole.
+The second heart sound 'dub' is due to|closure of the tricuspid valves|blood flow in veins|the closure of the semilunar valves|opening of valves|2|At the end of ventricular systole.
+An electrocardiogram (ECG) records|blood pressure|heart sounds|oxygen levels|the electrical activity of the heart|3|Using electrodes.
+The P wave of an ECG represents|atrial depolarisation|ventricular depolarisation|ventricular repolarisation|atrial repolarisation|0|Leads to atrial contraction.
+The QRS complex of an ECG represents|atrial depolarisation|ventricular depolarisation|ventricular repolarisation|atrial repolarisation|1|Leads to ventricular contraction.
+The T wave of an ECG represents|atrial depolarisation|ventricular depolarisation|ventricular repolarisation|atrial repolarisation|2|Return of ventricles to normal state.
+In double circulation, blood passes through the heart|once|three times|never|twice in one complete cycle|3|Pulmonary and systemic circuits.
+The pulmonary circulation carries blood|from the right ventricle to the lungs and back to the left atrium|from the left ventricle to the body|from the body to the right atrium|from the lungs to the kidneys|0|Oxygenation of blood.
+Hypertension is blood pressure that is|120/80 mm Hg|above 140/90 mm Hg|80/120 mm Hg|below 100/60 mm Hg|1|A high blood pressure.
+The normal blood pressure is|140/90 mm Hg|80/120 mm Hg|120/80 mm Hg|200/100 mm Hg|2|Systolic over diastolic.
+Coronary artery disease is caused by|an infection|excess oxygen|low cholesterol|atherosclerosis (deposits that narrow the arteries)|3|Supply of the heart muscle is reduced.
+Angina pectoris is due to|an insufficient supply of oxygen to the heart muscle|excess oxygen|a lung infection|a bone disease|0|Causes chest pain.
+Heart failure means that|the heart has stopped|the heart is not pumping enough blood to meet the body's needs|the blood has clotted|the valves are normal|1|Different from a heart attack.

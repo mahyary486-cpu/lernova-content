@@ -1,0 +1,51 @@
+#EEEEEEEEEEEEEEEEEMMMMMMMMMMMMMMMMMMMHHHHHHHHHHHHHH
+In humans, gas exchange takes place in the|alveoli|bronchi|trachea|pharynx|0|Thin-walled air sacs.
+The pathway of air in humans is nostrils, pharynx, larynx, trachea, bronchi, bronchioles and then|pleura|alveoli|diaphragm|oesophagus|1|The site of exchange.
+The respiratory organs of insects are|gills|lungs|tracheae|skin|2|Tubes with spiracles.
+Fishes respire through|lungs|tracheae|skin only|gills|3|Dissolved oxygen.
+Frogs respire through|lungs, skin and the buccal cavity|gills|tracheae|book lungs|0|Mostly the skin in water.
+The lungs are covered by a double-layered|peritoneum|pleura|pericardium|meninges|1|With pleural fluid between the layers.
+The diaphragm is|a bone|a cartilage|a muscular partition between the thorax and the abdomen|a gland|2|Used in breathing.
+During inspiration the diaphragm|relaxes|tears|becomes inactive|contracts and flattens|3|The thoracic volume increases.
+During expiration the diaphragm|relaxes and becomes dome-shaped|contracts|tears|becomes inactive|0|The thoracic volume decreases.
+The normal breathing rate of an adult is about|30 per minute|12 to 16 per minute|60 per minute|5 per minute|1|At rest.
+Haemoglobin mainly carries|nitrogen|glucose|oxygen|water|2|As oxyhaemoglobin.
+Most of the carbon dioxide is transported as|dissolved CO₂|carbaminohaemoglobin|carbon monoxide|bicarbonate|3|About 70%.
+Oxygen is transported mainly as|oxyhaemoglobin|dissolved oxygen|bicarbonate|carbaminohaemoglobin|0|About 97%.
+The respiratory pigment in human blood is|insulin|haemoglobin|melanin|chlorophyll|1|In the RBCs.
+The enzyme carbonic anhydrase is present in|plasma only|lung walls|red blood cells|bone|2|Speeds up the formation of carbonic acid.
+Emphysema is a condition in which|the bronchi are inflamed|the trachea is blocked|the diaphragm is torn|the alveolar walls are damaged|3|Often caused by smoking.
+Asthma is|difficulty in breathing due to inflammation of the bronchi and bronchioles|a damage of alveoli|an infection of the pleura|a bone disease|0|Causes wheezing.
+The tidal volume is about|1200 mL|500 mL|2500 mL|100 mL|1|Air inspired or expired in a normal breath.
+The inspiratory reserve volume is about|500 mL|1100 mL|2500 to 3000 mL|1200 mL|2|Extra air that can be inspired.
+The expiratory reserve volume is about|500 mL|2500 mL|1200 mL|1000 to 1100 mL|3|Extra air that can be expired.
+The residual volume is about|1100 to 1200 mL|500 mL|2500 mL|4500 mL|0|Remains after forced expiration.
+The vital capacity is|TV + RV|IRV + ERV + TV|ERV + RV|IRV only|1|The maximum air that can be breathed out.
+The total lung capacity is|TV + RV|ERV + IRV|vital capacity + residual volume|IRV only|2|The total air in the lungs.
+The inspiratory capacity is|TV + ERV|ERV + RV|RV only|tidal volume + inspiratory reserve volume|3|Air that can be inhaled after normal expiration.
+The functional residual capacity is|ERV + RV|TV + RV|IRV + ERV|TV only|0|The air left after normal expiration.
+The partial pressure of oxygen in the alveoli is about|40 mm Hg|104 mm Hg|159 mm Hg|0 mm Hg|1|Lower than in the atmosphere.
+The partial pressure of oxygen in the atmosphere is about|104 mm Hg|40 mm Hg|159 mm Hg|0 mm Hg|2|At sea level.
+The partial pressure of carbon dioxide in the alveoli is about|45 mm Hg|104 mm Hg|0 mm Hg|40 mm Hg|3|Lower than in venous blood.
+The solubility of CO₂ is, compared with O₂,|20 to 25 times higher|equal|lower|zero|0|So CO₂ diffuses more easily.
+The exchange of gases across the alveolar membrane occurs by|active transport|simple diffusion|osmosis|endocytosis|1|Down a pressure gradient.
+Each haemoglobin molecule can carry|two oxygen molecules|one oxygen molecule|four oxygen molecules|eight oxygen molecules|2|One per haem.
+The oxygen dissociation curve is|linear|hyperbolic|flat|sigmoid|3|A relation between pO₂ and saturation.
+The oxygen dissociation curve shifts to the right with|high pCO₂, high H⁺ and high temperature|low pCO₂|low H⁺|low temperature|0|In the tissues.
+The Bohr effect is the|effect of oxygen on CO₂|effect of CO₂ and H⁺ on the binding of oxygen to haemoglobin|effect of temperature on pressure|effect of light on RBCs|1|Aids oxygen release in tissues.
+The respiratory rhythm centre is in the|cerebrum|cerebellum|medulla oblongata|spinal cord|2|Controls the basic rhythm.
+The pneumotaxic centre is in the|medulla|cerebrum|cerebellum|pons|3|Moderates the rhythm.
+Every 100 mL of oxygenated blood can deliver about|5 mL of O₂ to the tissues|25 mL|50 mL|1 mL|0|Under normal conditions.
+Every 100 mL of oxygenated blood carries about|5 mL|20 mL of O₂|100 mL|1 mL|1|Mostly as oxyhaemoglobin.
+About what percentage of CO₂ is transported as carbaminohaemoglobin?|70%|7%|20 to 25%|0%|2|Bound to haemoglobin.
+About what percentage of CO₂ is transported as bicarbonate?|20%|7%|0%|70%|3|Through carbonic anhydrase.
+About what percentage of CO₂ is dissolved in plasma?|7%|70%|20%|0%|0|A small fraction.
+The chloride shift is the movement of|sodium into RBCs|chloride ions into the RBCs as bicarbonate moves out|oxygen into plasma|CO₂ into the lungs|1|Maintains electrical balance.
+Carbon monoxide binds to haemoglobin|less strongly than oxygen|equally to oxygen|more strongly than oxygen does|not at all|2|Hence it is poisonous.
+Silicosis is an occupational respiratory disorder caused by|asbestos fibres|coal dust|pollen|silica dust|3|In grinding and stone-breaking industries.
+Asbestosis is caused by|asbestos fibres|silica dust|coal dust|pollen|0|In the asbestos industry.
+The residual volume|can be exhaled|cannot be expelled from the lungs|is the tidal volume|is zero|1|Even after forced expiration.
+The vital capacity of a healthy adult is about|500 mL|1200 mL|3500 to 4500 mL|6000 mL|2|Varies with age and sex.
+The total lung capacity of an adult is about|500 mL|1200 mL|2500 mL|5000 to 6000 mL|3|Vital capacity plus residual volume.
+With a tidal volume of 500 mL and 12 breaths per minute, the pulmonary ventilation is|6000 mL per minute|500 mL per minute|12 000 mL per minute|60 mL per minute|0|500 × 12.
+The wall of an alveolus consists of a thin layer of|cuboidal epithelium|squamous epithelium|columnar epithelium|bone|1|For easy diffusion.

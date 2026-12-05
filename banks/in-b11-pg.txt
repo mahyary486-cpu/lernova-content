@@ -1,0 +1,51 @@
+#EEEEEEEEEEEEEEEEEMMMMMMMMMMMMMMMMMMMHHHHHHHHHHHHHH
+Growth in plants is generally|indeterminate (open)|determinate|absent|limited to animals|0|Plants grow throughout life by meristems.
+Meristems are regions of|dead cells|active cell division|food storage|water transport|1|Apical and lateral meristems.
+The three phases of growth are the meristematic, elongation and|division phase|death phase|maturation phases|dormancy phase|2|From the root tip upwards.
+In arithmetic growth the length of an organ increases|exponentially|not at all|in jumps only|linearly with time|3|For example a root elongating at a constant rate.
+In geometric growth the initial slow phase is the|lag phase|log phase|stationary phase|decline phase|0|Followed by the log phase.
+A sigmoid growth curve has|only a log phase|lag, log and stationary phases|only a lag phase|no phases|1|An S-shaped curve.
+Auxin was first isolated from oat coleoptile tips by|Kurosawa|Skoog|F. W. Went|Miller|2|The Avena curvature test.
+Gibberellins were discovered by|Went|Skoog|Darwin|Kurosawa (from Gibberella fujikuroi)|3|A cause of 'foolish seedling' disease in rice.
+Cytokinins were discovered by|Skoog and Miller|Went|Kurosawa|Darwin|0|From tissue culture work.
+The natural auxin is|GA₃|IAA (indole-3-acetic acid)|zeatin|ABA|1|Made at shoot tips.
+A natural cytokinin is|IAA|GA₃|zeatin|ABA|2|First isolated from maize.
+The gaseous plant hormone is|auxin|abscisic acid|gibberellin|ethylene|3|Promotes ripening.
+The plant stress hormone is|abscisic acid (ABA)|auxin|gibberellin|cytokinin|0|Helps plants withstand stress.
+Cell elongation is promoted mainly by|abscisic acid|auxin|ethylene|none of these|1|In shoots.
+Cell division is promoted by|abscisic acid|ethylene|cytokinins|none of these|2|Along with auxin.
+Fruit ripening is promoted by|auxin|abscisic acid|cytokinin|ethylene|3|A gaseous hormone.
+Seed dormancy is broken by|gibberellins|abscisic acid|ethylene|none of these|0|Promote germination.
+Apical dominance is caused by|cytokinin|auxin from the apical bud|ethylene|abscisic acid|1|It inhibits lateral buds.
+Cytokinins promote|apical dominance|leaf fall|growth of lateral buds, overcoming apical dominance|dormancy|2|Opposite to auxin.
+Auxins are used to induce|ripening only|dormancy|leaf fall|rooting in stem cuttings|3|For example IBA and NAA.
+Auxins are used to produce|seedless fruits (parthenocarpy)|dormancy|abscission|ripening of fruit|0|Fruit forms without fertilisation.
+2,4-D is used as a|fertiliser|weedicide (herbicide)|insecticide|fungicide|1|Kills dicot weeds.
+Gibberellins increase|leaf fall|dormancy|the length of the stem (for example in sugarcane)|ripening|2|Increases the yield.
+Spraying gibberellins on grapes|promotes ripening|causes dormancy|kills the plant|elongates the stalks and increases fruit size|3|Loosens the bunches.
+Cytokinins help to|delay leaf senescence|promote ripening|cause leaf fall|cause dormancy|0|By mobilising nutrients.
+Ethylene promotes|dormancy|fruit ripening and leaf and flower abscission|stem elongation|cell division|1|Also senescence.
+Ethephon is a compound that releases|auxin|gibberellin|ethylene|abscisic acid|2|Used to hasten ripening.
+Abscisic acid induces|germination|cell division|stem elongation|seed dormancy|3|Opposes gibberellin.
+Abscisic acid causes|closure of stomata|opening of stomata|cell division|root growth|0|Under water stress.
+Photoperiodism is the|response to temperature|response of plants to the relative lengths of light and dark periods|response to gravity|response to touch|1|Controls flowering.
+Short-day plants flower when|the day length is longer than the critical period|the temperature is high|the day length is shorter than a critical period|they receive no light|2|For example Xanthium.
+Long-day plants flower when|the day length is shorter|the temperature is low|they receive no light|the day length exceeds a critical period|3|For example spinach.
+Day-neutral plants|flower irrespective of the day length|need short days|need long days|never flower|0|For example tomato.
+Vernalisation is the|effect of light|promotion of flowering by exposure to low temperature|effect of gravity|effect of ethylene|1|For example in winter wheat.
+A plant that needs vernalisation is|maize|rice|winter wheat|sugarcane|2|Sown in autumn.
+The pigment involved in the photoperiodic response is|chlorophyll|carotene|xanthophyll|phytochrome|3|A light-sensitive protein.
+Differentiation is the process by which|cells derived from meristems become specialised|cells die|cells divide only|cells become meristematic|0|In structure and function.
+Dedifferentiation is the process by which|cells die|permanent cells regain the capacity to divide|cells specialise|cells stop growing|1|For example interfascicular cambium.
+Redifferentiation is the process by which|cells die|cells divide only|dedifferentiated cells lose the capacity to divide again and mature|cells become stem cells|2|They produce secondary tissues.
+Development includes|growth only|death only|differentiation only|both growth and differentiation|3|All changes during the life cycle.
+Heterophylly is an example of|plasticity in plants|dormancy|senescence|tropism|0|Different leaf forms in the same plant.
+Heterophylly is seen in|rice|cotton, coriander and larkspur|wheat|maize|1|Juvenile and mature leaves differ.
+Absolute growth rate measures|growth as a fraction of the initial size|the number of leaves|the total growth per unit time|the mass of seeds|2|For example cm per day.
+Relative growth rate measures|total growth only|the number of cells only|the final size only|growth per unit time as a fraction of the initial parameter|3|Expressed per unit initial size.
+The conditions required for growth are|water, oxygen, nutrients and a suitable temperature|light only|ethylene only|none of these|0|Along with hormones.
+Ethylene is involved in|stem elongation only|the triple response of etiolated seedlings|water uptake|photosynthesis|1|Swelling of axis and horizontal growth.
+An example of a short-day plant is|spinach|tomato|Xanthium|wheat|2|Cocklebur.
+An example of a long-day plant is|Xanthium|rice|tobacco|spinach|3|Flowers in long days.
+The critical day length is|the specific duration of light that induces flowering|the total life of the plant|the time of germination|the time of dormancy|0|Differs from species to species.
+Gibberellins promote bolting in|rice|beet and cabbage|wheat|maize|1|Rapid elongation of the flowering stalk.
