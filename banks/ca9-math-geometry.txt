@@ -1,0 +1,21 @@
+#EEMMEEMHMEEMHMHHHEHM
+How do you find the volume of a rectangular prism?|2(lw + lh + wh)|length × width × height|l + w + h|l × w|1|Volume is the area of the base times the height.
+What is the area of a rectangle that is 5 m by 3 m?|15 m²|8 m²|16 m²|30 m²|0|A = l × w = 5 × 3 = 15.
+A right triangle has legs 6 and 8. What is the hypotenuse?|14|12|100|10|3|√(36 + 64) = 10.
+What is the sum of the interior angles of a hexagon?|540°|360°|720°|900°|2|(6 − 2) × 180° = 720°.
+What is the formula for the area of a triangle?|base × height|½ × base × height|base + height|½ × base|1|A triangle is half of a parallelogram.
+What is the sum of the interior angles of a quadrilateral?|360°|180°|540°|720°|0|(4 − 2) × 180° = 360°.
+What is the volume of a cube with edge 4?|16|12|48|64|3|4 × 4 × 4 = 64.
+An isosceles triangle has a vertex angle of 40°. What is each base angle?|40°|80°|70°|140°|2|(180 − 40) ÷ 2 = 70.
+What is the exact volume of a cylinder with r = 2 and h = 5?|10π|20π|40π|4π|1|V = πr²h = π × 4 × 5.
+Which formula gives the circumference of a circle?|C = 2πr|C = πr²|C = πr|C = 4πr|0|Circumference is 2π times the radius.
+What is the sum of the angles in a triangle?|90°|360°|270°|180°|3|The three interior angles of every triangle add to 180°.
+What is the exact area of a circle with radius 3?|6π|3π|9π|18π|2|A = πr² = π × 9.
+A 10 m by 6 m rectangle has a 2 m by 2 m square cut out. What is the remaining area?|64 m²|56 m²|52 m²|58 m²|1|60 − 4 = 56.
+Two angles of a triangle are 50° and 60°. What is the third?|70°|60°|80°|110°|0|180 − 50 − 60 = 70.
+What is the exact volume of a cone with r = 3 and h = 4?|36π|4π|9π|12π|3|V = ⅓ × π × 9 × 4 = 12π.
+A right triangle has hypotenuse 13 and one leg 5. What is the other leg?|8|18|12|144|2|√(169 − 25) = √144 = 12.
+Is a triangle with sides 7, 24 and 25 a right triangle?|No, because 7 + 24 > 25|Yes, because 7² + 24² = 25²|Yes, because 7 + 24 = 25|No, because 24² = 25² + 7²|1|49 + 576 = 625 = 25².
+Which equation states the Pythagorean theorem?|a² + b² = c²|a + b = c|a² − b² = c²|ab = c²|0|The squares of the legs add to the square of the hypotenuse.
+What is the surface area of a cube with edge 3?|27|18|36|54|3|6 × 3² = 54.
+Parallel lines are cut by a transversal. How are alternate interior angles related?|they are supplementary|they are complementary|they are equal|they are perpendicular|2|Alternate interior angles are equal.

@@ -1,0 +1,6 @@
+{
+  "Mean, median and mode": "Mean is the sum divided by the count, median is the middle value, mode is the most frequent value, and range is the largest minus the smallest.",
+  "Graphs and scatter plots": "Scatter plots show positive, negative or no correlation. Correlation does not prove causation, and truncated axes can make graphs misleading.",
+  "Probability of events": "Probability is favourable ÷ total outcomes. P(not A) = 1 − P(A) and for independent events P(A and B) = P(A) × P(B).",
+  "Simple and compound interest": "Simple interest is I = Prt and compound interest is A = P(1 + r)ⁿ. A budget compares income and expenses."
+}

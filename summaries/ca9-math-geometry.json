@@ -1,0 +1,6 @@
+{
+  "Perimeter and area": "Use A = l × w for rectangles, ½bh for triangles and πr² for circles. For composite shapes add or subtract simpler areas.",
+  "The Pythagorean theorem": "In a right triangle a² + b² = c². The converse lets you test whether a triangle is a right triangle.",
+  "Volume and surface area": "Prism volume is base area × height, cylinder volume is πr²h, and cone volume is one third of πr²h. A cube with edge a has surface area 6a².",
+  "Angle properties of triangles and polygons": "Triangle angles add to 180° and polygon angles add to (n − 2) × 180°. Parallel lines make equal alternate interior and corresponding angles."
+}

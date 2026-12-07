@@ -1,0 +1,21 @@
+#EEMEMMMHMHHEHHEMEEMH
+What is the probability of heads on a fair coin?|1|1/4|0|1/2|3|One favourable outcome out of two.
+Which formula gives simple interest?|I = P/rt|I = P + rt|I = Prt|I = Pr + t|2|Interest is principal × rate × time.
+A bag has 3 red and 7 blue marbles. What is P(red)?|3/7|3/10|7/10|1/3|1|There are 3 red marbles out of 10.
+What is the range of 3, 8, 1, 12, 6?|11|12|9|1|0|12 − 1 = 11.
+If P(rain) = 0.3, what is P(no rain)?|0.3|0.6|1.3|0.7|3|1 − 0.3 = 0.7.
+What is the simple interest on $1000 at 5 % per year for 3 years?|$50|$1150|$150|$15|2|I = 1000 × 0.05 × 3 = 150.
+What is the probability of two heads in two fair coin flips?|1/2|1/4|1/3|2|1|1/2 × 1/2 = 1/4.
+The mean of five numbers is 8. Four of them are 6, 7, 9 and 10. What is the fifth?|8|9|7|10|0|The total is 40 and the four known numbers add to 32.
+In a scatter plot y increases as x increases. What type of correlation is this?|negative correlation|no correlation|causation|positive correlation|3|Both variables move in the same direction.
+What is the probability of at least one head in two fair coin flips?|1/2|1/4|3/4|2/3|2|1 − P(two tails) = 1 − 1/4 = 3/4.
+Four numbers have mean 10. A fifth number, 20, is added. What is the new mean?|15|12|10|14|1|(40 + 20) ÷ 5 = 12.
+What is the median of 1, 3, 5, 7, 9?|5|3|25|7|0|The middle value of the ordered list is 5.
+A budget has $600 for rent and the monthly income is $2400. What percent of income is rent?|20 %|30 %|60 %|25 %|3|600 ÷ 2400 = 0.25.
+What is the value of $1000 after 2 years at 10 % compounded annually?|$1200|$1100|$1210|$1220|2|1000 × 1.1² = 1210.
+What is the mode of 2, 3, 3, 5, 7?|2|3|5|7|1|The value 3 appears most often.
+What is the median of 2, 9, 4, 7?|5.5|5|6|4|0|Ordered: 2, 4, 7, 9. The median is (4 + 7) ÷ 2 = 5.5.
+What is the mean of 2, 4 and 6?|6|3|12|4|3|(2 + 4 + 6) ÷ 3 = 4.
+What is the probability of an impossible event?|1|1/2|0|−1|2|An impossible event can never happen.
+What is the probability of rolling an even number on a fair die?|1/3|1/2|1/6|2/3|1|The even numbers are 2, 4 and 6: 3 out of 6.
+A line of best fit slopes downward. What does this suggest?|negative correlation|positive correlation|no correlation|perfect causation|0|As x increases, y tends to decrease.
