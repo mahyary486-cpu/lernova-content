@@ -2,6 +2,7 @@
 """Builds manifest.json and packs/<COUNTRY>.json for the Lernova app.
 
 manifest.json  - tiny list of countries (revision, school year, size). The app reads this first.
+packs/XX/G.json - the same, cut down to ONE grade (G = 9..12); the app downloads a grade when the student taps it.
 packs/XX.json  - everything the app needs for one country: its grades/chapters/lessons and the
                  fingerprint of every file, so the app downloads only what changed.
 Nothing is ever deleted from the content folders. Run:  python3 tools/build_manifest.py
@@ -63,10 +64,38 @@ def build():
         pack = {'country': cc, 'year': year, 'rev': rev, 'grades': grades, 'files': files}
         with open(os.path.join(ROOT, 'packs', cc + '.json'), 'w', encoding='utf-8') as f:
             json.dump(pack, f, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+        # One pack per grade (packs/XX/9.json ... 12.json): the app downloads only the grade the
+        # student taps. packs/XX.json above stays for older versions of the app.
+        per_grade = {}
+        for gn in sorted({g.get('grade') for g in grades if isinstance(g.get('grade'), int)}):
+            gg = [g for g in grades if g.get('grade') == gn]
+            gfiles = {}
+            for g in gg:
+                for c in g.get('chapters', []):
+                    cid = c['id']
+                    for rel in ('summaries/%s.json' % cid, 'banks/%s.txt' % cid, 'solutions/%s.json' % cid):
+                        if rel in files:
+                            gfiles[rel] = files[rel]
+                    for l in c.get('lessons', []):
+                        rel = 'details/%s.md' % l['id']
+                        if rel in files:
+                            gfiles[rel] = files[rel]
+            grev = hashlib.sha1(
+                (json.dumps(gfiles, sort_keys=True) + json.dumps(gg, sort_keys=True)).encode('utf-8')
+            ).hexdigest()[:10]
+            gpack = {'country': cc, 'grade': gn, 'year': year, 'rev': grev, 'grades': gg, 'files': gfiles}
+            os.makedirs(os.path.join(ROOT, 'packs', cc), exist_ok=True)
+            with open(os.path.join(ROOT, 'packs', cc, '%d.json' % gn), 'w', encoding='utf-8') as f:
+                json.dump(gpack, f, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+            per_grade[str(gn)] = {
+                'rev': grev, 'files': len(gfiles),
+                'bytes': sum(os.path.getsize(os.path.join(ROOT, p)) for p in gfiles),
+            }
         manifest['countries'][cc] = {
             'name': cfg.get('name', cc), 'year': year,
             'currentYear': current_label(cfg) if cfg else year,
             'rev': rev, 'bytes': size, 'files': len(files),
+            'grades': per_grade,
         }
     with open(os.path.join(ROOT, 'manifest.json'), 'w', encoding='utf-8') as f:
         json.dump(manifest, f, ensure_ascii=False, sort_keys=True, indent=1)
