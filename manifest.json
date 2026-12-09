@@ -4,6 +4,28 @@
    "bytes": 771612,
    "currentYear": "2026",
    "files": 480,
+   "grades": {
+    "10": {
+     "bytes": 193083,
+     "files": 120,
+     "rev": "5bcdca7340"
+    },
+    "11": {
+     "bytes": 186772,
+     "files": 120,
+     "rev": "9e06cb87ba"
+    },
+    "12": {
+     "bytes": 194115,
+     "files": 120,
+     "rev": "cc881057c5"
+    },
+    "9": {
+     "bytes": 197642,
+     "files": 120,
+     "rev": "a17afc8d6c"
+    }
+   },
    "name": "Argentina",
    "rev": "e312da2fe9",
    "year": "2026"
@@ -12,6 +34,28 @@
    "bytes": 487899,
    "currentYear": "2026",
    "files": 200,
+   "grades": {
+    "10": {
+     "bytes": 119764,
+     "files": 50,
+     "rev": "08b77b5513"
+    },
+    "11": {
+     "bytes": 121607,
+     "files": 50,
+     "rev": "155fec479d"
+    },
+    "12": {
+     "bytes": 127346,
+     "files": 50,
+     "rev": "b52f89a2e0"
+    },
+    "9": {
+     "bytes": 119182,
+     "files": 50,
+     "rev": "b402b8c867"
+    }
+   },
    "name": "Brazil",
    "rev": "dbe22d4082",
    "year": "2026"
@@ -20,6 +64,13 @@
    "bytes": 19862,
    "currentYear": "2026-2027",
    "files": 24,
+   "grades": {
+    "9": {
+     "bytes": 19862,
+     "files": 24,
+     "rev": "f43d5d3d4a"
+    }
+   },
    "name": "Canada",
    "rev": "f43d5d3d4a",
    "year": "2026-2027"
@@ -28,6 +79,28 @@
    "bytes": 485273,
    "currentYear": "2026-2027",
    "files": 560,
+   "grades": {
+    "10": {
+     "bytes": 135486,
+     "files": 160,
+     "rev": "096a9c8328"
+    },
+    "11": {
+     "bytes": 103813,
+     "files": 120,
+     "rev": "214e89838b"
+    },
+    "12": {
+     "bytes": 111050,
+     "files": 120,
+     "rev": "d5e9e6ea15"
+    },
+    "9": {
+     "bytes": 134924,
+     "files": 160,
+     "rev": "d40f53350f"
+    }
+   },
    "name": "China",
    "rev": "0c7eafabb8",
    "year": "2026-2027"
@@ -36,6 +109,28 @@
    "bytes": 629519,
    "currentYear": "2026-2027",
    "files": 288,
+   "grades": {
+    "10": {
+     "bytes": 147175,
+     "files": 66,
+     "rev": "7075c87832"
+    },
+    "11": {
+     "bytes": 123272,
+     "files": 60,
+     "rev": "5d4497d8a8"
+    },
+    "12": {
+     "bytes": 103257,
+     "files": 54,
+     "rev": "767e00ba39"
+    },
+    "9": {
+     "bytes": 255815,
+     "files": 108,
+     "rev": "9f0845eb87"
+    }
+   },
    "name": "Germany",
    "rev": "cb2a212f98",
    "year": "2026-2027"
@@ -44,6 +139,28 @@
    "bytes": 730185,
    "currentYear": "2026-2027",
    "files": 392,
+   "grades": {
+    "10": {
+     "bytes": 220672,
+     "files": 113,
+     "rev": "a40907c6a1"
+    },
+    "11": {
+     "bytes": 219927,
+     "files": 118,
+     "rev": "1d639bca71"
+    },
+    "12": {
+     "bytes": 80467,
+     "files": 48,
+     "rev": "8b9d54d8a8"
+    },
+    "9": {
+     "bytes": 209119,
+     "files": 113,
+     "rev": "c36c7472bf"
+    }
+   },
    "name": "France",
    "rev": "639a929e26",
    "year": "2026-2027"
@@ -52,6 +169,28 @@
    "bytes": 16518,
    "currentYear": "2026-2027",
    "files": 12,
+   "grades": {
+    "10": {
+     "bytes": 0,
+     "files": 0,
+     "rev": "e659c64284"
+    },
+    "11": {
+     "bytes": 0,
+     "files": 0,
+     "rev": "e2976ea341"
+    },
+    "12": {
+     "bytes": 0,
+     "files": 0,
+     "rev": "fa58849bb0"
+    },
+    "9": {
+     "bytes": 16518,
+     "files": 12,
+     "rev": "ae4418d6cc"
+    }
+   },
    "name": "United Kingdom",
    "rev": "f74f741076",
    "year": "2026-2027"
@@ -60,6 +199,23 @@
    "bytes": 680857,
    "currentYear": "2026-2027",
    "files": 552,
+   "grades": {
+    "10": {
+     "bytes": 209273,
+     "files": 162,
+     "rev": "b977d84b25"
+    },
+    "11": {
+     "bytes": 366120,
+     "files": 312,
+     "rev": "ccf1562529"
+    },
+    "9": {
+     "bytes": 105464,
+     "files": 78,
+     "rev": "81703a5ca8"
+    }
+   },
    "name": "India",
    "rev": "feb6d30898",
    "year": "2026-2027"
@@ -68,6 +224,28 @@
    "bytes": 1359379,
    "currentYear": "2026-2027",
    "files": 361,
+   "grades": {
+    "10": {
+     "bytes": 382767,
+     "files": 80,
+     "rev": "52679c38f3"
+    },
+    "11": {
+     "bytes": 401450,
+     "files": 132,
+     "rev": "0eca249eb3"
+    },
+    "12": {
+     "bytes": 58931,
+     "files": 15,
+     "rev": "8bc85ff33e"
+    },
+    "9": {
+     "bytes": 516231,
+     "files": 134,
+     "rev": "f17a9d9b6a"
+    }
+   },
    "name": "Iran",
    "rev": "4beedd6de6",
    "year": "2026-2027"
@@ -76,6 +254,18 @@
    "bytes": 549107,
    "currentYear": "2026",
    "files": 80,
+   "grades": {
+    "10": {
+     "bytes": 264518,
+     "files": 40,
+     "rev": "8b1b43c627"
+    },
+    "9": {
+     "bytes": 284589,
+     "files": 40,
+     "rev": "91e63a4bce"
+    }
+   },
    "name": "Japan",
    "rev": "f528b342d5",
    "year": "2026"
@@ -84,6 +274,28 @@
    "bytes": 545207,
    "currentYear": "2026-2027",
    "files": 330,
+   "grades": {
+    "10": {
+     "bytes": 159454,
+     "files": 96,
+     "rev": "be84ffc065"
+    },
+    "11": {
+     "bytes": 157018,
+     "files": 96,
+     "rev": "f4f6b1cc78"
+    },
+    "12": {
+     "bytes": 31364,
+     "files": 24,
+     "rev": "1b4fd59fd1"
+    },
+    "9": {
+     "bytes": 197371,
+     "files": 114,
+     "rev": "14f0e96997"
+    }
+   },
    "name": "Russia",
    "rev": "9e213486d4",
    "year": "2026-2027"
@@ -92,6 +304,28 @@
    "bytes": 559658,
    "currentYear": "2026-2027",
    "files": 160,
+   "grades": {
+    "10": {
+     "bytes": 101584,
+     "files": 40,
+     "rev": "ff49606e84"
+    },
+    "11": {
+     "bytes": 51478,
+     "files": 40,
+     "rev": "c9e98187e7"
+    },
+    "12": {
+     "bytes": 50834,
+     "files": 40,
+     "rev": "bdac51c686"
+    },
+    "9": {
+     "bytes": 355762,
+     "files": 40,
+     "rev": "aceba3ed5f"
+    }
+   },
    "name": "Tajikistan",
    "rev": "bba8b06587",
    "year": "2026-2027"
@@ -100,6 +334,28 @@
    "bytes": 707617,
    "currentYear": "2026-2027",
    "files": 160,
+   "grades": {
+    "10": {
+     "bytes": 183414,
+     "files": 40,
+     "rev": "12c15a6585"
+    },
+    "11": {
+     "bytes": 182113,
+     "files": 40,
+     "rev": "6a27fa338c"
+    },
+    "12": {
+     "bytes": 173660,
+     "files": 40,
+     "rev": "86b57c80d4"
+    },
+    "9": {
+     "bytes": 168430,
+     "files": 40,
+     "rev": "bdad61e89c"
+    }
+   },
    "name": "Turkey",
    "rev": "fd934d4f08",
    "year": "2026-2027"
@@ -108,6 +364,28 @@
    "bytes": 2787321,
    "currentYear": "2026-2027",
    "files": 547,
+   "grades": {
+    "10": {
+     "bytes": 782357,
+     "files": 133,
+     "rev": "c850f67192"
+    },
+    "11": {
+     "bytes": 548668,
+     "files": 128,
+     "rev": "7fdbd7c142"
+    },
+    "12": {
+     "bytes": 694172,
+     "files": 147,
+     "rev": "948a45c38d"
+    },
+    "9": {
+     "bytes": 762124,
+     "files": 139,
+     "rev": "75390523d4"
+    }
+   },
    "name": "United States",
    "rev": "f1236f850f",
    "year": "2026-2027"
