@@ -12,6 +12,14 @@ Field lines give a picture of the field. They leave positive charges and enter n
 
 An important fact concerns conductors. In equilibrium, the electric field inside a conductor is zero, because any field would make the free charges move until the field is canceled. For this reason, charges on a conductor sit on its surface.
 
+<!--fx-->
+## Figure
+[[fig:us-electric-field~Electric field lines around two point charges. Around a positive charge the lines point radially outward. Around a negative charge the lines point radially inward. Lines are closest together where the field is strongest.]]
+
+## Key formulas
+Electric field:
+\[ E=\frac{F}{q}=k\frac{Q}{r^2} \]
+
 ## Worked examples
 
 **Example 1: Field of a point charge.** Find the electric field 0.50 m from a charge of 5.0 x 10^-9 C.

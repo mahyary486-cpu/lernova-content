@@ -10,6 +10,10 @@ The standard electrode potential, E0, of a half-reaction is measured against the
 
 The potential is related to the free energy by delta G = -n F E, where n is the number of electrons transferred and F is the Faraday constant, 96,500 C/mol. A positive E gives a negative delta G, which agrees with spontaneity. This relationship shows that a cell potential is the same kind of information as the free-energy change.
 
+<!--fx-->
+## Figure
+[[fig:us-galvanic-cell~A galvanic cell: a zinc electrode in a zinc solution on the left (anode, oxidation) and a copper electrode in a copper solution on the right (cathode, reduction). A wire carries electrons from zinc to copper and a salt bridge joins the two solutions.]]
+
 ## Worked examples
 
 **Example 1: Cell potential.** The half-reactions are Zn 2+ + 2 e- -> Zn with E0 = -0.76 V, and Ag+ + e- -> Ag with E0 = +0.80 V. Find E cell.

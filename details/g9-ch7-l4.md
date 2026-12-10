@@ -14,6 +14,10 @@ A common rule marks a value as an outlier if it lies below Q1 - 1.5 x IQR or abo
 
 Whatever the measure, the first step is to order the data, since the median and the quartiles depend on the order. For the quartiles, split the ordered list into a lower half and an upper half, and take the median of each.
 
+<!--fx-->
+## Figure
+[[fig:us-box-plot~A box-and-whisker plot on a number line from 0 to 50. Minimum 5, first quartile Q1 = 15, median 26, third quartile Q3 = 35, maximum 45. The box spans Q1 to Q3 (the interquartile range, 20).]]
+
 ## Worked examples
 
 **Example 1: Find the mean, median, mode and range of 4, 6, 6, 8, 11.**

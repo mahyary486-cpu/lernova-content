@@ -12,6 +12,11 @@ Momentum and kinetic energy are different quantities, even though both depend on
 
 A comparison shows why neither mass nor speed alone decides. A 2000 kg truck at 10 m/s has a momentum of 20 000 kg m/s. A 1000 kg car at 25 m/s has 25 000 kg m/s. The lighter car has more momentum because its speed is so much larger.
 
+<!--fx-->
+## Key formulas
+Momentum:
+\[ p=mv \]
+
 ## Worked examples
 
 **Example 1: Computing momentum.** A 1500 kg car moves at 20 m/s. Find its momentum.

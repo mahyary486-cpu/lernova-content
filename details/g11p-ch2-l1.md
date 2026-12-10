@@ -12,6 +12,13 @@ The air around us also has weight and exerts pressure. At sea level, atmospheric
 
 When using P = F / A, the force must be in newtons, so a mass in kilograms must first be changed to a weight, W = m g. The area must be in square meters, which is a common source of mistakes when the area is given in square centimeters.
 
+<!--fx-->
+## Key formulas
+Density:
+\[ \rho=\frac mV \]
+Pressure:
+\[ P=\frac FA \]
+
 ## Worked examples
 
 **Example 1: Pressure from force and area.** A force of 200 N acts perpendicular to a surface of area 0.50 m^2. Find the pressure.

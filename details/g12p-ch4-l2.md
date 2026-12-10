@@ -12,6 +12,16 @@ The power of a lens is P = 1 / f, with f in meters, and it is measured in diopte
 
 The eye is a converging lens system. In short sight (myopia) the eye focuses the light in front of the retina, and a diverging lens corrects it. In long sight (hyperopia) the focus falls behind the retina, and a converging lens corrects it. A magnifying glass is a converging lens used with the object inside the focal length, giving a virtual, upright, enlarged image, and a microscope uses two lenses in sequence to magnify even more.
 
+<!--fx-->
+## Figure
+[[fig:us-lens-rays~A ray diagram for a converging lens. An object arrow stands left of the lens beyond the focal point F. One ray travels parallel to the axis and refracts through the far focal point; another ray passes straight through the center of the lens. They meet to form an inverted real image on the right. Thin lens equation: 1/f = 1/d_o + 1/d_i.]]
+
+## Key formulas
+Snell's law:
+\[ n_1\sin\theta_1=n_2\sin\theta_2 \]
+Thin lens equation:
+\[ \frac1f=\frac1{d_o}+\frac1{d_i} \]
+
 ## Worked examples
 
 **Example 1: Image from a lens.** An object is 20 cm from a converging lens with f = 10 cm. Find the image.

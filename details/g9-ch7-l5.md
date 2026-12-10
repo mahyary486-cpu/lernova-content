@@ -14,6 +14,10 @@ Predicting inside the range of the data is called interpolation, and it is usual
 
 A residual is the actual value minus the predicted value, y(actual) - y(predicted). Small residuals mean that the line fits well. Finally, correlation does not prove causation. Ice cream sales and sunburns rise together in summer, but ice cream does not cause sunburn, since a third factor, hot weather, affects both.
 
+<!--fx-->
+## Figure
+[[fig:us-scatter-best-fit~A scatter plot of about twelve points rising from lower left to upper right (a positive correlation), with a straight line of best fit y = 0.8x + 1 passing close to the points.]]
+
 ## Worked examples
 
 **Example 1: Use the line y = 5x + 55 to predict the score for 6 hours of study.**

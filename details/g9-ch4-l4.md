@@ -12,6 +12,16 @@ Many problems give a percent rate. For growth by a rate r, written as a decimal,
 
 In calculations, the exponent comes before the multiplication by a, according to the order of operations. So 3(2)^4 = 3 x 16 = 48, and not 6^4.
 
+<!--fx-->
+## Figure
+[[fig:us-exp-growth-decay~Two exponential graphs. y = 2^x rises faster and faster (growth, base greater than 1). y = (1/2)^x falls toward the x-axis (decay, base between 0 and 1). Both pass through (0, 1).]]
+
+## Key formulas
+Growth:
+\[ y=a(1+r)^t \]
+Decay:
+\[ y=a(1-r)^t \]
+
 ## Worked examples
 
 **Example 1: A town has 2,000 people and grows 3% per year. Find the population after 10 years.**

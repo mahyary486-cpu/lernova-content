@@ -10,6 +10,11 @@ The pH of a buffer is found with the Henderson-Hasselbalch equation: pH = pKa + 
 
 Blood is a natural example. The H2CO3 and HCO3- pair holds the pH near 7.4, and the lungs and kidneys adjust the amounts of the two components. A buffer cannot stop pH change completely. It only reduces it.
 
+<!--fx-->
+## Key formulas
+Henderson-Hasselbalch:
+\[ \text{pH}=\text{p}K_a+\log\frac{[\mathrm{A^-}]}{[\mathrm{HA}]} \]
+
 ## Worked examples
 
 **Example 1: Find the pH of a buffer.** The solution is 0.20 M acetic acid and 0.40 M acetate, with pKa = 4.74.

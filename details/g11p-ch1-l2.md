@@ -12,6 +12,13 @@ The formula shows how the force depends on the situation. Doubling the speed mak
 
 If the inward force suddenly disappears, for example if a string breaks, the object does not fly outward. It moves in a straight line along the tangent, in the direction of its velocity at that moment, as the first law predicts. The feeling of being pushed outward in a turning car comes from your own inertia, not from a real outward force.
 
+<!--fx-->
+## Key formulas
+Centripetal acceleration:
+\[ a_c=\frac{v^2}{r} \]
+Centripetal force:
+\[ F_c=\frac{mv^2}{r} \]
+
 ## Worked examples
 
 **Example 1: Acceleration.** A car moves at 10 m/s on a circle of radius 50 m. Find its centripetal acceleration.

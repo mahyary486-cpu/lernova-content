@@ -12,6 +12,11 @@ The amount of friction depends on the two surfaces and on how hard they are pres
 
 When you analyze motion, friction must be included in the net force. If a box moves at constant velocity, the net force is zero, so the pushing force and the friction force are equal. If the push is greater than the friction, the net force is the difference, and the box accelerates according to F = ma. Air resistance works the same way; when a falling object reaches terminal velocity, the air resistance equals the weight and the net force is zero.
 
+<!--fx-->
+## Key formulas
+Weight:
+\[ W=mg \]
+
 ## Worked examples
 
 **Example 1: Weight on Earth and on the Moon.** Find the weight of a 60 kg person on Earth and on the Moon, where g = 1.6 m/s^2.

@@ -10,6 +10,11 @@ Batteries are divided into two groups. A primary battery cannot be recharged, be
 
 Corrosion is the unwanted oxidation of a metal. Iron is oxidized at one point, where it acts as an anode, and the electrons travel through the metal to another point, where oxygen is reduced in the presence of water. The Fe 2+ ions that form are oxidized further to rust. Salt speeds the process by making the water a better conductor. To prevent it, the iron can be coated with a layer of paint or zinc, which is called galvanizing. If the zinc coating is scratched, it still protects the iron, because zinc is oxidized more easily. A sacrificial anode works in the same way. A block of magnesium or zinc is attached to the steel, and it corrodes instead of the iron.
 
+<!--fx-->
+## Key formulas
+Nernst equation:
+\[ E=E^\circ-\frac{0.0592}{n}\log Q \]
+
 ## Worked examples
 
 **Example 1: The Nernst equation.** A Zn-Cu cell has [Zn 2+] = 1.0 M and [Cu 2+] = 0.010 M, with E0 = 1.10 V and n = 2.

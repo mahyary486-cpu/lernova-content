@@ -12,6 +12,11 @@ Coulomb's law gives the size of the force between two small charged objects, whi
 
 When more than two charges are present, use the principle of superposition: the net force on a charge is the vector sum of the forces from each of the other charges, taken one at a time. Finally, materials differ in how they treat charge. Conductors, such as metals, let charge move freely, while insulators, such as rubber and plastic, hold charge in place.
 
+<!--fx-->
+## Key formulas
+Coulomb's law:
+\[ F=k\frac{q_1q_2}{r^2} \]
+
 ## Worked examples
 
 **Example 1: Force between charges.** Two charges of 2.0 x 10^-6 C and 3.0 x 10^-6 C are 0.30 m apart. Find the force.

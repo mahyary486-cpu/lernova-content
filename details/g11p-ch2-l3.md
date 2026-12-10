@@ -12,6 +12,14 @@ This does not mean that something is gained for free. The fluid has a fixed volu
 
 The area ratio is often given through radii or diameters. Since the area of a circular piston is pi r^2, the ratio of areas is the square of the ratio of the radii. This is a place where many mistakes happen.
 
+<!--fx-->
+## Figure
+[[fig:us-hydraulic-press~A hydraulic press: a small piston with area A1 pushed by force F1 and a large piston with area A2 producing a bigger force F2, connected by a liquid-filled tube. Pressure is transmitted equally, so F1/A1 = F2/A2.]]
+
+## Key formulas
+Pascal's principle:
+\[ \frac{F_1}{A_1}=\frac{F_2}{A_2} \]
+
 ## Worked examples
 
 **Example 1: A hydraulic press.** The pistons of a press have areas 0.010 m^2 and 0.50 m^2. A force of 100 N acts on the small piston. Find the force on the large piston.

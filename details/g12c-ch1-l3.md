@@ -12,6 +12,11 @@ The percent ionization = x / C x 100 percent. It shows how little of a weak acid
 
 A salt can also change pH when it dissolves, because its ions may react with water. The salt of a weak acid and a strong base, such as sodium acetate, gives a basic solution, because the acetate ion is a weak base. The salt of a strong acid and a weak base, such as ammonium chloride, gives an acidic solution. The salt of a strong acid and a strong base, such as NaCl, is neutral.
 
+<!--fx-->
+## Key formulas
+pH:
+\[ \text{pH}=-\log[\mathrm{H^+}] \]
+
 ## Worked examples
 
 **Example 1: Strong acid.** Find the pH of 0.010 M HCl.

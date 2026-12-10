@@ -12,6 +12,10 @@ To write a parallel line, keep the slope, and use the given point to find the ne
 
 Sometimes a letter in the equation has to be found so that two lines are perpendicular or parallel. Set up the condition on the slopes and solve. For y = kx + 1 to be perpendicular to y = 4x - 3, we need k x 4 = -1, so k = -1/4.
 
+<!--fx-->
+## Figure
+[[fig:us-parallel-perpendicular~Three lines. y = x/2 + 1 and y = x/2 - 2 are parallel because both have slope 1/2. The line y = -2x + 1 has slope -2, the negative reciprocal of 1/2, so it is perpendicular to both.]]
+
 ## Worked examples
 
 **Example 1: Write the line through (0, 2) that is parallel to y = 4x - 1.**

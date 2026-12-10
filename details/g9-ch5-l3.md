@@ -12,6 +12,13 @@ The patterns are used by identifying a and b. The a and b can be any expressions
 
 The patterns are also useful in arithmetic. To calculate 31 x 29, write it as (30 + 1)(30 - 1) = 900 - 1 = 899. To calculate 52^2, write (50 + 2)^2 = 2500 + 200 + 4 = 2704. These tricks show how algebra can make a calculation easy.
 
+<!--fx-->
+## Key formulas
+Square of a binomial:
+\[ (a+b)^2=a^2+2ab+b^2 \]
+Difference of squares:
+\[ (a-b)(a+b)=a^2-b^2 \]
+
 ## Worked examples
 
 **Example 1: Expand (x + 6)^2.**

@@ -12,6 +12,16 @@ The discriminant is also useful for finding unknown coefficients. To find the va
 
 To choose a method, factor if the factors are easy to see, use square roots when there is no x term, and use the formula when nothing else is quick. The formula works every time, and so it is a safe choice.
 
+<!--fx-->
+## Figure
+[[fig:us-discriminant~Three parabolas that all open upward. One crosses the x-axis twice (discriminant D greater than 0, two real roots), one touches the x-axis once (D = 0, one root) and one stays above the axis (D less than 0, no real roots).]]
+
+## Key formulas
+Quadratic formula:
+\[ x=\frac{-b\pm\sqrt{b^2-4ac}}{2a} \]
+Discriminant:
+\[ D=b^2-4ac \]
+
 ## Worked examples
 
 **Example 1: Solve x^2 - 5x + 6 = 0.**

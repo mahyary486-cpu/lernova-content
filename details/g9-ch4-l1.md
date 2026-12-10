@@ -12,6 +12,15 @@ In an expression with coefficients and several variables, handle each part separ
 
 The role of parentheses is crucial. In (-2)^2 the base is -2, so the result is (-2) x (-2) = 4. In -2^2 the base is only 2, and the negative sign is applied after squaring, so the result is -4. The same care is needed with coefficients, because (3x)^2 = 9x^2, since both the 3 and the x are squared.
 
+<!--fx-->
+## Key formulas
+Product rule:
+\[ a^m\cdot a^n=a^{m+n} \]
+Quotient rule:
+\[ \frac{a^m}{a^n}=a^{m-n} \]
+Power rule:
+\[ (a^m)^n=a^{mn} \]
+
 ## Worked examples
 
 **Example 1: Simplify (2x^3)(5x^4).**

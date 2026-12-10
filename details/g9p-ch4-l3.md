@@ -12,6 +12,13 @@ Gravitational potential energy is the energy stored because of an object's heigh
 
 There are also other kinds of stored energy. Chemical energy is stored in food, fuel and batteries. Elastic energy is stored in a stretched spring or rubber band. All of them can be transformed into motion or heat.
 
+<!--fx-->
+## Key formulas
+Kinetic energy:
+\[ KE=\frac12 mv^2 \]
+Gravitational potential energy:
+\[ PE=mgh \]
+
 ## Worked examples
 
 **Example 1: Kinetic energy.** A 4 kg object moves at 3 m/s. What is its kinetic energy?

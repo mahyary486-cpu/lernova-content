@@ -14,6 +14,14 @@ The intercepts are the points where the line meets the axes. To find the y-inter
 
 To graph a line, first plot the point (0, b), and then use the slope as rise over run. From the point, move up by the numerator and right by the denominator, which gives a second point. Draw the line through the two points. The form also describes real situations. If a gym charges $20 to join and $15 per month, the total cost after m months is C = 15m + 20. The slope, 15, is the monthly rate, and the y-intercept, 20, is the fixed starting cost.
 
+<!--fx-->
+## Figure
+[[fig:us-slope-intercept~Graph of the line y = 2x + 1. It crosses the y-axis at (0, 1) and the x-axis at (-0.5, 0). The slope is 2: up 2 for every 1 to the right.]]
+
+## Key formulas
+Slope-intercept form:
+\[ y=mx+b \]
+
 ## Worked examples
 
 **Example 1: Find the slope and the y-intercept of 2x + y = 7.**

@@ -12,6 +12,10 @@ A very useful fact about speed-time graphs is that the area between the line and
 
 Be careful with the two kinds of graph. A flat line means "at rest" on a distance-time graph but "constant speed" on a speed-time graph. Always read the labels and units on the axes before you interpret a picture.
 
+<!--fx-->
+## Figure
+[[fig:us-motion-graphs~Two motion graphs. Distance-time: a rising line (steady speed), a flat segment (at rest) and a steeper rising line (faster); the slope equals speed. Speed-time: a rising line (speeding up, slope = acceleration), a flat line (constant speed) and a falling line (slowing down).]]
+
 ## Worked examples
 
 **Example 1: Speed from a distance-time graph.** A line goes from (0 s, 0 m) to (5 s, 20 m). Find the speed.

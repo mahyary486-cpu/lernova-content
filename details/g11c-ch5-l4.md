@@ -12,6 +12,11 @@ The size of K tells which side is favored. If K is much larger than 1, the produ
 
 The reaction quotient Q is calculated in the same way as K, but with the concentrations at any moment. Comparing Q with K tells the direction of the change. If Q is smaller than K, there are too many reactants, and the reaction proceeds in the forward direction. If Q is larger than K, there are too many products, and it proceeds in reverse. If Q equals K, the system is at equilibrium. This idea is the basis of Le Chatelier's principle in the next lesson.
 
+<!--fx-->
+## Key formulas
+Equilibrium constant:
+\[ K_c=\frac{[C]^c[D]^d}{[A]^a[B]^b} \]
+
 ## Worked examples
 
 **Example 1: Writing K.** Write the expression of K for N2 + 3 H2 <-> 2 NH3.

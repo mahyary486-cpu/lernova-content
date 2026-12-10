@@ -12,6 +12,11 @@ A simple coffee-cup calorimeter works at constant pressure, so the heat it measu
 
 The same equation also solves problems in which a hot object is placed in cold water. The heat lost by the hot object is equal to the heat gained by the cold one, and from this balance an unknown specific heat or a final temperature can be found. Calorimetry rests on the conservation of energy: no energy is lost, and it only moves from one place to another.
 
+<!--fx-->
+## Key formulas
+Heat:
+\[ q=mc\Delta T \]
+
 ## Worked examples
 
 **Example 1: Heat absorbed by water.** A sample of 100 g of water warms from 20 degrees C to 30 degrees C.

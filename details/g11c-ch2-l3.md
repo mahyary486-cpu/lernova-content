@@ -12,6 +12,11 @@ Rearranging the law gives useful formulas. The number of moles is n = PV / (RT).
 
 The ideal gas law works best at low pressure and high temperature, where real gases behave almost ideally. It is still a very good approximation under ordinary conditions, and it is the main tool of gas calculations.
 
+<!--fx-->
+## Key formulas
+Ideal gas law:
+\[ PV=nRT \]
+
 ## Worked examples
 
 **Example 1: Moles of a gas.** How many moles of gas are in 5.0 L at 2.0 atm and 300 K, with R = 0.0821?

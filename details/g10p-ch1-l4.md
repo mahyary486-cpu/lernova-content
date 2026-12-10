@@ -12,6 +12,12 @@ These equations are valid only if the acceleration is constant during the whole 
 
 The third equation shows an important fact about stopping. Since d is proportional to v0^2 when v = 0 and a is fixed, a car moving twice as fast needs four times the distance to stop. This is why speed limits near schools matter far more than the numbers suggest.
 
+<!--fx-->
+## Key formulas
+\[ v=v_0+at \]
+\[ d=v_0t+\frac12 at^2 \]
+\[ v^2=v_0^2+2ad \]
+
 ## Worked examples
 
 **Example 1: Distance from rest.** A bike starts from rest and accelerates at 4.0 m/s^2 for 3.0 s. How far does it go?

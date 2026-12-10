@@ -12,6 +12,11 @@ For gases there is a third connection. At standard temperature and pressure, STP
 
 Percent composition tells what fraction of the mass of a compound comes from each element. It is the mass of the element in one mole of the compound divided by the molar mass of the compound, multiplied by 100 percent. It is useful for comparing fertilizers, ores and foods, and the percentages of all the elements add up to 100 percent.
 
+<!--fx-->
+## Key formulas
+Moles:
+\[ n=\frac{m}{M} \]
+
 ## Worked examples
 
 **Example 1: Mass to moles.** How many moles are in 36 g of water, whose molar mass is 18 g/mol?

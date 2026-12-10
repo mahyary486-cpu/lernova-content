@@ -12,6 +12,10 @@ The method has four steps. First, write each equation in slope-intercept form, y
 
 Graphing is quick and visual, but it has a limit. If the lines cross at a point that is not on the grid, such as (1/3, 5/2), it is almost impossible to read the coordinates exactly from a drawing. For such systems, the algebraic methods of the next lessons are better.
 
+<!--fx-->
+## Figure
+[[fig:us-system-graph~Two lines, x + y = 5 and y = x - 1, drawn on the same coordinate plane. They cross at the point (3, 2), which is the solution of the system.]]
+
 ## Worked examples
 
 **Example 1: Solve y = 2x - 1 and y = -x + 5.**

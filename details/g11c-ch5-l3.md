@@ -12,6 +12,14 @@ An energy profile is a graph that shows the energy of the system during a reacti
 
 A catalyst lowers the peak of the profile, so the activation energy is smaller for both the forward and the reverse reaction. The levels of the reactants and of the products do not move, so delta H does not change.
 
+<!--fx-->
+## Figure
+[[fig:us-energy-profile~A reaction energy profile. Energy rises from the reactants up to a peak (the transition state) and then falls to the products. The height from reactants to the peak is the activation energy Ea; the difference between reactants and products is delta H. Here the products are lower, so the reaction is exothermic.]]
+
+## Key formulas
+Arrhenius equation:
+\[ k=Ae^{-E_a/RT} \]
+
 ## Worked examples
 
 **Example 1: Finding Ea from a graph.** A plot of ln k against 1 / T has a slope of -6000 K. Take R = 8.31 J/(mol K).

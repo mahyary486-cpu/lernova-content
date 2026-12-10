@@ -14,6 +14,14 @@ In applications, the slope has units. If a car's distance changes by 120 miles i
 
 The slope can also be used to find an unknown coordinate. If the slope is given, substitute the known values into the slope formula, and solve the resulting equation.
 
+<!--fx-->
+## Figure
+[[fig:us-slope-rise-run~Graph of a straight line through (1, 0) and (5, 2). A horizontal run of 4 and a vertical rise of 2 are marked, so the slope is rise/run = 2/4 = 1/2.]]
+
+## Key formulas
+Slope:
+\[ m=\frac{y_2-y_1}{x_2-x_1}=\frac{\text{rise}}{\text{run}} \]
+
 ## Worked examples
 
 **Example 1: Find the slope of the line through (2, 5) and (6, 1).**

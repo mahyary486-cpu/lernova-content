@@ -12,6 +12,14 @@ There is another useful way to write a quadratic, called vertex form: y = a(x - 
 
 The domain of every quadratic function is all real numbers, since any x can be substituted. The range depends on the vertex. For a parabola that opens upward, it starts at the y-value of the vertex and goes up.
 
+<!--fx-->
+## Figure
+[[fig:us-parabola-vertex~Graph of the parabola y = x^2 - 1. The vertex is (0, -1), the axis of symmetry is the dashed line x = 0, and the x-intercepts (roots) are x = -1 and x = 1.]]
+
+## Key formulas
+Vertex x-coordinate:
+\[ x=-\frac{b}{2a} \]
+
 ## Worked examples
 
 **Example 1: Graph y = x^2 - 4x + 3.**

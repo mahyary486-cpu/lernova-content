@@ -12,6 +12,11 @@ The resistance of a wire depends on its shape and material through R = rho L / A
 
 Temperature matters too. For metals, the resistance increases as the temperature rises, because the atoms vibrate more and scatter the moving electrons more often. For this reason a bulb has less resistance when it is cold, and it draws a large current at the moment it is switched on.
 
+<!--fx-->
+## Key formulas
+Ohm's law:
+\[ V=IR \]
+
 ## Worked examples
 
 **Example 1: Current.** A charge of 30 C passes a point in 10 s. Find the current.

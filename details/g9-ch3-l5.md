@@ -12,6 +12,10 @@ A system of inequalities is two or more inequalities taken together. The solutio
 
 Word problems translate directly. The words at most mean <=, and at least means >=. If shirts cost $8 and hats cost $5 and the budget is at most $40, then 8s + 5h <= 40. In problems about real objects, the quantities cannot be negative, so we also add s >= 0 and h >= 0, which restrict the region to the first quadrant.
 
+<!--fx-->
+## Figure
+[[fig:us-inequality-region~The line x + y = 5 drawn dashed, because points on the line are not included. The region above and to the right of the line, which does not contain the origin, is shaded: it is the solution of x + y > 5.]]
+
 ## Worked examples
 
 **Example 1: Is (1, 4) a solution of y > 2x + 1?**

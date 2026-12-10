@@ -12,6 +12,11 @@ Lifting is an important special case. To lift an object at constant speed, you m
 
 Work is a way of transferring energy: when work is done on an object, the object gains energy. That is why the unit of work is the same as the unit of energy.
 
+<!--fx-->
+## Key formulas
+Work:
+\[ W=Fd \]
+
 ## Worked examples
 
 **Example 1: Pushing a box.** A force of 20 N moves a box 5 m in the direction of the force. How much work is done?

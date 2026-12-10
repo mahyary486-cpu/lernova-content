@@ -12,6 +12,11 @@ A source of electrical energy has an emf (electromotive force), which is the ene
 
 This also explains why electricity is sent over long distances at a high voltage. The power lost in the cables is I^2 R. For the same transmitted power P = I V, a higher voltage means a smaller current, and the loss falls with the square of the current. Fuses and circuit breakers protect circuits by cutting the current when it becomes too large.
 
+<!--fx-->
+## Key formulas
+Electric power:
+\[ P=IV=I^2R=\frac{V^2}{R} \]
+
 ## Worked examples
 
 **Example 1: Power of a heater.** A heater has a resistance of 24 ohm and is connected to a 120 V supply. Find its power.

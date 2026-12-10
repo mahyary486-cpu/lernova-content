@@ -10,6 +10,11 @@ There are two ways to describe the terms. The recursive formula says how to get 
 
 It is useful to compare this with an arithmetic sequence, which adds a common difference and gives a linear function. To tell the two apart, check the differences first. If they are constant, the sequence is arithmetic. If not, check the ratios, and if they are constant, the sequence is geometric. For 2, 4, 8, the differences are 2 and 4, which are not constant, but the ratios are both 2, so it is geometric. Checking a single ratio is not enough, since the ratio must be the same for every pair of neighbors.
 
+<!--fx-->
+## Key formulas
+Geometric sequence:
+\[ a_n=a_1\cdot r^{\,n-1} \]
+
 ## Worked examples
 
 **Example 1: Find the 7th term of 2, 6, 18, 54, ...**

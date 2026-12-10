@@ -12,6 +12,11 @@ The Gibbs free energy combines the two effects of energy and disorder in one qua
 
 The signs of delta H and delta S give four cases. If delta H is negative and delta S positive, delta G is always negative, and the process is spontaneous at all temperatures. If delta H is positive and delta S negative, it is never spontaneous. In the two other cases, temperature decides. A process with positive delta H and positive delta S, such as melting, is spontaneous only at high temperature, and a process with negative delta H and negative delta S, such as freezing, is spontaneous only at low temperature. The dividing temperature is where delta G = 0, so T = delta H / delta S.
 
+<!--fx-->
+## Key formulas
+Gibbs free energy:
+\[ \Delta G=\Delta H-T\Delta S \]
+
 ## Worked examples
 
 **Example 1: Gibbs free energy.** A reaction has delta H = -100 kJ and delta S = -0.2 kJ/K at 300 K.

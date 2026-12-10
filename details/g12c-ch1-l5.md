@@ -12,6 +12,10 @@ An indicator is a weak acid whose color differs from the color of its conjugate 
 
 Slightly soluble salts have a solubility product, Ksp, which is the equilibrium constant of the dissolving process. For AgCl, Ksp = [Ag+][Cl-] = 1.8 x 10^-10. The ion product Q is calculated in the same way for any given concentrations. If Q is greater than Ksp, a precipitate forms. If Q is smaller, the solution is unsaturated. If Q equals Ksp, the solution is saturated. The common-ion effect lowers the solubility of a salt when a solution already contains one of its ions, since the equilibrium shifts toward the solid.
 
+<!--fx-->
+## Figure
+[[fig:us-titration-curve~A titration curve of a strong acid with a strong base. The pH stays low, then rises very steeply near the equivalence point at pH 7 and levels off at a high pH as excess base is added.]]
+
 ## Worked examples
 
 **Example 1: Titration.** A volume of 25.0 mL of HCl is neutralized by 20.0 mL of 0.100 M NaOH. Find the concentration of the acid.

@@ -12,6 +12,11 @@ Carbon dating uses carbon-14, which has a half-life of 5730 years. It forms in t
 
 Radiation is useful but dangerous, because it ionizes atoms and damages cells. The three rules of protection are time, distance and shielding. Reduce the time of exposure, increase the distance from the source, since the intensity falls quickly as one moves away, and place a suitable barrier in between. Radioisotopes are used as tracers in medicine, in radiotherapy to destroy tumors, in dating, and in sterilizing food and medical equipment.
 
+<!--fx-->
+## Key formulas
+Half-life:
+\[ N=N_0\left(\frac12\right)^{t/t_{1/2}} \]
+
 ## Worked examples
 
 **Example 1: Half-lives.** A 40 g sample has a half-life of 3 days. How much is left after 12 days?

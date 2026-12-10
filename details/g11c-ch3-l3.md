@@ -12,6 +12,11 @@ The changes in boiling and freezing points are calculated with delta T_b = i K_b
 
 The van't Hoff factor is the number of particles that one formula unit gives in solution. Sugar does not break into ions, so i = 1. Sodium chloride gives two ions, so i = 2, and calcium chloride gives three, so i = 3. This is why salt melts ice better than sugar at the same molality. In practice the real value of i is a little smaller, because ions attract each other, but the whole numbers are used in this course. The boiling point rises, so delta T_b is added to the normal boiling point, and the freezing point falls, so delta T_f is subtracted from the normal freezing point.
 
+<!--fx-->
+## Key formulas
+Freezing point depression / boiling point elevation:
+\[ \Delta T=i\,K\,m \]
+
 ## Worked examples
 
 **Example 1: Freezing point of a sugar solution.** A 1.0 m solution of sugar in water has i = 1.

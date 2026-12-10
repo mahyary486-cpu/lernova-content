@@ -12,6 +12,11 @@ At the atomic scale the joule is too large, so physicists use the electron-volt 
 
 Potential and field are connected. In a uniform field, E = V / d, where d is the distance along the field between two points with potential difference V. The field points from high potential to low potential, and it is always perpendicular to the equipotential surfaces, which are surfaces of constant potential. No work is needed to move a charge along an equipotential surface.
 
+<!--fx-->
+## Key formulas
+Electric potential:
+\[ V=k\frac{q}{r} \]
+
 ## Worked examples
 
 **Example 1: Potential of a point charge.** Find the potential 0.30 m from a charge of 2.0 x 10^-9 C.

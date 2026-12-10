@@ -10,6 +10,10 @@ A free-body diagram shows one chosen object, drawn as a dot or a small box, and 
 
 The net force is the vector sum of all the forces on the object: F_net = F1 + F2 + and so on. Forces along one line add with signs. Perpendicular forces combine with F_net = sqrt(Fx^2 + Fy^2), and the direction comes from tan(theta) = Fy / Fx. A force that points at an angle theta above the horizontal is replaced by its components, Fx = F cos(theta) and Fy = F sin(theta). The net force, not any single force, decides how the motion changes, which the next lessons will make precise.
 
+<!--fx-->
+## Figure
+[[fig:us-free-body~A free-body diagram of a box on a surface with four arrows from its center: the normal force N upward, the weight W = mg downward, an applied force F to the right and friction f to the left.]]
+
 ## Worked examples
 
 **Example 1: Perpendicular forces.** A puck on ice feels a force of 12 N east and a force of 5.0 N north. Find the net force.

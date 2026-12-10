@@ -12,6 +12,14 @@ This formula explains why the angle matters. The range is largest at 45 degrees,
 
 At the top of the path the object is not at rest. Only the vertical component is zero there, and the velocity is horizontal and equals vx. This is why a ball thrown at an angle still moves forward at the highest point. Remember also that mass does not matter when air resistance is ignored, so a heavy and a light projectile launched in the same way follow the same path.
 
+<!--fx-->
+## Figure
+[[fig:us-projectile~The parabolic path of a projectile launched from the ground at speed v0 and angle theta. The horizontal velocity stays constant; the vertical velocity is zero at the highest point; the horizontal distance landed from the start is the range R.]]
+
+## Key formulas
+Range on level ground:
+\[ R=\frac{v_0^2\sin 2\theta}{g} \]
+
 ## Worked examples
 
 **Example 1: A full analysis.** A ball is launched at 25 m/s at 40 degrees above level ground. Find the time of flight, the maximum height and the range.

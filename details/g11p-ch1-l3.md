@@ -12,6 +12,11 @@ The force depends on the masses and on the distance in a specific way. It is pro
 
 One detail needs care. The distance r is measured between the centers of the two objects. For a person standing on the ground, r is the distance to the center of the Earth, about 6370 km, not the height above the ground. Using the height above the surface is a frequent source of errors.
 
+<!--fx-->
+## Key formulas
+Universal gravitation:
+\[ F=G\frac{m_1m_2}{r^2} \]
+
 ## Worked examples
 
 **Example 1: Two small masses.** Two masses of 10 kg and 20 kg are 2.0 m apart. Find the gravitational force between them.

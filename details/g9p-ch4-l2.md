@@ -12,6 +12,11 @@ The formula can be rearranged. To find the work you use W = P x t, and to find t
 
 Power is not the same as energy or work, and it is not the same as the size of a machine. A small, efficient motor can be more powerful than a large, weak one. The electric energy that homes use is sold in kilowatt-hours (kWh), which is a unit of energy: using 1 kW of power for 1 hour transfers 1 kWh, which equals 3.6 million joules.
 
+<!--fx-->
+## Key formulas
+Power:
+\[ P=\frac{W}{t} \]
+
 ## Worked examples
 
 **Example 1: Finding power.** A machine does 600 J of work in 10 s. What is its power?

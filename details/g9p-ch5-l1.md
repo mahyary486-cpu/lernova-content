@@ -12,6 +12,14 @@ Waves are described by several measurable quantities. The wavelength (lambda) is
 
 These quantities are linked by the wave equation: v = f x lambda, where v is the wave speed. The speed of a wave depends on the medium, not on the frequency or the amplitude. In a given medium, if the frequency increases, the wavelength becomes shorter so that the speed stays the same.
 
+<!--fx-->
+## Figure
+[[fig:us-wave-properties~A transverse sine wave with the amplitude (maximum displacement from the middle line) marked as a vertical red segment and the wavelength (distance between two successive crests) marked as a horizontal green segment. Wave speed v = frequency f times wavelength lambda.]]
+
+## Key formulas
+Wave speed:
+\[ v=f\lambda \]
+
 ## Worked examples
 
 **Example 1: Wave speed.** A wave has a frequency of 5 Hz and a wavelength of 2 m. What is its speed?

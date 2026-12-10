@@ -12,6 +12,11 @@ Three observations could not be explained by the wave theory. First, below the t
 
 The maximum kinetic energy can be measured with a stopping potential, V_s, the voltage that just stops the fastest electrons from reaching the collector: e V_s = KE_max. A graph of the stopping potential against frequency is a straight line, whose slope gives h / e. This confirmed Einstein's theory, and he received the Nobel Prize for it.
 
+<!--fx-->
+## Key formulas
+Photon energy:
+\[ E=hf \]
+
 ## Worked examples
 
 **Example 1: Photon energy.** Light has a wavelength of 500 nm. Find the energy of one photon.

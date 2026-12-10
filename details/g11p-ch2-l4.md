@@ -12,6 +12,11 @@ A ship floats because its hollow shape displaces a huge volume of water, so that
 
 Buoyancy also changes what a scale shows. The apparent weight of an object in a fluid is its true weight minus the buoyant force. The loss of weight when an object is lowered into water equals the buoyant force, which gives a method for finding the volume and density of irregular objects. This is the famous story of the crown that Archimedes tested.
 
+<!--fx-->
+## Key formulas
+Buoyant force:
+\[ F_b=\rho_{\text{fluid}}\,V\,g \]
+
 ## Worked examples
 
 **Example 1: A buoyant force.** An object of volume 0.0020 m^3 is fully under water. Use g = 9.8 m/s^2. Find the buoyant force.

@@ -12,6 +12,16 @@ Many circuits mix the two types. The method is to reduce them step by step: repl
 
 Meters must be connected correctly. An ammeter measures current, so it is placed in series with the component, and it has a very small resistance. A voltmeter measures voltage, so it is placed in parallel with the component, and it has a very large resistance.
 
+<!--fx-->
+## Figure
+[[fig:us-circuits~Two circuit diagrams with a battery and two resistors R1 and R2. In the series circuit the resistors are in one loop and the total resistance is R = R1 + R2. In the parallel circuit the resistors are on separate branches and 1/R = 1/R1 + 1/R2.]]
+
+## Key formulas
+Series:
+\[ R=R_1+R_2+\cdots \]
+Parallel:
+\[ \frac1R=\frac1{R_1}+\frac1{R_2}+\cdots \]
+
 ## Worked examples
 
 **Example 1: Series.** Resistors of 6.0 ohm and 12 ohm are connected in series across 18 V. Find the current and the voltage across each.

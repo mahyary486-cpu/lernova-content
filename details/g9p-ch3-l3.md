@@ -12,6 +12,11 @@ The newton is defined by this law. One newton is the net force that gives a 1 kg
 
 It is very important to use the net force in the formula. If several forces act on an object, first add them with their directions, and then divide the total by the mass. The second law can be combined with the equations of motion from the previous chapter. Once you find the acceleration, you can use v = v_initial + a x t to find the speed after some time.
 
+<!--fx-->
+## Key formulas
+Newton's second law:
+\[ F=ma \]
+
 ## Worked examples
 
 **Example 1: Finding acceleration.** A 10 kg object has a net force of 50 N acting on it. What is its acceleration?

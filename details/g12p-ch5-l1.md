@@ -12,6 +12,11 @@ Mass and energy are linked. An object at rest has the rest energy E = m c^2. The
 
 Relativity has strong experimental support. Muons created in the upper atmosphere live only 2.2 microseconds at rest, and they should decay before reaching the ground, yet many arrive because their lifetime is extended by time dilation. The GPS satellites need corrections for relativity to keep accurate positions.
 
+<!--fx-->
+## Key formulas
+Mass-energy:
+\[ E=mc^2 \]
+
 ## Worked examples
 
 **Example 1: The Lorentz factor.** A spaceship moves at 0.60 c. Find gamma.

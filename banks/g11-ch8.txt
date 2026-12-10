@@ -49,3 +49,4 @@ Solve cos x = -sqrt(2)/2 on [0, 2π).|x = π/4 and x = 7π/4|x = 3π/4 and x = 5
 Solve 2 sin² x - sin x - 1 = 0 on [0, 2π).|x = π/2, 7π/6, 11π/6|x = π/2 only|x = π/6, 5π/6|x = 3π/2, 7π/6|0|Factor (2 sin x + 1)(sin x - 1) = 0, so sin x = -1/2 or sin x = 1.
 Solve 2 cos² x = cos x on [0, 2π).|x = π/3 and x = 5π/3 only|x = π/3, π/2, 3π/2, 5π/3|x = 0 and x = π|x = π/6 and x = 5π/6|1|Factor cos x (2 cos x - 1) = 0. Dividing by cos x would lose the solutions π/2 and 3π/2.
 Solve sin 2x = sqrt(3)/2 on [0, 2π).|x = π/6 and x = 5π/6|x = π/3 and x = 2π/3|x = π/6 and x = π/3|x = π/6, π/3, 7π/6, 4π/3|3|2x = π/3, 2π/3, 7π/3, 8π/3 on [0, 4π). Divide by 2.
+[[fig:us-unit-circle~The unit circle with key angles marked]] On the unit circle, what is the value of \(\cos 60^\circ\)?|1/2|\(\sqrt{3}/2\)|\(\sqrt{2}/2\)|1|0|The point at 60 degrees is \((1/2, \sqrt{3}/2)\). The x-coordinate is the cosine, so cos 60 = 1/2.

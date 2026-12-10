@@ -12,6 +12,11 @@ A useful consequence is that a factor can move between the numerator and the den
 
 All the laws from the previous lesson still hold with zero and negative exponents. A fully simplified expression has no zero or negative exponents, and each base appears only once. To simplify, combine the powers of each base with the laws, and then move any negative exponents to the other side of the fraction bar.
 
+<!--fx-->
+## Key formulas
+Zero and negative exponents:
+\[ a^0=1,\qquad a^{-n}=\frac{1}{a^n} \]
+
 ## Worked examples
 
 **Example 1: Evaluate 5^(-2) + 4^0.**

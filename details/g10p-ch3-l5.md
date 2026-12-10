@@ -10,6 +10,14 @@ Friction is parallel to the surface and points opposite to the sliding, or to th
 
 On an incline of angle theta, it is best to tilt the axes: one along the slope and one perpendicular to it. The weight mg is then split into a component along the slope, mg sin(theta), which tries to pull the object down, and a component perpendicular to the slope, mg cos(theta), which presses the object into the surface. The normal force balances the perpendicular part, so N = mg cos(theta). Without friction the acceleration down the slope is a = g sin(theta), independent of the mass. With friction opposing the sliding, a = g sin(theta) - mu_k g cos(theta). If the block slides at constant speed, the acceleration is zero and mu_k = tan(theta).
 
+<!--fx-->
+## Figure
+[[fig:us-inclined-plane~A box on a ramp inclined at angle theta. Forces: weight mg straight down, the normal force N perpendicular to the ramp, and friction f along the ramp pointing up the slope. The weight splits into mg sin(theta) along the ramp and mg cos(theta) perpendicular to it.]]
+
+## Key formulas
+Friction:
+\[ f=\mu N \]
+
 ## Worked examples
 
 **Example 1: Pushing a crate.** A 50 kg crate on a level floor has mu_s = 0.40 and mu_k = 0.30. It is pushed with 250 N. Use g = 9.8 m/s^2. Does it move, and what is its acceleration?

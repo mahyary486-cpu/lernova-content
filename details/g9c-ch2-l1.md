@@ -12,6 +12,10 @@ A neutral atom has the same number of protons and electrons, so the positive and
 
 Our picture of the atom has changed as scientists found new evidence. Dalton pictured atoms as solid, indivisible spheres. Thomson discovered the electron and imagined an atom as positive material with electrons embedded in it. Rutherford fired positive particles at a thin gold foil and found that most went straight through, but a few bounced back, so he concluded that the positive charge and most of the mass are concentrated in a tiny nucleus. Bohr then proposed that electrons move in certain energy levels around the nucleus. The modern model describes an electron cloud, in which electrons are found in regions with a certain probability.
 
+<!--fx-->
+## Figure
+[[fig:us-atom-model~A Bohr-style model of an atom: a small nucleus of protons and neutrons in the middle, with electrons shown as dots on three circular shells around it. The innermost shell holds up to 2 electrons and the next up to 8.]]
+
 ## Worked examples
 
 **Example 1: Charges.** An atom has 6 protons and 6 electrons. What is its overall charge?

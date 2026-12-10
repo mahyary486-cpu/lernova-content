@@ -12,6 +12,16 @@ When all three variables change together, the laws combine into one equation: P1
 
 These laws apply only when the amount of gas does not change. If gas leaks out of a tire, or more is pumped in, the number of moles changes, and a different equation is needed. That is the subject of the next lesson.
 
+<!--fx-->
+## Figure
+[[fig:us-boyle-law~Boyle law graph: pressure P on the vertical axis against volume V on the horizontal axis at constant temperature is a curve that falls as volume rises (an inverse relationship), so P times V stays constant.]]
+
+## Key formulas
+Boyle's law:
+\[ P_1V_1=P_2V_2 \]
+Charles's law:
+\[ \frac{V_1}{T_1}=\frac{V_2}{T_2} \]
+
 ## Worked examples
 
 **Example 1: Boyle's law.** A gas at 2.0 atm and 3.0 L expands to 6.0 L at constant temperature. Find the new pressure.

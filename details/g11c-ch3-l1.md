@@ -12,6 +12,11 @@ Mass percent is the mass of solute divided by the mass of solution, multiplied b
 
 Dilution is the addition of solvent to lower the concentration. The amount of solute does not change, so the moles before and after are the same, and M1 V1 = M2 V2. In this equation V1 and V2 can be in any unit, provided they are the same on both sides. To make 500 mL of 0.1 M solution from a 1.0 M stock solution, the volume needed is V1 = M2 V2 / M1 = 0.1 x 500 / 1.0 = 50 mL, and this is then diluted to the final volume.
 
+<!--fx-->
+## Key formulas
+Molarity:
+\[ M=\frac{\text{moles of solute}}{\text{liters of solution}} \]
+
 ## Worked examples
 
 **Example 1: Molarity.** A student dissolves 11.7 g of NaCl, whose molar mass is 58.5 g/mol, to make 500 mL of solution.

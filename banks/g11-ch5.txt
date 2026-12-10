@@ -49,3 +49,4 @@ Solve log_2(x) + log_2(x - 2) = 3.|x = -2|x = 4|x = 4 or x = -2|x = 8|1|x(x - 2)
 Solve log(x + 3) - log(x) = 1.|x = 1/3|x = 3|x = 1/10|x = 3/10|0|(x + 3)/x = 10 gives x + 3 = 10x, so x = 1/3.
 Solve log_3(x) + log_3(x - 8) = 2.|x = -1|x = 9|x = 9 or x = -1|x = 11|1|x(x - 8) = 9 gives x = 9 or x = -1. Only x = 9 keeps both arguments positive.
 What is the pH of a solution with [H+] = 0.001, using pH = -log[H+]?|-3|0.001|1000|3|3|-log(10^-3) = 3.
+Evaluate \(\log_2 8\).|3|4|2|8|0|\(2^3 = 8\), so \(\log_2 8 = 3\).

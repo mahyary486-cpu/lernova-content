@@ -12,6 +12,10 @@ The flat sections also show the melting point and the boiling point. For pure wa
 
 A cooling curve is the reverse of a heating curve. The substance releases energy, the temperature falls, and flat sections appear at the freezing point and the condensation point, which are the same temperatures as the melting and boiling points. During these plateaus, energy is released as the attractions form again.
 
+<!--fx-->
+## Figure
+[[fig:us-heating-curve~A heating curve with temperature on the vertical axis and heat added on the horizontal axis. The line rises while the substance is a solid, goes flat during melting, rises again as a liquid, goes flat during boiling, then rises as a gas. During the flat parts the added heat changes the state, not the temperature.]]
+
 ## Worked examples
 
 **Example 1: Reading a curve.** A heating curve of a solid is flat at 0 degrees C for 3 minutes. What is happening?

@@ -12,6 +12,11 @@ The minus sign carries the content of Lenz's law: the induced current flows in t
 
 A rod of length L moving at speed v perpendicular to a field B has an induced emf of B L v. This is a special case of Faraday's law, because the moving rod changes the area of the circuit. A generator uses a coil that rotates in a field. The angle changes continually, so the flux changes, and the emf follows a sine wave, emf = N B A omega sin(omega t), which is alternating current. Where the flux does not change, no emf appears.
 
+<!--fx-->
+## Key formulas
+Faraday's law:
+\[ \varepsilon=-\frac{\Delta\Phi}{\Delta t} \]
+
 ## Worked examples
 
 **Example 1: An induced emf.** A coil of 100 turns experiences a flux change from 0.040 Wb to 0.010 Wb in 0.10 s. Find the size of the induced emf.

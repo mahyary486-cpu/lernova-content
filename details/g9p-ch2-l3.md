@@ -10,6 +10,11 @@ An object accelerates in three situations: when it speeds up, when it slows down
 
 When the acceleration is constant, the velocity changes by the same amount every second, and the final velocity can be found from v_final = v_initial + a x t. If the acceleration is zero, the velocity does not change, which means the object is at rest or moves at constant velocity in a straight line.
 
+<!--fx-->
+## Key formulas
+Acceleration:
+\[ a=\frac{v_f-v_i}{t} \]
+
 ## Worked examples
 
 **Example 1: Speeding up.** A car goes from 0 to 20 m/s in 5 s. What is its acceleration?

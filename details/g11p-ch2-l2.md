@@ -12,6 +12,11 @@ The pressure given by rho g h is only the part due to the liquid. A real point i
 
 A mercury barometer uses this idea to measure the atmosphere. A tube filled with mercury is turned upside down in a dish of mercury. The mercury falls until the pressure of the column, rho g h, equals the atmospheric pressure pushing on the dish. At sea level the column is about 0.76 m high, which is why pressure is sometimes quoted in millimeters of mercury. Mercury is used because its high density makes the column short enough to handle.
 
+<!--fx-->
+## Key formulas
+Pressure at depth:
+\[ P=P_0+\rho g h \]
+
 ## Worked examples
 
 **Example 1: Pressure at depth.** Find the pressure due to water at a depth of 10 m. Use g = 9.8 m/s^2.

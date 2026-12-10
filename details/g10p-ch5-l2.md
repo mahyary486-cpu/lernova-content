@@ -12,6 +12,11 @@ Impulse is a vector, so its sign matters. When an object rebounds, its velocity 
 
 Safety devices use the theorem directly. In a crash, a passenger must lose all of the forward momentum, whatever happens. An airbag, a crumple zone or a bent knee spreads the loss over a longer time, so by F = delta p / delta t the force, and the damage, are smaller.
 
+<!--fx-->
+## Key formulas
+Impulse:
+\[ J=F\,\Delta t=\Delta p \]
+
 ## Worked examples
 
 **Example 1: A kick.** A 0.50 kg ball at rest is kicked, and it leaves at 12 m/s. Find the impulse given to the ball.

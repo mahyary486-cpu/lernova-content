@@ -12,6 +12,11 @@ This leads to an important idea: velocity can change even when the speed stays t
 
 Velocities from different reference frames can be compared by adding them when they point the same way and subtracting them when they point in opposite directions. A passenger walking forward at 1 m/s on a train that moves at 20 m/s has a velocity of 21 m/s relative to the ground, but only 1 m/s relative to the train.
 
+<!--fx-->
+## Key formulas
+Velocity:
+\[ v=\frac{\Delta d}{\Delta t} \]
+
 ## Worked examples
 
 **Example 1: Velocity with direction.** A student walks 30 m north in 10 s. What is the velocity?

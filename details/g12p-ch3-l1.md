@@ -12,6 +12,11 @@ Because the force is always perpendicular to the velocity, it does no work on th
 
 If the velocity has a component along the field as well, the particle moves in a spiral, a circle combined with steady motion along the field. This is exactly what the charged particles near Earth's poles do.
 
+<!--fx-->
+## Key formulas
+Magnetic force on a moving charge:
+\[ F=qvB\sin\theta \]
+
 ## Worked examples
 
 **Example 1: Force on a proton.** A proton (charge 1.6 x 10^-19 C) moves at 2.0 x 10^6 m/s perpendicular to a 0.50 T field. Find the force.

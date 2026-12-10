@@ -12,6 +12,13 @@ Standard form is Ax + By = C, where A, B and C are usually whole numbers and A i
 
 To check whether a point lies on a line, substitute its coordinates into the equation. If both sides are equal, the point is on the line.
 
+<!--fx-->
+## Key formulas
+Point-slope form:
+\[ y-y_1=m(x-x_1) \]
+Standard form:
+\[ Ax+By=C \]
+
 ## Worked examples
 
 **Example 1: Write the equation through (1, 2) and (3, 8).**

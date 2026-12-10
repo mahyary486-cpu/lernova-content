@@ -12,6 +12,11 @@ There are two famous applications. For a wing, the air moves faster over the cur
 
 It is important to remember the conditions. The equation applies along a single streamline, in steady flow of a fluid with little friction or turbulence, so it gives good estimates but not exact values for real fluids such as thick oil.
 
+<!--fx-->
+## Key formulas
+Bernoulli's equation:
+\[ P+\frac12\rho v^2+\rho g h=\text{constant} \]
+
 ## Worked examples
 
 **Example 1: Continuity.** A pipe narrows from a cross-section of 0.040 m^2 to 0.010 m^2. The water speed in the wide part is 2.0 m/s. Find the speed in the narrow part.

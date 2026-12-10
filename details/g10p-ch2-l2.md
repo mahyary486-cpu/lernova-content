@@ -12,6 +12,10 @@ The component method turns any addition into three steps. First, break every vec
 
 A useful check is that the magnitude of the resultant of two vectors always lies between the difference and the sum of their magnitudes. If your answer falls outside this range, you made an error. Finally, forces are in equilibrium when their resultant is zero, which means that both Rx and Ry are zero.
 
+<!--fx-->
+## Figure
+[[fig:us-vector-components~A vector v at angle theta above the horizontal split into a horizontal component vx = v cos(theta) and a vertical component vy = v sin(theta), which form a right triangle with v as hypotenuse.]]
+
 ## Worked examples
 
 **Example 1: Components of a force.** A 40 N force acts at 30 degrees above the horizontal. Find its components.

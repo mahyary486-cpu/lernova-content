@@ -14,6 +14,10 @@ A box-and-whisker plot is based on the five-number summary: the minimum, the fir
 
 The shape of a distribution is described in words. It is symmetric if the left and right sides look alike, skewed right if it has a long tail toward larger values, and skewed left if the tail points toward smaller values. An outlier is a value far from the rest.
 
+<!--fx-->
+## Figure
+[[fig:us-box-plot~A box-and-whisker plot on a number line from 0 to 50. Minimum 5, first quartile Q1 = 15, median 26, third quartile Q3 = 35, maximum 45. The box spans Q1 to Q3 (the interquartile range, 20).]]
+
 ## Worked examples
 
 **Example 1: Build a stem-and-leaf plot for 12, 15, 21, 23, 23, 27, 31, 38.**
