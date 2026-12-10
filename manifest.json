@@ -361,33 +361,33 @@
    "year": "2026-2027"
   },
   "US": {
-   "bytes": 2787321,
+   "bytes": 2811353,
    "currentYear": "2026-2027",
    "files": 547,
    "grades": {
     "10": {
-     "bytes": 782357,
+     "bytes": 788558,
      "files": 133,
-     "rev": "c850f67192"
+     "rev": "1f8e9fdaa3"
     },
     "11": {
-     "bytes": 548668,
+     "bytes": 555552,
      "files": 128,
-     "rev": "7fdbd7c142"
+     "rev": "2a5512e8f1"
     },
     "12": {
-     "bytes": 694172,
+     "bytes": 699825,
      "files": 147,
-     "rev": "948a45c38d"
+     "rev": "c30a7f4f99"
     },
     "9": {
-     "bytes": 762124,
+     "bytes": 767418,
      "files": 139,
-     "rev": "75390523d4"
+     "rev": "dd036b46b1"
     }
    },
    "name": "United States",
-   "rev": "f1236f850f",
+   "rev": "f2971cfcaf",
    "year": "2026-2027"
   }
  }
