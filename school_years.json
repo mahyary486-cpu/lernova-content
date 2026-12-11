@@ -118,5 +118,11 @@
   "start": "09-01",
   "span": 2,
   "contentYear": "2026-2027"
+ },
+ "OM": {
+  "name": "Oman",
+  "start": "08-24",
+  "span": 2,
+  "contentYear": "2026-2027"
  }
 }
