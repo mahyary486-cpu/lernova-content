@@ -270,6 +270,21 @@
    "rev": "f528b342d5",
    "year": "2026"
   },
+  "OM": {
+   "bytes": 55102,
+   "currentYear": "2026-2027",
+   "files": 30,
+   "grades": {
+    "9": {
+     "bytes": 55102,
+     "files": 30,
+     "rev": "bb3f098f33"
+    }
+   },
+   "name": "Oman",
+   "rev": "bb3f098f33",
+   "year": "2026-2027"
+  },
   "RU": {
    "bytes": 545207,
    "currentYear": "2026-2027",
