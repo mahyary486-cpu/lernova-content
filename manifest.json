@@ -376,14 +376,14 @@
    "year": "2026-2027"
   },
   "US": {
-   "bytes": 2811353,
+   "bytes": 2870491,
    "currentYear": "2026-2027",
    "files": 547,
    "grades": {
     "10": {
-     "bytes": 788558,
+     "bytes": 847696,
      "files": 133,
-     "rev": "1f8e9fdaa3"
+     "rev": "f4dfec5f5d"
     },
     "11": {
      "bytes": 555552,
@@ -402,7 +402,7 @@
     }
    },
    "name": "United States",
-   "rev": "f2971cfcaf",
+   "rev": "380ce24bed",
    "year": "2026-2027"
   }
  }
