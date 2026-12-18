@@ -3,6 +3,8 @@ import math
 from fractions import Fraction
 from decimal import Decimal
 from om_lib import *
+import om_figs as FG
+fig = lambda i, alt, q: "[[fig:%s~%s]] %s" % (i, alt, q)
 
 R = lambda rng, a, b: rng.randint(a, b)
 cx = lambda a: ("x" if a == 1 else "%dx" % a)
@@ -374,5 +376,99 @@ def c6_h5(r):
     n = r.choice([3,4]); k = R(r,0,n); w = math.comb(n,k)
     return ("تُرمى قطعة نقد متزنة %d مرات. ما احتمال ظهور الصورة %d %s بالضبط؟" % (n,k,"مرة" if k != 0 else "مرات"), fr(w,2**n), [fr(w+1,2**n), fr(1,2**n) if w != 1 else fr(2,2**n), fr(k,n) if k else "1"], "عدد الحالات الكلية %d، وعدد الحالات المناسبة %d، فالاحتمال %s." % (2**n,w,fr(w,2**n)))
 G6 = {"E":[c6_e1,c6_e2,c6_e3,c6_e4,c6_e5], "M":[c6_m1,c6_m2,c6_m3,c6_m4,c6_m5], "H":[c6_h1,c6_h2,c6_h3,c6_h4,c6_h5]}
+
+# ======================= أسئلة تعتمد على أشكال (رسوم SVG في figures/) =======================
+def f1_e(r):
+    n = R(r,3,8)
+    return (fig(FG.fig_sqgrid(n), "مربع مقسم إلى %d × %d مربعًا صغيرًا" % (n,n), "المربع الظاهر في الشكل مقسّم إلى مربعات صغيرة متطابقة. ما قيمة الجذر التربيعي لعدد المربعات الصغيرة؟"), str(n), [str(n*n), str(2*n), str(n+1)], "عدد المربعات %d × %d = %d، وجذره التربيعي %d." % (n,n,n*n,n))
+def f1_m(r):
+    n = R(r,3,8)
+    return (fig(FG.fig_sqgrid(n), "مربع مقسم إلى %d × %d مربعًا صغيرًا" % (n,n), "يتكوّن الشكل من صفوف وأعمدة متساوية العدد. ما عدد المربعات الصغيرة كاملةً؟"), str(n*n), [str(2*n), str(n*n+n), str(n*n-1)], "العدد = %d × %d = %d²  = %d." % (n,n,n,n*n))
+def f2_e(r):
+    k, op = R(r,-4,6), r.choice([">","≥","<","≤"]); flip = {">":"<","≥":"≤","<":">","≤":"≥"}; swap = {">":"≥","≥":">","<":"≤","≤":"<"}
+    return (fig(FG.fig_numberline(k,op), "خط أعداد يمثل المتباينة x %s %s" % (op,neg(k)), "أي متباينة يمثلها خط الأعداد في الشكل؟"), "x %s %s" % (op,neg(k)),
+            ["x %s %s" % (flip[op],neg(k)), "x %s %s" % (swap[op],neg(k)), "x %s %s" % (flip[swap[op]],neg(k))],
+            "الدائرة %s تعني أن العدد %s، والسهم يتجه %s." % ("المفتوحة" if op in "<>" else "المغلقة", "غير مشمول" if op in "<>" else "مشمول", "لليمين" if op in ">≥" else "لليسار"))
+def f2_m(r):
+    k = R(r,-4,6); op = r.choice([">","≥","<","≤"]); big = op in ">≥"
+    v = (k+1 if op == ">" else k) if big else (k-1 if op == "<" else k)
+    return (fig(FG.fig_numberline(k,op), "خط أعداد يمثل المتباينة x %s %s" % (op,neg(k)), "ما %s عدد صحيح يحقق المتباينة الممثلة في الشكل؟" % ("أصغر" if big else "أكبر")), neg(v),
+            [neg(v+1 if big else v-1), neg(k if op in "<>" else (k+1 if big else k-1)), neg(v-1 if big else v+1)], "نقرأ المتباينة x %s %s فنجد أن %s عدد صحيح فيها هو %s." % (op,neg(k),"أصغر" if big else "أكبر",neg(v)))
+def f3_e(r):
+    a,b = R(r,1,6),R(r,1,6)
+    return (fig(FG.fig_area(a,b), "مستطيل أبعاده x + %d و x + %d مقسم إلى أربعة أجزاء" % (a,b), "الشكل يمثّل مستطيلًا طوله x + %d وعرضه x + %d. ما مساحته الكلية؟" % (a,b)), qd(1,a+b,a*b), [qd(1,a*b,a+b), qd(1,0,a*b), qd(1,a+b,0)], "نجمع مساحات الأجزاء الأربعة: x² + %s + %s + %d." % (cx(a),cx(b),a*b))
+def f3_m(r):
+    a,b = R(r,2,8),R(r,2,8)
+    return (fig(FG.fig_area(a,b), "نموذج المساحة للمقدار (x + %d)(x + %d)" % (a,b), "في نموذج المساحة الظاهر، ما مساحة الجزء الذي لا يحوي x (الجزء البرتقالي)؟"), str(a*b), [str(a+b), str(a*b+a), str(a*b-1)], "مساحته = %d × %d = %d." % (a,b,a*b))
+def f3_h(r):
+    a,b = R(r,1,7),R(r,2,8)
+    if a == b: raise ValueError
+    return (fig(FG.fig_area(a,b), "مساحة مستطيل مقسمة إلى أربعة أجزاء", "يمثّل الشكل مساحة المقدار %s. حلّله إلى عوامل." % qd(1,a+b,a*b)), "(x + %d)(x + %d)" % (a,b), ["(x + %d)(x + %d)" % (a*b,a+b), "(x − %d)(x − %d)" % (a,b), "(x + %d)(x + %d)" % (a+b,1)], "أبعاد المستطيل هي العاملان: x + %d و x + %d." % (a,b))
+def f4_e(r):
+    m,c = r.choice([-3,-2,-1,1,2,3]), R(r,-3,4)
+    if c == 0: raise ValueError
+    return (fig(FG.fig_line(m,c), "مستقيم على شبكة إحداثيات تقاطعه مع محور y عند %s" % neg(c), "ما المقطع الصادي للمستقيم الظاهر في الشكل؟"), neg(c), [neg(-c), neg(m), neg(c+1)], "المستقيم يقطع محور y عند النقطة (0, %s)." % neg(c))
+def f4_m(r):
+    m,c = r.choice([-3,-2,-1,1,2,3]), R(r,-3,3)
+    return (fig(FG.fig_line(m,c), "مستقيم ميله %s ويمر بنقطتين معلّمتين" % neg(m), "اعتمادًا على النقطتين المعلّمتين، ما ميل المستقيم الظاهر؟"), neg(m), [neg(-m), neg(c), neg(m+1)], "الميل = التغير في y ÷ التغير في x = %s." % neg(m))
+def f4_h(r):
+    m,c = r.choice([-3,-2,-1,1,2,3]), R(r,-3,3)
+    if c == 0: raise ValueError
+    return (fig(FG.fig_line(m,c), "مستقيم على شبكة إحداثيات مع نقطتين معلّمتين", "ما معادلة المستقيم الظاهر في الشكل؟"), "y = %s" % lin(m,c), ["y = %s" % lin(m,-c), "y = %s" % lin(-m,c), "y = %s" % lin(c,m) if c != m else "y = %s" % lin(m+1,c)], "الميل %s والمقطع الصادي %s، فالمعادلة y = %s." % (neg(m),neg(c),lin(m,c)))
+def f4_h2(r):
+    m1,m2 = R(r,1,3),R(r,-3,-1); c1,xs = R(r,-3,3),R(r,1,3); ys = m1*xs+c1; c2 = ys-m2*xs
+    if not (-5 <= ys <= 8 and -5 <= c2 <= 8): raise ValueError
+    return (fig(FG.fig_two_lines(m1,c1,m2,c2,xs,ys), "مستقيمان متقاطعان عند النقطة المعلّمة بعلامة الاستفهام", "المستقيمان y = %s و y = %s يتقاطعان في النقطة المعلّمة بالشكل. ما إحداثيا هذه النقطة؟" % (lin(m1,c1),lin(m2,c2))), "(%d, %d)" % (xs,ys), ["(%d, %d)" % (ys,xs), "(%s, %d)" % (neg(-xs),ys), "(%d, %d)" % (xs+1,ys)], "نساوي: %s = %s فنجد x = %d ثم y = %d." % (lin(m1,c1),lin(m2,c2),xs,ys))
+def f5_e(r):
+    a,b,c = _tri(r,True)
+    return (fig(FG.fig_tri(a,b,c,"c"), "مثلث قائم الزاوية ضلعاه القائمان %d و %d والوتر مجهول" % (a,b), "ما طول الوتر في المثلث القائم الزاوية الظاهر في الشكل (الأطوال بالسنتيمتر)؟"), str(c), [str(a+b), str(c+1), str(c-1)], "c² = %d² + %d² = %d ومنه c = %d." % (a,b,a*a+b*b,c))
+def f5_m(r):
+    a,b,c = _tri(r,True); u = r.choice(["a","b"]); known = b if u == "a" else a; miss = a if u == "a" else b
+    return (fig(FG.fig_tri(a,b,c,u), "مثلث قائم الزاوية وتره %d وأحد ضلعيه القائمين مجهول" % c, "ما طول الضلع القائم المجهول في المثلث الظاهر في الشكل (الأطوال بالسنتيمتر)؟"), str(miss), [str(c-known), str(c+known), str(c*c-known*known)], "ضلع² = %d² − %d² = %d ومنه الضلع = %d." % (c,known,miss*miss,miss))
+def f5_m2(r):
+    k = R(r,2,9); show = r.choice(["r","d"]); rr = k
+    return (fig(FG.fig_circle(rr,show), "دائرة %s" % ("نصف قطرها %d" % rr if show == "r" else "قطرها %d" % (2*rr)), "ما مساحة الدائرة الظاهرة في الشكل؟ (بدلالة π)"), "%dπ" % (rr*rr), ["%dπ" % (2*rr), "%dπ" % rr, "%dπ" % (rr*rr*2 if show == "r" else 4*rr*rr)], "نصف القطر %d فالمساحة πr² = %dπ." % (rr,rr*rr))
+def f5_m3(r):
+    k,h = R(r,2,6),R(r,3,12)
+    return (fig(FG.fig_cyl(k,h), "أسطوانة نصف قطر قاعدتها %d وارتفاعها %d" % (k,h), "ما حجم الأسطوانة الظاهرة في الشكل؟ (بدلالة π)"), "%dπ" % (k*k*h), ["%dπ" % (2*k*h), "%dπ" % (k*h), "%dπ" % (k*k*h*2)], "V = πr²h = π × %d² × %d = %dπ." % (k,h,k*k*h))
+def f5_h(r):
+    a,b,c = r.choice([(5,12,13),(6,8,10),(9,12,15),(8,15,17),(12,16,20)])
+    return (fig(FG.fig_ladder(a,b,c), "سلم طوله %d يستند إلى حائط وقدمه تبعد %d عن الحائط" % (c,a), "يوضح الشكل سلّمًا يستند إلى حائط رأسي. ما ارتفاع النقطة التي يلامس بها السلّم الحائط؟"), str(b), [str(c-a), str(c+a), str(c*c-a*a)], "الارتفاع² = %d² − %d² = %d فالارتفاع %d." % (c,a,b*b,b))
+def f5_h2(r):
+    a,h,c = r.choice([(3,4,5),(5,12,13),(6,8,10),(12,16,20),(9,12,15)])
+    return (fig(FG.fig_iso(a,h,c), "مثلث متطابق الضلعين طول ضلعه %d وقاعدته %d" % (c,2*a), "ما ارتفاع المثلث المتطابق الضلعين الظاهر في الشكل؟"), str(h), [str(c-a), str(c+a), str(c*c-a*a)], "الارتفاع ينصّف القاعدة: h² = %d² − %d² = %d فـ h = %d." % (c,a,h*h,h))
+def f5_h3(r):
+    w,l = 2*R(r,2,5),R(r,4,9); s = Fraction(w*w,8)
+    return (fig(FG.fig_composite(w,l), "مستطيل عرضه %d وطوله %d يعلوه نصف دائرة" % (w,l), "ما مساحة الشكل المركّب الظاهر (مستطيل ونصف دائرة قطرها العرض)؟"), "%d + %sπ" % (w*l,num(s)), ["%d + %sπ" % (w*l,num(Fraction(w*w,4))), "%d + %sπ" % (w*l,num(Fraction(w*w,2))), "%d + %dπ" % (w*l,w)], "نصف الدائرة: ½ × π × %d² = %sπ، والمستطيل %d." % (w//2,num(s),w*l))
+def f6_e(r):
+    v = r.sample(range(2,26),4)
+    return (fig(FG.fig_bar(v), "مخطط أعمدة بأربعة أعمدة بقيم %s" % _ar(v), "ما قيمة أطول عمود في المخطط الظاهر في الشكل؟"), str(max(v)), [str(min(v)), str(sum(v)), str(max(v)+1)], "أطول عمود ارتفاعه %d." % max(v))
+def f6_m(r):
+    v = r.sample(range(2,26),4)
+    return (fig(FG.fig_bar(v), "مخطط أعمدة بأربعة أعمدة بقيم %s" % _ar(v), "ما مدى القيم الممثلة في المخطط الظاهر في الشكل؟"), str(max(v)-min(v)), [str(max(v)), str(sum(v)), str(max(v)+min(v))], "المدى = %d − %d = %d." % (max(v),min(v),max(v)-min(v)))
+def f6_m2(r):
+    t = r.choice([20,40,60]); a = r.sample([x for x in range(2,t,2)],2)
+    rest = t-sum(a)
+    if rest < 2: raise ValueError
+    v = a+[rest]; k = R(r,0,2); ang = Fraction(360*v[k],t)
+    return (fig(FG.fig_pie(v), "دائرة نسبية بثلاثة قطاعات A و B و C بقيم %s" % _ar(v), "في الدائرة النسبية الظاهرة، ما قياس زاوية القطاع %s بالدرجات؟" % "ABC"[k]), num(ang), [num(Fraction(360,3)), num(ang/2), num(Fraction(v[k]*100,t))], "الزاوية = (%d ÷ %d) × 360° = %s°." % (v[k],t,num(ang)))
+def f6_h(r):
+    v = r.sample(range(2,26),4); mu = Fraction(sum(v),4)
+    return (fig(FG.fig_bar(v), "مخطط أعمدة بأربعة أعمدة بقيم %s" % _ar(v), "ما الوسط الحسابي لقيم الأعمدة في المخطط الظاهر في الشكل؟"), num(mu), [str(sum(v)), num(Fraction(sum(v),3)), str(max(v)-min(v))], "الوسط = %d ÷ 4 = %s." % (sum(v),num(mu)))
+def f6_h2(r):
+    t = r.choice([20,40,50,100]); a = r.sample(range(2,t//2,2),2); v = a+[t-sum(a)]
+    if v[2] < 2: raise ValueError
+    k = R(r,0,2); pc = Fraction(100*v[k],t)
+    return (fig(FG.fig_pie(v), "دائرة نسبية بثلاثة قطاعات A و B و C بقيم %s" % _ar(v), "ما النسبة المئوية للقطاع %s من المجموع في الدائرة النسبية الظاهرة؟" % "ABC"[k]), num(pc)+"%", [num(Fraction(v[k],1))+"%", num(100-pc)+"%", num(pc/2)+"%"], "النسبة = (%d ÷ %d) × 100 = %s%%." % (v[k],t,num(pc)))
+def f6_h3(r):
+    v = [R(r,8,15) for _ in range(6)]; m = r.choice(v)
+    v += [m,m]; r.shuffle(v)
+    return (fig(FG.fig_dots(v), "مخطط نقاط للبيانات %s" % _ar(v), "ما منوال البيانات الممثلة بمخطط النقاط في الشكل؟"), str(max(set(v),key=v.count)), [str(min(v)), str(max(v)), str(sorted(v)[len(v)//2]+0 if sorted(v)[len(v)//2] != max(set(v),key=v.count) else min(v)+1)], "المنوال هو القيمة الأكثر نقاطًا فوقها.")
+G1["E"].append(f1_e); G1["M"].append(f1_m)
+G2["E"].append(f2_e); G2["M"].append(f2_m); G2["M"].append(f2_e)
+G3["E"].append(f3_e); G3["M"].append(f3_m); G3["H"].append(f3_h)
+G4["E"] += [f4_e]; G4["M"] += [f4_m]; G4["H"] += [f4_h, f4_h2]
+G5["E"] += [f5_e]; G5["M"] += [f5_m, f5_m2, f5_m3]; G5["H"] += [f5_h, f5_h2, f5_h3]
+G6["E"] += [f6_e]; G6["M"] += [f6_m, f6_m2]; G6["H"] += [f6_h, f6_h2, f6_h3]
 
 BANKS = {"om-m9-01":G1, "om-m9-02":G2, "om-m9-03":G3, "om-m9-04":G4, "om-m9-05":G5, "om-m9-06":G6}

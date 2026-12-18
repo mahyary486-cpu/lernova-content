@@ -13,7 +13,7 @@ read -rsp "GitHub token: " TOKEN; echo
 URL="https://$USERNAME:$TOKEN@github.com/$USERNAME/$REPO.git"
 python3 tools/om_index.py
 python3 tools/bump_version.py
-git add banks/om-* summaries/om-* details/om-* index.json school_years.json version.json tools/om_*
+git add banks/om-* summaries/om-* details/om-* figures/om-* index.json school_years.json version.json tools/om_*
 git commit -m "$MSG" || echo "Nothing new to commit."
 for i in 1 2 3 4 5; do
   if ! git pull --rebase origin "$BR"; then
