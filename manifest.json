@@ -76,9 +76,9 @@
    "year": "2026-2027"
   },
   "CN": {
-   "bytes": 485273,
+   "bytes": 507146,
    "currentYear": "2026-2027",
-   "files": 560,
+   "files": 592,
    "grades": {
     "10": {
      "bytes": 135486,
@@ -86,9 +86,9 @@
      "rev": "096a9c8328"
     },
     "11": {
-     "bytes": 103813,
-     "files": 120,
-     "rev": "214e89838b"
+     "bytes": 106303,
+     "files": 124,
+     "rev": "1653ad40be"
     },
     "12": {
      "bytes": 111050,
@@ -96,13 +96,13 @@
      "rev": "d5e9e6ea15"
     },
     "9": {
-     "bytes": 134924,
-     "files": 160,
-     "rev": "d40f53350f"
+     "bytes": 154307,
+     "files": 188,
+     "rev": "1acd27316f"
     }
    },
    "name": "China",
-   "rev": "0c7eafabb8",
+   "rev": "150d82b04f",
    "year": "2026-2027"
   },
   "DE": {
