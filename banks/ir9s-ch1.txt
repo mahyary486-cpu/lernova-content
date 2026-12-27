@@ -1,51 +1,51 @@
 #EEEMMMHHEEEMMMHHEEEMMMHHEEEMMMHHEEMMMHHMMMHHMMHHHH
-What are the elements of group 18 called?|Halogens|Alkali metals|Noble gases|Metalloids|2|Group 18 elements are the noble gases, which are unreactive.
-What are the columns of the periodic table called?|Periods|Shells|Series|Groups|3|Columns are groups (18 of them) and rows are periods (7 of them).
-Which particle in an atom has no electric charge?|Neutron|Proton|Electron|Ion|0|Protons are positive (+1), electrons are negative (−1) and neutrons have no charge.
-Magnesium has three electron shells. In which period is it?|Period 2|Period 3|Period 8|Period 12|1|The number of occupied shells gives the period.
-How many valence electrons do the elements of group 2 have?|1|8|3|2|3|Group 1 has 1, group 2 has 2, and groups 13 to 18 have 3 to 8 valence electrons.
-What are isotopes?|Atoms of the same element with different numbers of neutrons|Atoms with different numbers of protons|Ions with different charges|Atoms with different numbers of electrons only|0|Isotopes have the same number of protons but different numbers of neutrons.
-Proteins are polymers made from which monomers?|Glucose|Amino acids|Ethene|Nucleotides only|1|Proteins are natural polymers of amino acids.
-What is the percentage of nitrogen in ammonia, NH₃ (N = 14, H = 1)?|About 18%|About 14%|About 82%|About 50%|2|The molar mass is 14 + 3 = 17, and 14 ÷ 17 × 100 ≈ 82%.
-Which of these is a natural polymer?|Polyethylene|PVC|Starch|Nylon|2|Starch is made by plants from glucose. Polyethylene, PVC and nylon are synthetic.
-Which gas makes up about 78% of air?|Nitrogen|Oxygen|Carbon dioxide|Argon|0|Air is about 78% nitrogen (N₂), 21% oxygen and small amounts of other gases.
-What does the atomic number of an atom tell us?|The number of neutrons|The number of shells|The mass in grams|The number of protons|3|The atomic number Z is the number of protons in the nucleus.
-How many electrons are in the outer shell of the atom with atomic number 11?|3|1|7|8|1|Sodium has three shells and a single electron in the outer one.
-Polyethylene is made by joining molecules of which monomer?|Glucose|Amino acids|Methane|Ethene (C₂H₄)|3|Polyethylene is formed from many ethene molecules joined together.
-Why is it important to recycle plastics?|Plastics are made of metals|Plastics dissolve in water|Many synthetic polymers do not decay easily|Plastics are natural polymers|2|Plastic waste stays in the environment for a very long time, so reducing, reusing and recycling matters.
-Silicon is a metalloid. What does that mean?|It shows properties of both metals and nonmetals|It is a liquid metal|It is a noble gas|It is a synthetic polymer|0|Metalloids lie along the zigzag line in the periodic table and have mixed properties.
-Which list shows the metals from most reactive to least reactive?|Copper, iron, magnesium, sodium|Sodium, magnesium, iron, copper|Iron, sodium, copper, magnesium|Magnesium, sodium, copper, iron|1|This order follows the reactivity series.
-What is a monomer?|A small unit that repeats to form a polymer|A very long molecule|A metal ion|A synthetic fibre|0|A polymer is made by joining many monomers.
-What are the elements of group 1 (except hydrogen) called?|Halogens|Noble gases|Metalloids|Alkali metals|3|Group 1 elements such as lithium, sodium and potassium are the alkali metals.
-Which property is typical of metals?|They are brittle when solid|They are poor conductors of heat|They are good conductors of electricity|They have a dull surface|2|Metals are shiny, malleable and ductile, and they conduct heat and electricity well.
-What happens when an iron nail is placed in copper sulfate solution?|Copper displaces iron|Iron displaces copper from the solution|Nothing happens|Hydrogen gas is released|1|Iron is more reactive than copper, so Fe + CuSO₄ → FeSO₄ + Cu.
-A sample has a mass of 50 g and a volume of 10 cm³. What is its density?|0.2 g/cm³|5 g/cm³|500 g/cm³|40 g/cm³|1|Density = mass ÷ volume = 50 ÷ 10 = 5 g/cm³.
-Which of these metals does NOT react with dilute acids to give hydrogen?|Magnesium|Zinc|Copper|Iron|2|Copper is below hydrogen in the reactivity series, so it does not react with dilute acids.
-An atom has 17 protons and 18 neutrons. What is its mass number?|35|17|18|1|0|A = 17 + 18 = 35.
-Which mixture will react?|Copper metal and zinc sulfate solution|Gold metal and copper sulfate solution|Silver metal and copper sulfate solution|Zinc metal and copper sulfate solution|3|Only a more reactive metal displaces a less reactive one. Zinc is more reactive than copper.
-Which metal is a liquid at room temperature?|Iron|Mercury|Copper|Aluminum|1|Mercury is the only common metal that is liquid at room temperature.
-Steel is iron mixed with a small amount of which element?|Carbon|Zinc|Copper|Sulfur|0|Steel is iron with a little carbon, which makes it stronger than pure iron.
-What is an alloy?|A pure nonmetal|A compound of two nonmetals|A mixture of a metal with other elements|A polymer made from oil|2|Alloys such as steel and brass are mixtures of a metal with other elements.
-Why is gold found pure in nature?|It is very light|It is a liquid|It is a nonmetal|It is very unreactive|3|Gold does not react easily with oxygen or water, so it is found uncombined.
-How many electron shells does a neutral atom with atomic number 17 have?|2|4|3|7|2|Chlorine has three occupied shells.
-Which products form when sodium reacts with cold water?|Sodium oxide and oxygen|Sodium chloride and water|Sodium carbonate and hydrogen|Sodium hydroxide and hydrogen|3|The reaction is 2Na + 2H₂O → 2NaOH + H₂.
-An element has four electron shells and one outer electron. Where is it in the periodic table?|Group 1, period 4|Group 2, period 4|Group 1, period 2|Group 1, period 3|0|Four shells means period 4; one outer electron means group 1.
-Atom X has 6 protons and 6 neutrons. Atom Y has 6 protons and 8 neutrons. What are X and Y?|Different elements|Isotopes of the same element|Ions of one element|Atoms of different groups|1|Both have 6 protons, so they are the same element with different numbers of neutrons.
-What is chlorine used for in water treatment?|To add flavor|To kill germs|To make it hard|To lower its density|1|Chlorine is a poisonous gas that kills germs in drinking water and swimming pools.
-Which nonmetal conducts electricity?|Sulfur|Diamond|Graphite|Oxygen|2|Graphite is an important exception: it is a nonmetal that conducts electricity.
-Which gas formed by burning sulfur compounds causes acid rain?|Sulfur dioxide (SO₂)|Nitrogen (N₂)|Hydrogen (H₂)|Methane (CH₄)|0|Burning sulfur compounds makes SO₂, which dissolves in rainwater to make acid rain.
-How many electrons does a neutral atom with atomic number 17 have?|18|35|7|17|3|In a neutral atom the number of electrons equals the number of protons.
-An atom has 11 protons and 12 neutrons. What is its mass number?|11|23|12|1|1|Mass number A = protons + neutrons = 11 + 12 = 23.
-What is the percentage of chlorine in NaCl (Na = 23, Cl = 35.5)?|About 39%|About 50%|About 35%|About 61%|3|The molar mass is 58.5, and 35.5 ÷ 58.5 × 100 ≈ 61%.
-An atom has two full inner shells (10 electrons) and six outer electrons. What is its atomic number?|16|6|8|18|0|10 + 6 = 16 electrons, so the atomic number is 16.
-Which element is needed for DNA and bones and is used in matches?|Sulfur|Nitrogen|Phosphorus|Fluorine|2|Phosphorus is needed for DNA and bones, and it is used in matches and fertilizers.
-Which nonmetal is the most reactive?|Fluorine|Chlorine|Oxygen|Nitrogen|0|Fluorine is the most reactive nonmetal.
-Which reaction makes ammonia?|N₂ + O₂ → 2NO|2H₂ + O₂ → 2H₂O|C + O₂ → CO₂|N₂ + 3H₂ → 2NH₃|3|Ammonia is made from nitrogen and hydrogen, and it is used to make fertilizers.
-Why is neon unreactive?|It has only one valence electron|Its outer shell is full|It is a metal|It has no neutrons|1|A full outer shell makes neon very stable.
-Which metal gives hydrogen gas with dilute hydrochloric acid?|Copper|Silver|Magnesium|Gold|2|Metals above hydrogen in the reactivity series react with dilute acids.
-Which of these metals is the most reactive?|Copper|Gold|Iron|Sodium|3|In the reactivity series sodium is far above iron, copper and gold.
-Why do elements in the same group have similar chemical properties?|They have the same mass|They have the same number of valence electrons|They have the same number of shells|They have the same number of neutrons|1|Valence electrons decide chemical behavior, and elements in a group share the same number.
-How did Mendeleev show that his periodic table was useful?|He predicted undiscovered elements from gaps in the table|He counted electrons in atoms|He discovered all noble gases|He measured the mass of electrons|0|He left gaps for elements not yet found and predicted their properties.
-Why is copper used in electrical wires?|It is the lightest metal|It is a poor conductor|It conducts electricity well and can be drawn into wires|It never reacts with anything|2|Copper is a good conductor and is ductile (it can be drawn into thin wires).
-What is the process of joining monomers into a polymer called?|Distillation|Corrosion|Polymerization|Neutralization|2|Joining many small monomer molecules into a long chain is called polymerization.
-An atom has atomic number 20 and mass number 40. How many neutrons does it have?|40|60|10|20|3|Neutrons = A − Z = 40 − 20 = 20.
+عنصرهای گروه ۱۸ چه نام دارند؟|هالوژن‌ها|فلزهای قلیایی|گازهای نجیب|شبه‌فلزها|2|گروه ۱۸ گازهای نجیب‌اند که بسیار کم‌واکنش‌اند.
+ستون‌های جدول تناوبی چه نام دارند؟|دوره‌ها|لایه‌ها|سری‌ها|گروه‌ها|3|ستون‌ها گروه و ردیف‌ها دوره نام دارند.
+کدام ذره‌ی اتم بار الکتریکی ندارد؟|نوترون|پروتون|الکترون|یون|0|پروتون مثبت، الکترون منفی و نوترون بدون بار است.
+اتم منیزیم سه لایه‌ی الکترونی دارد. در کدام دوره است؟|دوره‌ی ۲|دوره‌ی ۳|دوره‌ی ۸|دوره‌ی ۱۲|1|شمار لایه‌ها شماره‌ی دوره است.
+عنصرهای گروه ۲ چند الکترون ظرفیت دارند؟|۱|۸|۳|۲|3|عنصرهای گروه ۲ دو الکترون در لایه‌ی آخر دارند.
+ایزوتوپ‌ها چه هستند؟|اتم‌های یک عنصر با شمار نوترون متفاوت|اتم‌هایی با شمار پروتون متفاوت|یون‌هایی با بار متفاوت|اتم‌هایی که فقط شمار الکترونشان فرق دارد|0|ایزوتوپ‌ها شمار پروتون یکسان و نوترون متفاوت دارند.
+پروتئین‌ها از کدام تکپارها ساخته شده‌اند؟|گلوکز|آمینواسیدها|اتن|فقط نوکلئوتیدها|1|پروتئین‌ها بسپار آمینواسیدها هستند.
+درصد جرمی نیتروژن در آمونیاک NH₃ چقدر است؟ (N = 14 و H = 1)|حدود ۱۸٪|حدود ۱۴٪|حدود ۸۲٪|حدود ۵۰٪|2|۱۴ تقسیم بر ۱۷ حدود ۸۲ درصد است.
+کدام یک بسپار طبیعی است؟|پلی‌اتن|PVC|نشاسته|نایلون|2|نشاسته در گیاهان ساخته می‌شود.
+کدام گاز حدود ۷۸ درصد هوا را تشکیل می‌دهد؟|نیتروژن|اکسیژن|کربن دی‌اکسید|آرگون|0|بیشترِ هوا نیتروژن است.
+عدد اتمی نشان‌دهنده‌ی چیست؟|شمار نوترون‌ها|شمار لایه‌ها|جرم به گرم|شمار پروتون‌ها|3|عدد اتمی شمار پروتون‌هاست.
+اتم با عدد اتمی ۱۱ در لایه‌ی آخر چند الکترون دارد؟|۳|۱|۷|۸|1|سدیم یک الکترون ظرفیت دارد.
+پلی‌اتن از پیوستن کدام تکپار ساخته می‌شود؟|گلوکز|آمینواسیدها|متان|اتن (C₂H₄)|3|تکپار پلی‌اتن، اتن است.
+چرا بازیافت پلاستیک مهم است؟|پلاستیک‌ها از فلز ساخته شده‌اند|پلاستیک‌ها در آب حل می‌شوند|بیشتر بسپارهای ساختگی به‌آسانی تجزیه نمی‌شوند|پلاستیک‌ها بسپار طبیعی‌اند|2|پلاستیک سال‌ها در محیط می‌ماند.
+سیلیسیم شبه‌فلز است. این یعنی چه؟|برخی ویژگی‌های فلز و نافلز را دارد|فلزی مایع است|گاز نجیب است|بسپاری ساختگی است|0|شبه‌فلز ویژگی‌هایی میان دو گروه دارد.
+کدام فلز از آهن واکنش‌پذیرتر است؟|مس|منیزیم|نقره|طلا|1|منیزیم در سری فعالیت بالاتر از آهن است.
+تکپار چیست؟|واحد کوچکی که با تکرار آن بسپار ساخته می‌شود|مولکولی بسیار بلند|یک یون فلزی|یک الیاف ساختگی|0|تکپار واحد سازنده‌ی بسپار است.
+عنصرهای گروه ۱ (به جز هیدروژن) چه نام دارند؟|هالوژن‌ها|گازهای نجیب|شبه‌فلزها|فلزهای قلیایی|3|گروه ۱ فلزهای قلیایی است.
+کدام ویژگی مربوط به فلزهاست؟|در حالت جامد شکننده‌اند|رسانای ضعیف گرما هستند|رسانای خوب برق‌اند|سطح کدر دارند|2|فلزها برق را خوب عبور می‌دهند.
+با قرار دادن میخ آهنی در محلول مس سولفات چه می‌شود؟|مس جای آهن را می‌گیرد|آهن مس را از محلول جابه‌جا می‌کند|هیچ اتفاقی نمی‌افتد|گاز هیدروژن آزاد می‌شود|1|آهن واکنش‌پذیرتر از مس است.
+نمونه‌ای ۵۰ گرم جرم و ۱۰ سانتی‌متر مکعب حجم دارد. چگالی آن چقدر است؟|۰٫۲ گرم بر سانتی‌متر مکعب|۵ گرم بر سانتی‌متر مکعب|۵۰۰ گرم بر سانتی‌متر مکعب|۴۰ گرم بر سانتی‌متر مکعب|1|چگالی برابر جرم تقسیم بر حجم است.
+کدام فلز با اسید رقیق گاز هیدروژن نمی‌دهد؟|منیزیم|روی|مس|آهن|2|مس پایین‌تر از هیدروژن است.
+اتمی ۱۷ پروتون و ۱۸ نوترون دارد. عدد جرمی آن چند است؟|۳۵|۱۷|۱۸|۱|0|۱۷ به اضافه‌ی ۱۸ برابر ۳۵ است.
+کدام مخلوط واکنش می‌دهد؟|فلز مس و محلول روی سولفات|فلز طلا و محلول مس سولفات|فلز نقره و محلول مس سولفات|فلز روی و محلول مس سولفات|3|روی واکنش‌پذیرتر از مس است.
+کدام فلز در دمای اتاق مایع است؟|آهن|جیوه|مس|آلومینیم|1|جیوه فلز مایع است.
+فولاد، آهن همراه با مقدار کمی از کدام عنصر است؟|کربن|روی|مس|گوگرد|0|فولاد آلیاژ آهن و کربن است.
+آلیاژ چیست؟|یک نافلز خالص|ترکیب دو نافلز|مخلوط یک فلز با عنصرهای دیگر|بسپاری ساخته‌شده از نفت|2|آلیاژ مخلوطی بر پایه‌ی فلز است.
+چرا طلا در طبیعت به صورت خالص یافت می‌شود؟|بسیار سبک است|مایع است|نافلز است|واکنش‌پذیری بسیار کمی دارد|3|طلا به‌سختی ترکیب می‌شود.
+اتم خنثی با عدد اتمی ۱۷ چند لایه‌ی الکترونی دارد؟|۲|۴|۳|۷|2|کلر سه لایه دارد.
+از واکنش سدیم با آب سرد چه تولید می‌شود؟|سدیم اکسید و اکسیژن|سدیم کلرید و آب|سدیم کربنات و هیدروژن|سدیم هیدروکسید و هیدروژن|3|سدیم با آب، باز و هیدروژن می‌دهد.
+عنصری چهار لایه‌ی الکترونی و یک الکترون ظرفیت دارد. جایگاه آن کجاست؟|گروه ۱، دوره‌ی ۴|گروه ۲، دوره‌ی ۴|گروه ۱، دوره‌ی ۲|گروه ۱، دوره‌ی ۳|0|لایه‌ها دوره و الکترون ظرفیت گروه را نشان می‌دهند.
+اتم X دارای ۶ پروتون و ۶ نوترون و اتم Y دارای ۶ پروتون و ۸ نوترون است. این دو چه هستند؟|دو عنصر متفاوت|ایزوتوپ‌های یک عنصر|یون‌های یک عنصر|اتم‌هایی از دو گروه متفاوت|1|پروتون یکسان و نوترون متفاوت دارند.
+کلر در تصفیه‌ی آب چه کاربردی دارد؟|طعم دادن|کشتن میکروب‌ها|سخت کردن آب|کم کردن چگالی|1|کلر گندزداست.
+کدام نافلز رسانای برق است؟|گوگرد|الماس|گرافیت|اکسیژن|2|گرافیت برق را عبور می‌دهد.
+از سوختن ترکیب‌های گوگرددار کدام گازِ عامل باران اسیدی تولید می‌شود؟|گوگرد دی‌اکسید (SO₂)|نیتروژن (N₂)|هیدروژن (H₂)|متان (CH₄)|0|SO₂ باران اسیدی می‌سازد.
+اتم خنثی با عدد اتمی ۱۷ چند الکترون دارد؟|۱۸|۳۵|۷|۱۷|3|در اتم خنثی الکترون و پروتون برابرند.
+اتمی ۱۱ پروتون و ۱۲ نوترون دارد. عدد جرمی آن چند است؟|۱۱|۲۳|۱۲|۱|1|۱۱ به اضافه‌ی ۱۲ برابر ۲۳ است.
+درصد جرمی کلر در NaCl چقدر است؟ (Na = 23 و Cl = 35.5)|حدود ۳۹٪|حدود ۵۰٪|حدود ۳۵٪|حدود ۶۱٪|3|۳۵٫۵ تقسیم بر ۵۸٫۵ حدود ۶۱ درصد است.
+اتمی دو لایه‌ی داخلی پر (۱۰ الکترون) و ۶ الکترون ظرفیت دارد. عدد اتمی آن چند است؟|۱۶|۶|۸|۱۸|0|۱۰ به اضافه‌ی ۶ برابر ۱۶ است.
+کدام عنصر در DNA و استخوان وجود دارد و در کبریت به کار می‌رود؟|گوگرد|نیتروژن|فسفر|فلوئور|2|فسفر این کاربردها را دارد.
+واکنش‌پذیرترین نافلز کدام است؟|فلوئور|کلر|اکسیژن|نیتروژن|0|فلوئور بیشترین واکنش‌پذیری را دارد.
+کدام واکنش آمونیاک تولید می‌کند؟|N₂ + O₂ → 2NO|2H₂ + O₂ → 2H₂O|C + O₂ → CO₂|N₂ + 3H₂ → 2NH₃|3|از نیتروژن و هیدروژن آمونیاک ساخته می‌شود.
+چرا نئون واکنش‌ناپذیر است؟|فقط یک الکترون ظرفیت دارد|لایه‌ی آخر آن پر است|فلز است|نوترون ندارد|1|لایه‌ی آخر پر اتم را پایدار می‌کند.
+کدام فلز با هیدروکلریک اسید رقیق گاز هیدروژن می‌دهد؟|مس|نقره|منیزیم|طلا|2|منیزیم بالاتر از هیدروژن است.
+واکنش‌پذیرترین فلز در میان گزینه‌ها کدام است؟|مس|طلا|آهن|سدیم|3|سدیم بسیار واکنش‌پذیر است.
+چرا عنصرهای یک گروه ویژگی شیمیایی مشابه دارند؟|جرم یکسان دارند|الکترون ظرفیت برابر دارند|شمار لایه‌ی برابر دارند|نوترون برابر دارند|1|الکترون ظرفیت رفتار شیمیایی را تعیین می‌کند.
+مندلیف چگونه سودمندی جدول خود را نشان داد؟|عنصرهای کشف‌نشده را از جاهای خالی پیش‌بینی کرد|الکترون‌های اتم را شمرد|همه‌ی گازهای نجیب را کشف کرد|جرم الکترون را اندازه گرفت|0|پیش‌بینی‌های او بعدها تأیید شد.
+چرا از مس در سیم برق استفاده می‌شود؟|سبک‌ترین فلز است|رسانای ضعیفی است|رسانای خوب برق است و مفتول می‌شود|هرگز واکنش نمی‌دهد|2|رسانایی و مفتول‌پذیری دلیل آن است.
+پیوستن تکپارها و ساختن بسپار چه نام دارد؟|تقطیر|خوردگی|بسپارش|خنثی‌سازی|2|این فرایند بسپارش است.
+اتمی عدد اتمی ۲۰ و عدد جرمی ۴۰ دارد. چند نوترون دارد؟|۴۰|۶۰|۱۰|۲۰|3|۴۰ منهای ۲۰ برابر ۲۰ است.
