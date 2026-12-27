@@ -1,51 +1,51 @@
 #EEEMMMHHEEEMMMHHEEEMMMHHEEEMMMHHEEMMMHHMMMHHMMHHHH
-What does an atom become when it gains electrons?|A positive ion (cation)|A proton|An alloy|A negative ion (anion)|3|Gaining electrons makes the ion negative.
-Does solid sodium chloride conduct electricity?|No, its ions cannot move|Yes, because it contains electrons|Yes, because it is a metal|Yes, but only a little because it is brittle|0|In the solid crystal the ions are fixed in place, so there is no flow of charge.
-What kind of ions do metals usually form?|Anions|Molecules|Cations|Isotopes|2|Metals usually lose electrons and form positive ions (cations).
-Why do ionic compounds have high melting points?|They contain small molecules|There are strong attractions between ions in the lattice|They contain free electrons|They are made of nonmetals only|1|A lot of energy is needed to separate the oppositely charged ions.
-Why are ionic crystals brittle?|Their atoms share electrons|They contain weak molecules|They are liquids when cold|A shifted layer brings equal charges together, and they repel|3|When layers move, ions with the same charge meet and repel each other, so the crystal splits.
-Which molecule contains double bonds?|H₂O|CO₂|CH₄|H₂|1|In CO₂ each carbon–oxygen bond is a double bond.
-Which equation is correctly balanced?|CH₄ + O₂ → CO₂ + H₂O|2CH₄ + O₂ → CO₂ + 2H₂O|CH₄ + 2O₂ → CO₂ + 2H₂O|CH₄ + 2O₂ → 2CO₂ + H₂O|2|CH₄ + 2O₂ → CO₂ + 2H₂O has 1 C, 4 H and 4 O atoms on each side.
-What happens to atoms during a chemical reaction?|They are rearranged, not created or destroyed|They are created|They are destroyed|They change into other elements|0|This is why the number of each kind of atom is the same on both sides of a balanced equation.
-What does the law of conservation of mass state?|Total mass of reactants equals total mass of products|Mass increases in every reaction|Mass decreases in every reaction|Atoms are destroyed in reactions|0|Atoms are rearranged, not created or destroyed.
-What can you change when balancing a chemical equation?|The subscripts|The coefficients|The elements|The products|1|Coefficients change the number of molecules. Changing subscripts would change the substance.
-Which of these has covalent bonds?|NaCl|MgCl₂|H₂O|Al₂O₃|2|Water is made of nonmetal atoms (H and O) that share electrons.
-Why can the mass seem to decrease when a reaction that makes a gas is done in an open container?|Atoms are destroyed|Mass is converted into heat|The reaction stops|The gas escapes into the air|3|The mass of the gas leaves the container, but the total mass of all products is unchanged.
-Which substance conducts electricity when dissolved in water?|Sugar|Oxygen|Diamond|Sodium chloride|3|Sodium chloride gives free ions in solution. Sugar dissolves as neutral molecules.
-Which equation for making water is correctly balanced?|H₂ + O₂ → H₂O|2H₂ + O₂ → 2H₂O|H₂ + 2O₂ → H₂O|2H₂ + 2O₂ → H₂O|1|2H₂ + O₂ → 2H₂O has 4 H atoms and 2 O atoms on each side.
-An atom forms a 2+ ion that has 18 electrons. What is its atomic number?|20|16|22|10|0|18 electrons plus the 2 that were lost gives 20 protons.
-10 g of calcium carbonate is heated and gives 4.4 g of carbon dioxide and some calcium oxide. What is the mass of calcium oxide?|14.4 g|4.4 g|5.6 g|6.6 g|2|By conservation of mass, 10 − 4.4 = 5.6 g.
-How many pairs of electrons are shared in a double bond?|1|3|4|2|3|A single bond has 1 shared pair, a double bond 2 and a triple bond 3.
-When do ionic compounds conduct electricity?|When molten or dissolved in water|Only when solid|Never|Only when cold|0|In the molten state or in solution the ions are free to move and carry charge.
-How does a covalent bond form?|A metal transfers electrons to a nonmetal|Two nonmetal atoms share pairs of electrons|Two nuclei join together|Atoms lose all their electrons|1|A covalent bond is a shared pair of electrons.
-What is the formula of the compound made from Al³⁺ and O²⁻ ions?|AlO|Al₃O₂|Al₂O₃|AlO₂|2|Two Al³⁺ give +6 and three O²⁻ give −6, so the total charge is zero.
-What happens when a chlorine atom gains one electron?|It becomes a chloride ion, Cl⁻|It becomes a positive ion, Cl⁺|It becomes an argon atom|It becomes a neutral molecule|0|Gaining one electron gives the negative chloride ion with a full outer shell.
-An ion has 8 protons and 10 electrons. What is its charge?|2+|8−|10+|2−|3|Charge = 8 − 10 = −2.
-Why can subscripts not be changed to balance an equation?|It would change the mass|It would change the substance|It would change the temperature|Subscripts are not used in equations|1|For example, changing H₂O to H₂O₂ gives hydrogen peroxide, a different substance.
-How many electrons does an Al³⁺ ion have (Z = 13)?|13|16|10|3|2|A neutral aluminum atom has 13 electrons, and losing 3 leaves 10.
-Which of these is an ionic compound?|H₂O|CO₂|CH₄|NaCl|3|NaCl is formed from a metal (Na) and a nonmetal (Cl). The others contain only nonmetals.
-How does an ionic bond form?|Two nonmetals share electrons|A metal atom transfers electrons to a nonmetal atom|Two metals share protons|Atoms share neutrons|1|An ionic bond is the attraction between the positive and negative ions formed by electron transfer.
-Which of these is a giant covalent substance?|Water|Carbon dioxide|Diamond|Methane|2|Diamond is a giant network of carbon atoms joined by covalent bonds.
-Which statement about an ionic crystal is true?|It is a lattice of ions, not separate molecules|It is made of separate molecules|It contains only neutral atoms|It has no charge at all inside|0|Ionic compounds form a crystal lattice, and the ions are arranged in a repeating pattern.
-How many atoms are there in one formula unit of Al₂O₃?|5|2|3|6|0|Two aluminum atoms plus three oxygen atoms make 5 atoms.
-Why does a molten ionic compound conduct electricity?|It contains free neutrons|Its atoms are neutral|It contains protons that move|Its ions are free to move|3|Moving ions carry the electric charge.
-Which pair of elements will form an ionic compound?|Carbon and oxygen|Hydrogen and oxygen|Magnesium and chlorine|Nitrogen and hydrogen|2|A metal and a nonmetal form an ionic compound. The other pairs contain only nonmetals.
-Which equation for making aluminium oxide is correctly balanced?|2Al + 3O₂ → Al₂O₃|4Al + 3O₂ → 2Al₂O₃|Al + O₂ → Al₂O₃|2Al + 2O₂ → 3Al₂O₃|1|4Al + 3O₂ → 2Al₂O₃ has 4 Al atoms and 6 O atoms on each side.
-How many electrons does a sodium atom lose to form Na⁺?|2|8|11|1|3|Sodium has 1 valence electron, and losing it gives a stable outer shell.
-What does an atom become when it loses electrons?|A positive ion (cation)|A negative ion (anion)|A neutron|An isotope|0|Losing negative electrons leaves more protons than electrons, so the ion is positive.
-What is the formula of the compound made from Ca²⁺ and Cl⁻ ions?|CaCl|Ca₂Cl|CaCl₂|CaCl₃|2|One Ca²⁺ is balanced by two Cl⁻ ions.
-Which equation for burning magnesium is correctly balanced?|Mg + O₂ → MgO|2Mg + O₂ → 2MgO|Mg + 2O₂ → 2MgO|2Mg + 2O₂ → MgO|1|2Mg + O₂ → 2MgO has 2 Mg atoms and 2 O atoms on each side.
-Why do most covalent substances have low melting points?|The bonds inside molecules are weak|They contain ions|The forces between their molecules are weak|They are all metals|2|Melting only needs to separate the molecules from each other, which takes little energy.
-Which equation for making ammonia is correctly balanced?|N₂ + H₂ → NH₃|2N₂ + 3H₂ → NH₃|N₂ + 2H₂ → 3NH₃|N₂ + 3H₂ → 2NH₃|3|N₂ + 3H₂ → 2NH₃ has 2 N atoms and 6 H atoms on each side.
-Why does diamond have a very high melting point?|It contains ions|It is a giant network of strong covalent bonds|It has weak forces between molecules|It contains metal atoms|1|To melt diamond, many strong covalent bonds must be broken.
-What is the formula of the compound made from Mg²⁺ and Cl⁻ ions?|MgCl₂|MgCl|Mg₂Cl|Mg₂Cl₂|0|One Mg²⁺ needs two Cl⁻ ions to give a total charge of zero.
-In a closed container, 12 g of magnesium reacts completely with 8 g of oxygen. What is the mass of magnesium oxide formed?|4 g|96 g|20 g|12 g|2|By conservation of mass, the product mass equals the reactant mass: 12 + 8 = 20 g.
-What is the name of NaCl?|Sodium chlorine|Sodium chlorate only|Chloro-sodium|Sodium chloride|3|The nonmetal part of the name ends in -ide: chlorine becomes chloride.
-What is the total charge of an ionic compound such as MgCl₂?|Positive|Zero|Negative|It depends on the metal|1|The positive and negative charges always balance, so the compound is neutral.
-What is the formula of calcium oxide (Ca²⁺ and O²⁻)?|CaO|Ca₂O|CaO₂|Ca₂O₂|0|The charges +2 and −2 balance in a 1 : 1 ratio.
-Which molecule contains a triple bond?|O₂|H₂|Cl₂|N₂|3|In N₂ the two nitrogen atoms share three pairs of electrons.
-An ion has 12 protons and 10 electrons. What is its charge?|2−|2+|12+|10−|1|Charge = protons − electrons = 12 − 10 = +2.
-Which property does sodium chloride NOT have?|A high melting point|Brittleness|A low melting point|Conducting electricity when molten|2|NaCl melts at about 801 °C, which is high.
-A potassium atom loses one electron. Which particle is formed?|A potassium ion, K⁺|A potassium ion, K⁻|A potassium ion, K²⁺|A neutral argon atom|0|Losing one electron gives a 1+ ion.
-What is the formula of the compound made from Na⁺ and O²⁻ ions?|NaO|NaO₂|Na₂O₂|Na₂O|3|Two Na⁺ (total +2) balance one O²⁻.
-How many pairs of electrons are shared in total in one CO₂ molecule?|2|4|3|6|1|There are two C=O double bonds, and each has 2 shared pairs.
+اتم با گرفتن الکترون به چه تبدیل می‌شود؟|یون مثبت (کاتیون)|پروتون|آلیاژ|یون منفی (آنیون)|3|گرفتن الکترون بار منفی ایجاد می‌کند.
+آیا سدیم کلرید جامد رسانای برق است؟|خیر، یون‌ها نمی‌توانند حرکت کنند|بله، چون الکترون دارد|بله، چون فلز است|بله، ولی کم، چون شکننده است|0|در بلور جامد یون‌ها ثابت‌اند.
+فلزها معمولاً چه نوع یونی می‌سازند؟|آنیون|مولکول|کاتیون|ایزوتوپ|2|فلزها الکترون از دست می‌دهند.
+چرا ترکیب‌های یونی نقطه‌ی ذوب بالا دارند؟|مولکول‌های کوچک دارند|جاذبه‌ی قوی میان یون‌های شبکه وجود دارد|الکترون آزاد دارند|فقط از نافلز ساخته شده‌اند|1|شکستن این جاذبه انرژی زیادی می‌خواهد.
+چرا بلورهای یونی شکننده‌اند؟|اتم‌ها الکترون مشترک دارند|مولکول‌های ضعیف دارند|در سرما مایع‌اند|جابه‌جایی یک لایه، بارهای همنام را کنار هم می‌آورد و دافعه ایجاد می‌شود|3|بارهای همنام یکدیگر را می‌رانند.
+کدام مولکول پیوند دوگانه دارد؟|H₂O|CO₂|CH₄|H₂|1|در CO₂ دو پیوند دوگانه وجود دارد.
+کدام معادله درست موازنه شده است؟|CH₄ + O₂ → CO₂ + H₂O|2CH₄ + O₂ → CO₂ + 2H₂O|CH₄ + 2O₂ → CO₂ + 2H₂O|CH₄ + 2O₂ → 2CO₂ + H₂O|2|شمار هر اتم در دو طرف برابر است.
+در واکنش شیمیایی چه بر سر اتم‌ها می‌آید؟|دوباره آرایش می‌یابند و ساخته یا نابود نمی‌شوند|ساخته می‌شوند|نابود می‌شوند|به عنصرهای دیگر تبدیل می‌شوند|0|فقط پیوندها تغییر می‌کنند.
+قانون پایستگی جرم چه می‌گوید؟|جرم کل واکنش‌دهنده‌ها برابر جرم کل فرآورده‌هاست|جرم در هر واکنش زیاد می‌شود|جرم در هر واکنش کم می‌شود|اتم‌ها در واکنش نابود می‌شوند|0|اتم‌ها حفظ می‌شوند.
+برای موازنه‌ی معادله چه چیزی را می‌توان تغییر داد؟|زیروندها|ضریب‌ها|عنصرها|فرآورده‌ها|1|تنها ضریب‌ها تغییر می‌کنند.
+کدام یک پیوند اشتراکی دارد؟|NaCl|MgCl₂|H₂O|Al₂O₃|2|آب از دو نافلز ساخته شده است.
+چرا در ظرف باز، واکنشی که گاز تولید می‌کند ممکن است کاهش جرم نشان دهد؟|اتم‌ها نابود می‌شوند|جرم به گرما تبدیل می‌شود|واکنش متوقف می‌شود|گاز به هوا می‌رود|3|گاز خارج‌شده وزن نمی‌شود.
+محلول کدام ماده در آب رسانای برق است؟|شکر|اکسیژن|الماس|سدیم کلرید|3|سدیم کلرید در آب یون آزاد می‌دهد.
+کدام معادله‌ی تشکیل آب درست موازنه شده است؟|H₂ + O₂ → H₂O|2H₂ + O₂ → 2H₂O|H₂ + 2O₂ → H₂O|2H₂ + 2O₂ → H₂O|1|چهار H و دو O در هر طرف است.
+اتمی یون دو بار مثبت می‌سازد که ۱۸ الکترون دارد. عدد اتمی آن چند است؟|۲۰|۱۶|۲۲|۱۰|0|۱۸ به اضافه‌ی ۲ برابر ۲۰ است.
+از گرم کردن ۱۰ گرم کلسیم کربنات ۴٫۴ گرم کربن دی‌اکسید و مقداری کلسیم اکسید به دست می‌آید. جرم کلسیم اکسید چقدر است؟|۱۴٫۴ گرم|۴٫۴ گرم|۵٫۶ گرم|۶٫۶ گرم|2|۱۰ منهای ۴٫۴ برابر ۵٫۶ است.
+در پیوند دوگانه چند جفت الکترون مشترک است؟|۱|۳|۴|۲|3|دوگانه یعنی دو جفت.
+ترکیب‌های یونی چه زمانی رسانای برق‌اند؟|در حالت مذاب یا محلول در آب|فقط در حالت جامد|هرگز|فقط در سرما|0|یون‌ها باید آزاد باشند.
+پیوند اشتراکی چگونه تشکیل می‌شود؟|فلز به نافلز الکترون می‌دهد|دو اتم نافلز جفت‌الکترون به اشتراک می‌گذارند|دو هسته به هم می‌پیوندند|اتم‌ها همه‌ی الکترون‌ها را از دست می‌دهند|1|اشتراک الکترون اتم‌ها را پایدار می‌کند.
+فرمول ترکیب یون‌های Al³⁺ و O²⁻ چیست؟|AlO|Al₃O₂|Al₂O₃|AlO₂|2|دو Al و سه O بارها را خنثی می‌کنند.
+وقتی اتم کلر یک الکترون می‌گیرد چه می‌شود؟|یون کلرید Cl⁻ می‌شود|یون مثبت Cl⁺ می‌شود|اتم آرگون می‌شود|مولکول خنثی می‌شود|0|بار آن یک واحد منفی می‌شود.
+یونی ۸ پروتون و ۱۰ الکترون دارد. بار آن چیست؟|دو بار مثبت|هشت بار منفی|ده بار مثبت|دو بار منفی|3|دو الکترون بیشتر از پروتون دارد.
+چرا برای موازنه نباید زیروندها را تغییر داد؟|جرم عوض می‌شود|خود ماده عوض می‌شود|دما عوض می‌شود|زیروند در معادله کاربردی ندارد|1|زیروند بخشی از فرمول ماده است.
+یون Al³⁺ چند الکترون دارد؟ (Z = 13)|۱۳|۱۶|۱۰|۳|2|۱۳ منهای ۳ برابر ۱۰ است.
+کدام یک ترکیب یونی است؟|H₂O|CO₂|CH₄|NaCl|3|از فلز و نافلز ساخته شده است.
+پیوند یونی چگونه تشکیل می‌شود؟|دو نافلز الکترون به اشتراک می‌گذارند|اتم فلز به اتم نافلز الکترون می‌دهد|دو فلز پروتون به اشتراک می‌گذارند|اتم‌ها نوترون به اشتراک می‌گذارند|1|انتقال الکترون یون‌ها را می‌سازد.
+کدام ماده شبکه‌ی بزرگ اشتراکی دارد؟|آب|کربن دی‌اکسید|الماس|متان|2|در الماس اتم‌های کربن شبکه می‌سازند.
+کدام جمله درباره‌ی بلور یونی درست است؟|شبکه‌ای از یون‌هاست و مولکول جدا ندارد|از مولکول‌های جدا ساخته شده است|فقط اتم خنثی دارد|درون آن هیچ باری وجود ندارد|0|یون‌ها منظم کنار هم‌اند.
+در یک واحد فرمولی Al₂O₃ چند اتم (یون) وجود دارد؟|۵|۲|۳|۶|0|دو آلومینیم و سه اکسیژن.
+چرا ترکیب یونی مذاب رسانای برق است؟|نوترون آزاد دارد|اتم‌هایش خنثی‌اند|پروتون‌های متحرک دارد|یون‌هایش آزادانه حرکت می‌کنند|3|حرکت یون‌ها جریان ایجاد می‌کند.
+کدام جفت عنصر ترکیب یونی می‌سازد؟|کربن و اکسیژن|هیدروژن و اکسیژن|منیزیم و کلر|نیتروژن و هیدروژن|2|منیزیم فلز و کلر نافلز است.
+کدام معادله‌ی تشکیل آلومینیم اکسید درست موازنه شده است؟|2Al + 3O₂ → Al₂O₃|4Al + 3O₂ → 2Al₂O₃|Al + O₂ → Al₂O₃|2Al + 2O₂ → 3Al₂O₃|1|چهار Al و شش O در هر طرف است.
+اتم سدیم برای تبدیل شدن به Na⁺ چند الکترون از دست می‌دهد؟|۲|۸|۱۱|۱|3|سدیم یک الکترون ظرفیت دارد.
+اتم با از دست دادن الکترون به چه تبدیل می‌شود؟|یون مثبت (کاتیون)|یون منفی (آنیون)|نوترون|ایزوتوپ|0|پروتون‌ها بیشتر از الکترون‌ها می‌شوند.
+فرمول ترکیب یون‌های Ca²⁺ و Cl⁻ چیست؟|CaCl|Ca₂Cl|CaCl₂|CaCl₃|2|دو کلرید برای یک کلسیم لازم است.
+کدام معادله‌ی سوختن منیزیم درست موازنه شده است؟|Mg + O₂ → MgO|2Mg + O₂ → 2MgO|Mg + 2O₂ → 2MgO|2Mg + 2O₂ → MgO|1|دو Mg و دو O در هر طرف است.
+چرا بیشتر ماده‌های مولکولی نقطه‌ی ذوب پایین دارند؟|پیوند درون مولکول ضعیف است|یون دارند|نیروی میان مولکول‌ها ضعیف است|همه فلزند|2|جدا کردن مولکول‌ها آسان است.
+کدام معادله‌ی تشکیل آمونیاک درست موازنه شده است؟|N₂ + H₂ → NH₃|2N₂ + 3H₂ → NH₃|N₂ + 2H₂ → 3NH₃|N₂ + 3H₂ → 2NH₃|3|دو N و شش H در هر طرف است.
+چرا الماس نقطه‌ی ذوب بسیار بالایی دارد؟|یون دارد|شبکه‌ای بزرگ از پیوندهای اشتراکی قوی است|نیروی میان مولکول‌هایش ضعیف است|اتم فلز دارد|1|باید پیوندهای قوی بسیاری شکسته شوند.
+فرمول ترکیب یون‌های Mg²⁺ و Cl⁻ چیست؟|MgCl₂|MgCl|Mg₂Cl|Mg₂Cl₂|0|بارها باید خنثی شوند.
+در ظرف بسته ۱۲ گرم منیزیم با ۸ گرم اکسیژن کامل واکنش می‌دهد. جرم منیزیم اکسید چقدر است؟|۴ گرم|۹۶ گرم|۲۰ گرم|۱۲ گرم|2|جرم‌ها جمع می‌شوند.
+نام ترکیب NaCl چیست؟|سدیم کلر|سدیم کلرات|کلرو سدیم|سدیم کلرید|3|نام نافلز به صورت کلرید می‌آید.
+بار کل ترکیب یونی مانند MgCl₂ چیست؟|مثبت|صفر|منفی|به فلز بستگی دارد|1|بار مثبت و منفی برابرند.
+فرمول کلسیم اکسید چیست؟|CaO|Ca₂O|CaO₂|Ca₂O₂|0|بارهای دو یون برابر است.
+کدام مولکول پیوند سه‌گانه دارد؟|O₂|H₂|Cl₂|N₂|3|دو اتم نیتروژن سه جفت مشترک دارند.
+یونی ۱۲ پروتون و ۱۰ الکترون دارد. بار آن چیست؟|دو بار منفی|دو بار مثبت|دوازده بار مثبت|ده بار منفی|1|دو پروتون بیشتر از الکترون دارد.
+کدام ویژگی را سدیم کلرید ندارد؟|نقطه‌ی ذوب بالا|شکنندگی|نقطه‌ی ذوب پایین|رسانایی در حالت مذاب|2|سدیم کلرید دیرذوب است.
+اتم پتاسیم یک الکترون از دست می‌دهد. چه ذره‌ای تشکیل می‌شود؟|یون پتاسیم K⁺|یون پتاسیم K⁻|یون پتاسیم K²⁺|اتم خنثی آرگون|0|با از دست دادن یک الکترون بار یک واحد مثبت می‌شود.
+فرمول ترکیب یون‌های Na⁺ و O²⁻ چیست؟|NaO|NaO₂|Na₂O₂|Na₂O|3|دو سدیم برای یک اکسیژن لازم است.
+در یک مولکول CO₂ در مجموع چند جفت الکترون مشترک است؟|۲|۴|۳|۶|1|دو پیوند دوگانه یعنی چهار جفت.
