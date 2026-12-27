@@ -221,7 +221,7 @@
    "year": "2026-2027"
   },
   "IR": {
-   "bytes": 1434191,
+   "bytes": 1423578,
    "currentYear": "2026-2027",
    "files": 366,
    "grades": {
@@ -241,13 +241,13 @@
      "rev": "89bef3d02c"
     },
     "9": {
-     "bytes": 516319,
+     "bytes": 505706,
      "files": 134,
-     "rev": "dc45dd51ae"
+     "rev": "1ed869b715"
     }
    },
    "name": "Iran",
-   "rev": "d00c5edac8",
+   "rev": "afb304096b",
    "year": "2026-2027"
   },
   "JP": {
