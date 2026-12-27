@@ -221,33 +221,33 @@
    "year": "2026-2027"
   },
   "IR": {
-   "bytes": 1416160,
+   "bytes": 1421469,
    "currentYear": "2026-2027",
    "files": 366,
    "grades": {
     "10": {
-     "bytes": 384512,
+     "bytes": 386320,
      "files": 80,
-     "rev": "f174b0c807"
+     "rev": "d2b8dc3a67"
     },
     "11": {
-     "bytes": 474031,
+     "bytes": 475772,
      "files": 137,
-     "rev": "f153d9378e"
+     "rev": "466e37376b"
     },
     "12": {
-     "bytes": 59329,
+     "bytes": 59855,
      "files": 15,
-     "rev": "89bef3d02c"
+     "rev": "404c4a4dce"
     },
     "9": {
-     "bytes": 498288,
+     "bytes": 499522,
      "files": 134,
-     "rev": "968ffac783"
+     "rev": "9f542bbe1e"
     }
    },
    "name": "Iran",
-   "rev": "4c29fa33ad",
+   "rev": "fffc2bfaad",
    "year": "2026-2027"
   },
   "JP": {
