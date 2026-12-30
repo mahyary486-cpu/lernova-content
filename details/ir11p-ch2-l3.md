@@ -46,4 +46,4 @@
 P = VI = I²R = V²/R. در باتری ε = I(R + r) و V = ε − Ir. هر چه جریان بیشتر شود، افت ولتاژ داخلی بیشتر می‌شود.
 
 ## نمودار و فرمول
-[[fig:ir-card-11p-2-3~Electric power, EMF and internal resistance]]
+[[fig:ir-card-11p-2-3~توان الکتریکی و نیروی محرکه]]

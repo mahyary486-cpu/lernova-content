@@ -13328,15 +13328,15 @@
      "lessons": [
       {
        "id": "ir11p-ch2-l1",
-       "title": "Current, resistance and Ohm's law"
+       "title": "جریان، مقاومت و قانون اهم"
       },
       {
        "id": "ir11p-ch2-l2",
-       "title": "Series and parallel circuits"
+       "title": "مدارهای متوالی و موازی"
       },
       {
        "id": "ir11p-ch2-l3",
-       "title": "Electric power, EMF and internal resistance"
+       "title": "توان الکتریکی و نیروی محرکه"
       }
      ]
     },
@@ -13346,15 +13346,15 @@
      "lessons": [
       {
        "id": "ir11p-ch3-l1",
-       "title": "Magnetic field and its sources"
+       "title": "میدان مغناطیسی و منبع‌های آن"
       },
       {
        "id": "ir11p-ch3-l2",
-       "title": "Force on a moving charge and on a current-carrying wire"
+       "title": "نیروی مغناطیسی بر بار متحرک و سیم حامل جریان"
       },
       {
        "id": "ir11p-ch3-l3",
-       "title": "Magnetic materials"
+       "title": "مواد مغناطیسی"
       }
      ]
     },
@@ -13364,15 +13364,15 @@
      "lessons": [
       {
        "id": "ir11p-ch4-l1",
-       "title": "Magnetic flux and Faraday's law"
+       "title": "شار مغناطیسی و قانون فاراده"
       },
       {
        "id": "ir11p-ch4-l2",
-       "title": "Lenz's law and motional emf"
+       "title": "قانون لنز و نیروی محرکه‌ی حرکتی"
       },
       {
        "id": "ir11p-ch4-l3",
-       "title": "Alternating current and transformers"
+       "title": "جریان متناوب و ترانسفورماتور"
       }
      ]
     }

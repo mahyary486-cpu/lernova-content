@@ -44,4 +44,4 @@
 ε = ε_max sin ωt و مقدار مؤثر برابر مقدار بیشینه بر √۲ است. در ترانسفورماتور V_s/V_p = N_s/N_p و برای ایده‌آل V_pI_p = V_sI_s.
 
 ## نمودار و فرمول
-[[fig:ir-card-11p-4-3~Alternating current and transformers]]
+[[fig:ir-card-11p-4-3~جریان متناوب و ترانسفورماتور]]

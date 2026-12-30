@@ -44,4 +44,4 @@ qvB = m v²/r → **r = m v / (q B)**
 F = qvB sin θ بر بار متحرک و F = BIL sin θ بر سیم. نیرو عمود بر سرعت است و کار نمی‌کند و بار عمودی روی دایره‌ای به شعاع r = mv/(qB) می‌چرخد.
 
 ## نمودار و فرمول
-[[fig:ir-card-11p-3-2~Force on a moving charge and on a current-carrying wire]]
+[[fig:ir-card-11p-3-2~نیروی مغناطیسی بر بار متحرک و سیم حامل جریان]]
