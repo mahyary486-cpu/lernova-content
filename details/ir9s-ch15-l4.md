@@ -34,3 +34,6 @@ Protecting nature means using natural resources carefully and taking action to k
 - Reduce, reuse and recycle, in that order.
 - Protecting habitats protects the species that live in them.
 - Laws, science and personal choices all work together to protect nature.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-15-4~حفاظت از طبیعت]]

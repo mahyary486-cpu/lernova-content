@@ -32,3 +32,6 @@ Living things in an ecosystem affect each other through feeding, competing and l
 - Predation, competition and symbiosis control the numbers of populations.
 - Mutualism is +/+, commensalism is +/0 and parasitism is +/-.
 - Competition happens when a resource is limited.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-15-2~رابطه‌ی جانداران با یکدیگر]]

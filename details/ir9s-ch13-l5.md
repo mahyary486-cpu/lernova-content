@@ -35,3 +35,6 @@ Echinoderms are spiny-skinned marine invertebrates, such as sea stars and sea ur
 - Spiny skin, internal plate skeleton, radial symmetry.
 - Water vascular system with tube feet.
 - All marine, with no brain, and many can regenerate.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-13-5~خارپوستان]]

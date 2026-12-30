@@ -27,3 +27,6 @@ Seafloor spreading is the process in which new ocean floor forms at underwater m
 - New crust forms at mid-ocean ridges and the floor spreads outward.
 - Evidence: younger rocks near the ridge, mirror-image magnetic stripes, thinner sediment near the ridge.
 - Distance = rate × time, with careful unit conversion.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-6-2~گسترش بستر اقیانوس]]

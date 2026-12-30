@@ -49,3 +49,6 @@ The answer is 16x.
 - Learn the four main identities by heart and practice using them in both directions.
 - Put an expression in brackets before squaring it.
 - To test an identity, try a small number for each variable.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-5-2~اتحادهای جبری]]

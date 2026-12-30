@@ -27,3 +27,6 @@ Continental drift is the idea that the continents were once joined in one large 
 - Pangaea was a single supercontinent that broke apart about 200 million years ago.
 - Evidence for drift: coastline fit, matching fossils, matching rocks and mountains, and climate clues.
 - The theory was accepted later, when scientists found a mechanism: moving plates.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-6-1~رانش قاره‌ای و نظریه‌ی وگنر]]

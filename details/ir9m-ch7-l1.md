@@ -57,3 +57,6 @@ Answer: (x + 3)/(x - 2), with x ≠ 2 and x ≠ -2.
 - Factor first, then cancel common factors.
 - Always state the values that make the original denominator zero.
 - A simplified expression must have the same value as the original one for every allowed x.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-7-1~ساده کردن عبارت‌های گویا]]

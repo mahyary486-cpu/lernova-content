@@ -41,3 +41,6 @@ Step 3: V = 4/3 × π × 6^3 = 4/3 × 216π = 288π cm^3.
 
 - Rectangle gives a cylinder, right triangle gives a cone, semicircle gives a sphere.
 - Find r and h from the shape and the axis, then use the formulas.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-8-4~جسم‌های دوار]]

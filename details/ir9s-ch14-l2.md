@@ -32,3 +32,6 @@ Amphibians are vertebrates that usually start life in water and spend their adul
 - Amphibians have moist skin, three-chamber hearts, and a life cycle with metamorphosis.
 - Larvae breathe with gills; adults use lungs and skin.
 - They need water or damp places to reproduce and to keep their skin wet.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-14-2~دوزیستان]]

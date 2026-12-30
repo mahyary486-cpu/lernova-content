@@ -32,3 +32,6 @@ Classification is the method scientists use to sort living things into groups ba
 - The seven levels, from largest to smallest, are kingdom, phylum, class, order, family, genus, species.
 - A scientific name has two parts: genus first, species second.
 - Classification makes it easier to study living things and shows how closely they are related.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-11-1~طبقه‌بندی جانداران]]

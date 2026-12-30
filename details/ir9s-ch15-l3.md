@@ -33,3 +33,6 @@ Human activities change the land, water and air, and these changes can damage ec
 - Pollution, habitat destruction and overuse of resources are the main human impacts.
 - Habitat loss is the biggest cause of lost biodiversity.
 - Damage to one part of an ecosystem affects the other parts.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-15-3~تأثیر انسان بر محیط زیست]]

@@ -30,3 +30,6 @@ Mammals are warm-blooded vertebrates with hair or fur whose females feed their y
 - Mammals: milk, hair or fur, warm-blooded, four-chamber heart, diaphragm.
 - Three groups: monotremes, marsupials, placental mammals.
 - Teeth show the diet of a mammal.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-14-5~پستانداران]]

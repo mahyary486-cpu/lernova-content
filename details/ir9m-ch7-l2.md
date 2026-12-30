@@ -62,3 +62,6 @@ Answer: -2/(x^2 - 4), with x ≠ 2 and x ≠ -2.
 - Multiplication and division: factor, flip if dividing, then cancel.
 - Addition and subtraction: find the LCD, combine the numerators, then simplify.
 - Check an answer by putting in an allowed number for x.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-7-2~اعمال روی عبارت‌های گویا]]

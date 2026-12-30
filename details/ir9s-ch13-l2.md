@@ -34,3 +34,6 @@ Worms are soft-bodied invertebrates with long bodies, and they are grouped into 
 - Flatworms are flat with one digestive opening; roundworms are round with a mouth and anus; annelids are segmented.
 - Parasites live in or on a host and harm it.
 - Earthworms improve soil.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-13-2~کرم‌ها]]

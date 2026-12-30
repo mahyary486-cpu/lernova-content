@@ -61,3 +61,6 @@ Answer: x = 2 or x = -4/3.
 - Write the excluded values before you start.
 - Multiply by the LCD to clear all denominators, then solve.
 - Reject extraneous solutions and check the rest.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-7-3~معادله‌های گویا]]

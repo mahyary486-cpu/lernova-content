@@ -42,3 +42,6 @@ Step 4: With π = 3.14, V = 288 × 3.14 = 904.32 cm^3.
 - Prism and cylinder: base area times height. Cone and pyramid: one third of that.
 - Sphere: V = 4/3 πr^3.
 - Check that all lengths use the same unit, and give the answer in cubic units.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-8-2~حجم جسم‌ها]]

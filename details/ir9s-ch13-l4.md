@@ -38,3 +38,6 @@ Arthropods are invertebrates with a hard outer skeleton, a segmented body, and j
 - Arthropod features: exoskeleton, segmented body, jointed legs.
 - Insects: 3 body parts and 6 legs. Arachnids: 2 body parts and 8 legs.
 - Growth requires molting.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-13-4~بندپایان]]

@@ -47,3 +47,6 @@ Step 4: Check: (-1/2) × 3 + 1/2 = -3/2 + 1/2 = -1. It works.
 - y = mx + b shows the slope m and the y-intercept b at a glance.
 - Two points always give the slope and then the whole equation.
 - Parallel lines: same slope. Perpendicular lines: product of slopes is -1.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-6-2~معادله‌ی خط]]

@@ -51,3 +51,6 @@ Step 6: Check with the diagonal: AC = sqrt(4^2 + 3^2) = 5 and BD = sqrt((1 - 5)^
 - A point is written (x, y): first across, then up or down.
 - The four quadrants go counterclockwise, and signs of x and y tell you the quadrant.
 - Distance uses the Pythagorean theorem. The midpoint is the average of the coordinates.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-6-1~صفحه‌ی مختصات]]

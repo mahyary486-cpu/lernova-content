@@ -33,3 +33,6 @@ Fish are vertebrates that live in water, breathe with gills, and usually move wi
 - Fish: backbone, gills, fins, scales, two-chamber heart, ectothermic.
 - The swim bladder controls floating, and the lateral line senses movement in water.
 - Three groups: jawless, cartilaginous and bony fish.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-14-1~ماهی‌ها]]

@@ -36,3 +36,6 @@ Reproduction in plants is the way plants make new plants, either by combining se
 - Sexual reproduction makes variety. Asexual reproduction makes clones.
 - Pollination -> fertilization -> seed -> dispersal -> germination.
 - Seeds need water, oxygen and a suitable temperature to germinate.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-12-4~تولیدمثل در گیاهان]]

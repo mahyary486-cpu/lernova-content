@@ -33,3 +33,6 @@ An adaptation is a feature of an animal's body or behavior that helps it survive
 - An adaptation helps an animal survive and reproduce in its habitat.
 - Adaptations can be structural, behavioral or physiological.
 - Natural selection works slowly, over many generations.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-11-3~سازگاری جانوران با محیط]]

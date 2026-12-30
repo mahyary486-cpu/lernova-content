@@ -32,3 +32,6 @@ Animals are sorted into groups by comparing body features such as a backbone, bo
 - Vertebrates have a backbone; invertebrates do not.
 - Birds and mammals are endotherms; the other groups are mostly ectotherms.
 - Use several features together to place an animal in a group.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-11-2~ویژگی‌های گروه‌بندی جانوران]]

@@ -32,3 +32,6 @@ Flowers, seeds and fruits are the reproductive parts of angiosperms, and they wo
 - Stamen: anther + filament. Pistil: stigma + style + ovary.
 - Ovule -> seed. Ovary -> fruit.
 - A seed has an embryo, stored food and a seed coat.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-12-3~گل، دانه و میوه]]

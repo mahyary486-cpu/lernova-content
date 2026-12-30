@@ -37,3 +37,6 @@ Mollusks are soft-bodied invertebrates, such as snails, clams, and octopuses, th
 - Three parts: foot, visceral mass, mantle.
 - Three main classes: gastropods, bivalves, cephalopods.
 - Cephalopods are the most developed mollusks.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-13-3~نرم‌تنان]]

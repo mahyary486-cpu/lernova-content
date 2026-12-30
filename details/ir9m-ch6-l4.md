@@ -58,3 +58,6 @@ Step 4: For more than 5 hours Plan A is cheaper, and for fewer than 5 hours Plan
 - Define the unknowns first, then write one equation for each fact.
 - Total = fixed part + rate × quantity is a line.
 - Always check your answer in the words of the problem.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-6-4~معادله‌های خطی در عمل]]

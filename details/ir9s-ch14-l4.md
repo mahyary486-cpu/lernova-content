@@ -32,3 +32,6 @@ Birds are warm-blooded vertebrates with feathers and wings that lay hard-shelled
 - Birds: feathers, wings, hard-shelled eggs, four-chamber heart, warm-blooded.
 - Light bodies and air sacs make flight possible.
 - Beak and foot shape match the bird's food and habitat.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-14-4~پرندگان]]

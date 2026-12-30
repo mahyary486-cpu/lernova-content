@@ -31,3 +31,6 @@ Fossils come in several types, depending on whether they are the original body, 
 
 - Fossil types: original remains, petrified, molds and casts, carbon films, and trace fossils.
 - Trace fossils record what an animal did, while the other types record what it looked like.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-7-2~انواع سنگواره]]

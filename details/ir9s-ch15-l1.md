@@ -36,3 +36,6 @@ So very little energy is left for the top level. This is why a field can support
 - Producers capture the Sun's energy; consumers and decomposers pass it on or recycle the nutrients.
 - Only about 10% of energy moves to the next level, so higher levels have fewer organisms.
 - A food web is a group of connected food chains.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-15-1~بوم‌سازگان‌ها و زنجیره‌های غذایی]]

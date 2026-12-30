@@ -45,3 +45,6 @@ Step 5: With π = 3.14, S = 96 × 3.14 = 301.44 cm^2.
 - Surface area is the sum of the areas of all faces: bases plus lateral area.
 - Draw the net if you are not sure which parts to add.
 - The sphere formula S = 4πr^2 has no height, only the radius.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-8-1~مساحت سطح]]

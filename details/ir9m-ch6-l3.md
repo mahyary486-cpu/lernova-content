@@ -56,3 +56,6 @@ Step 3: The lines are parallel, so there is no solution.
 - The solution of a system is the crossing point of the lines.
 - Use substitution when a variable is already alone, and elimination when coefficients can be matched.
 - A system can have one, none or infinitely many solutions.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-6-3~دستگاه معادله‌های خطی]]

@@ -32,3 +32,6 @@ Reptiles are vertebrates with dry, scaly skin that breathe air with lungs and ar
 - Reptiles: dry scaly skin, lungs, internal fertilization, shelled eggs on land, ectothermic.
 - Their adaptations let them live far from water.
 - They control their body temperature by their behavior, for example basking in the sun.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-14-3~خزندگان]]

@@ -38,3 +38,6 @@ Sponges and cnidarians are two groups of simple invertebrate animals, most of wh
 - Sponges: pores, osculum, collar cells, no tissues or nerves.
 - Cnidarians: radial symmetry, stinging cells, polyp and medusa forms.
 - Both groups are invertebrates and live mostly in water.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-13-1~اسفنج‌ها و کیسه‌تنان]]

@@ -48,3 +48,6 @@ Check: (x + 2)(x - 2) = x^2 - 4, and 2x(x^2 - 4) = 2x^3 - 8x.
 - Always look for a common factor first.
 - Know the patterns: difference of squares and perfect squares.
 - Check every factorization by multiplying it back.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-5-3~تجزیه]]

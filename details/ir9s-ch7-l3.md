@@ -35,3 +35,6 @@ Fossils help scientists learn about past life, past environments and the age of 
 
 - Fossils show past life, past environments and the order of rock layers.
 - Index fossils are short-lived, widespread and common, so they help match layers in different places.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-7-3~کاربردهای سنگواره و سنگواره‌های راهنما]]

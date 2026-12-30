@@ -36,3 +36,6 @@ A fossil is the preserved remains or traces of a living thing that lived a very 
 
 - A fossil is preserved evidence of ancient life, found mostly in sedimentary rock.
 - Quick burial and hard body parts greatly increase the chance of fossil formation.
+
+## نمودار و فرمول
+[[fig:ir-card-9s-7-1~سنگواره چیست و چگونه تشکیل می‌شود]]

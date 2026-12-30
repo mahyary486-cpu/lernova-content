@@ -42,3 +42,6 @@ Step 3: Area = π × 12^2 = 144π cm^2. With π = 3.14, this is 144 × 3.14 = 45
 - Parallel to the base gives a circle for cylinders, cones and spheres.
 - For a sphere: r = √(R^2 - d^2).
 - First name the shape of the cross section, then calculate its area.
+
+## نمودار و فرمول
+[[fig:ir-card-9m-8-3~مقطع‌ها]]
