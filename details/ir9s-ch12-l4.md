@@ -38,4 +38,4 @@ Reproduction in plants is the way plants make new plants, either by combining se
 - Seeds need water, oxygen and a suitable temperature to germinate.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-12-4~تولیدمثل در گیاهان]]
+[[fig:ir-card-9s-12-4-t~تولیدمثل در گیاهان]]

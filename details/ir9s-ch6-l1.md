@@ -29,4 +29,4 @@ Continental drift is the idea that the continents were once joined in one large 
 - The theory was accepted later, when scientists found a mechanism: moving plates.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-6-1~رانش قاره‌ای و نظریه‌ی وگنر]]
+[[fig:ir-card-9s-6-1-t~رانش قاره‌ای و نظریه‌ی وگنر]]

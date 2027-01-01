@@ -36,4 +36,4 @@ Protecting nature means using natural resources carefully and taking action to k
 - Laws, science and personal choices all work together to protect nature.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-15-4~حفاظت از طبیعت]]
+[[fig:ir-card-9s-15-4-t~حفاظت از طبیعت]]

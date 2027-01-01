@@ -37,4 +37,4 @@ Roots, stems and leaves are the three main organs of a vascular plant, and each 
 - Stomata are opened and closed by guard cells.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-12-2~ریشه، ساقه و برگ]]
+[[fig:ir-card-9s-12-2-t~ریشه، ساقه و برگ]]

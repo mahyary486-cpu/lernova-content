@@ -49,4 +49,4 @@ Step 4: Check: (-1/2) × 3 + 1/2 = -3/2 + 1/2 = -1. It works.
 - Parallel lines: same slope. Perpendicular lines: product of slopes is -1.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-6-2~معادله‌ی خط]]
+[[fig:ir-card-9m-6-2-t~معادله‌ی خط]]

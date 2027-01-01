@@ -59,4 +59,4 @@ Answer: (x + 3)/(x - 2), with x ≠ 2 and x ≠ -2.
 - A simplified expression must have the same value as the original one for every allowed x.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-7-1~ساده کردن عبارت‌های گویا]]
+[[fig:ir-card-9m-7-1-t~ساده کردن عبارت‌های گویا]]

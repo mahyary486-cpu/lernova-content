@@ -28,4 +28,4 @@ An earthquake is a sudden shaking of the ground caused by the release of energy 
 - Tsunamis come from sea floor movement and can cross whole oceans.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-6-4~زمین‌لرزه، گسل و سونامی]]
+[[fig:ir-card-9s-6-4-t~زمین‌لرزه، گسل و سونامی]]

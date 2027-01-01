@@ -58,4 +58,4 @@ Step 3: The lines are parallel, so there is no solution.
 - A system can have one, none or infinitely many solutions.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-6-3~دستگاه معادله‌های خطی]]
+[[fig:ir-card-9m-6-3-t~دستگاه معادله‌های خطی]]

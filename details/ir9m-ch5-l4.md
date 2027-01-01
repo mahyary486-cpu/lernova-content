@@ -51,4 +51,4 @@ Check: (x - 3)(x^2 + x - 2) + 1 = x^3 - 2x^2 - 5x + 6 + 1 = x^3 - 2x^2 - 5x + 7.
 - A remainder of 0 means the divisor is a factor.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-5-4~تقسیم چندجمله‌ای‌ها]]
+[[fig:ir-card-9m-5-4-t~تقسیم چندجمله‌ای‌ها]]

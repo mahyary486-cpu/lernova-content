@@ -34,4 +34,4 @@ Reptiles are vertebrates with dry, scaly skin that breathe air with lungs and ar
 - They control their body temperature by their behavior, for example basking in the sun.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-14-3~خزندگان]]
+[[fig:ir-card-9s-14-3-t~خزندگان]]

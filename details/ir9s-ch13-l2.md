@@ -36,4 +36,4 @@ Worms are soft-bodied invertebrates with long bodies, and they are grouped into 
 - Earthworms improve soil.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-13-2~کرم‌ها]]
+[[fig:ir-card-9s-13-2-t~کرم‌ها]]

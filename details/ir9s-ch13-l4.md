@@ -40,4 +40,4 @@ Arthropods are invertebrates with a hard outer skeleton, a segmented body, and j
 - Growth requires molting.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-13-4~بندپایان]]
+[[fig:ir-card-9s-13-4-t~بندپایان]]

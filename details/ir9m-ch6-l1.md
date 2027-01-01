@@ -53,4 +53,4 @@ Step 6: Check with the diagonal: AC = sqrt(4^2 + 3^2) = 5 and BD = sqrt((1 - 5)^
 - Distance uses the Pythagorean theorem. The midpoint is the average of the coordinates.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-6-1~صفحه‌ی مختصات]]
+[[fig:ir-card-9m-6-1-t~صفحه‌ی مختصات]]

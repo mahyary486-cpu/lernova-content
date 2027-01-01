@@ -34,4 +34,4 @@ Amphibians are vertebrates that usually start life in water and spend their adul
 - They need water or damp places to reproduce and to keep their skin wet.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-14-2~دوزیستان]]
+[[fig:ir-card-9s-14-2-t~دوزیستان]]

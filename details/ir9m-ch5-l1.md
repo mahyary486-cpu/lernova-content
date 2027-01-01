@@ -49,4 +49,4 @@ Check with x = 1: (2 - 3)(1 + 4 - 1) = (-1)(4) = -4, and 2 + 5 - 14 + 3 = -4. Th
 - Check a result by substituting a simple number such as x = 1.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-5-1~عبارت‌های جبری و چندجمله‌ای‌ها]]
+[[fig:ir-card-9m-5-1-t~عبارت‌های جبری و چندجمله‌ای‌ها]]

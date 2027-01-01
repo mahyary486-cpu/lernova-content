@@ -35,4 +35,4 @@ Fish are vertebrates that live in water, breathe with gills, and usually move wi
 - Three groups: jawless, cartilaginous and bony fish.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-14-1~ماهی‌ها]]
+[[fig:ir-card-9s-14-1-t~ماهی‌ها]]

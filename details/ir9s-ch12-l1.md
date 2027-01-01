@@ -35,4 +35,4 @@ Plant diversity is the large variety of plant types on Earth, which scientists s
 - Angiosperms are the biggest plant group and are either monocots or dicots.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-12-1~تنوع گیاهان]]
+[[fig:ir-card-9s-12-1-t~تنوع گیاهان]]

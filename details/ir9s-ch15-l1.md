@@ -38,4 +38,4 @@ So very little energy is left for the top level. This is why a field can support
 - A food web is a group of connected food chains.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-15-1~بوم‌سازگان‌ها و زنجیره‌های غذایی]]
+[[fig:ir-card-9s-15-1-t~بوم‌سازگان‌ها و زنجیره‌های غذایی]]

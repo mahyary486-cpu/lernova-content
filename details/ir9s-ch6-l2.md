@@ -29,4 +29,4 @@ Seafloor spreading is the process in which new ocean floor forms at underwater m
 - Distance = rate × time, with careful unit conversion.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-6-2~گسترش بستر اقیانوس]]
+[[fig:ir-card-9s-6-2-t~گسترش بستر اقیانوس]]

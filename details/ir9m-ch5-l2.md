@@ -51,4 +51,4 @@ The answer is 16x.
 - To test an identity, try a small number for each variable.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-5-2~اتحادهای جبری]]
+[[fig:ir-card-9m-5-2-t~اتحادهای جبری]]

@@ -63,4 +63,4 @@ Answer: x = 2 or x = -4/3.
 - Reject extraneous solutions and check the rest.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-7-3~معادله‌های گویا]]
+[[fig:ir-card-9m-7-3-t~معادله‌های گویا]]

@@ -29,4 +29,4 @@ Earth's outer shell is broken into large moving pieces called tectonic plates, a
 - Mantle convection helps move the plates.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-6-3~حرکت ورقه‌ها و فرورانش]]
+[[fig:ir-card-9s-6-3-t~حرکت ورقه‌ها و فرورانش]]

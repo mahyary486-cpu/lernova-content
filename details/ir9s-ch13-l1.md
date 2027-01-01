@@ -40,4 +40,4 @@ Sponges and cnidarians are two groups of simple invertebrate animals, most of wh
 - Both groups are invertebrates and live mostly in water.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-13-1~اسفنج‌ها و کیسه‌تنان]]
+[[fig:ir-card-9s-13-1-t~اسفنج‌ها و کیسه‌تنان]]

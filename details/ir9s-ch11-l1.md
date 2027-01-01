@@ -34,4 +34,4 @@ Classification is the method scientists use to sort living things into groups ba
 - Classification makes it easier to study living things and shows how closely they are related.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-11-1~طبقه‌بندی جانداران]]
+[[fig:ir-card-9s-11-1-t~طبقه‌بندی جانداران]]

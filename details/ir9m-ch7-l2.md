@@ -64,4 +64,4 @@ Answer: -2/(x^2 - 4), with x ≠ 2 and x ≠ -2.
 - Check an answer by putting in an allowed number for x.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-7-2~اعمال روی عبارت‌های گویا]]
+[[fig:ir-card-9m-7-2-t~اعمال روی عبارت‌های گویا]]

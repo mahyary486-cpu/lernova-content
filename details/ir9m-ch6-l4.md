@@ -60,4 +60,4 @@ Step 4: For more than 5 hours Plan A is cheaper, and for fewer than 5 hours Plan
 - Always check your answer in the words of the problem.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-6-4~معادله‌های خطی در عمل]]
+[[fig:ir-card-9m-6-4-t~معادله‌های خطی در عمل]]

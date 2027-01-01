@@ -34,4 +34,4 @@ Living things in an ecosystem affect each other through feeding, competing and l
 - Competition happens when a resource is limited.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-15-2~رابطه‌ی جانداران با یکدیگر]]
+[[fig:ir-card-9s-15-2-t~رابطه‌ی جانداران با یکدیگر]]

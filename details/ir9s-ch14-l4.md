@@ -34,4 +34,4 @@ Birds are warm-blooded vertebrates with feathers and wings that lay hard-shelled
 - Beak and foot shape match the bird's food and habitat.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-14-4~پرندگان]]
+[[fig:ir-card-9s-14-4-t~پرندگان]]

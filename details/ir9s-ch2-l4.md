@@ -10,7 +10,7 @@
 
 \[H-H\qquad O=O\qquad N\equiv N\]
 
-[[fig:ir-water~مولکول آب]]
+[[fig:ir-water-t~مولکول آب]]
 
 ## ویژگی‌ها
 

@@ -50,4 +50,4 @@ Check: (x + 2)(x - 2) = x^2 - 4, and 2x(x^2 - 4) = 2x^3 - 8x.
 - Check every factorization by multiplying it back.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-5-3~تجزیه]]
+[[fig:ir-card-9m-5-3-t~تجزیه]]

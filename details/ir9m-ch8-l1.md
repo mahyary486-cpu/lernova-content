@@ -47,4 +47,4 @@ Step 5: With π = 3.14, S = 96 × 3.14 = 301.44 cm^2.
 - The sphere formula S = 4πr^2 has no height, only the radius.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-8-1~مساحت سطح]]
+[[fig:ir-card-9m-8-1-t~مساحت سطح]]

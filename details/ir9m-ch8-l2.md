@@ -44,4 +44,4 @@ Step 4: With π = 3.14, V = 288 × 3.14 = 904.32 cm^3.
 - Check that all lengths use the same unit, and give the answer in cubic units.
 
 ## نمودار و فرمول
-[[fig:ir-card-9m-8-2~حجم جسم‌ها]]
+[[fig:ir-card-9m-8-2-t~حجم جسم‌ها]]

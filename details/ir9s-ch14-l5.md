@@ -32,4 +32,4 @@ Mammals are warm-blooded vertebrates with hair or fur whose females feed their y
 - Teeth show the diet of a mammal.
 
 ## نمودار و فرمول
-[[fig:ir-card-9s-14-5~پستانداران]]
+[[fig:ir-card-9s-14-5-t~پستانداران]]
